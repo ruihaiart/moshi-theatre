@@ -1,0 +1,141 @@
+{
+ "voice": "Samantha",
+ "rate": 165,
+ "items": {
+  "kw-0": {
+   "text": "Nice to meet you",
+   "file": "kw-0.m4a",
+   "sha1": "5d20384c954d"
+  },
+  "kw-1": {
+   "text": "Let's try that again",
+   "file": "kw-1.m4a",
+   "sha1": "9eae938dfd23"
+  },
+  "kw-2": {
+   "text": "Welcome to",
+   "file": "kw-2.m4a",
+   "sha1": "73ecd675a73b"
+  },
+  "kw-3": {
+   "text": "apartment",
+   "file": "kw-3.m4a",
+   "sha1": "2cdbffdcaef5"
+  },
+  "kw-4": {
+   "text": "spelling out a name",
+   "file": "kw-4.m4a",
+   "sha1": "607cb38c050a"
+  },
+  "kw-5": {
+   "text": "Hi there",
+   "file": "kw-5.m4a",
+   "sha1": "9e472f09082b"
+  },
+  "li-0": {
+   "text": "Hi there",
+   "file": "li-0.m4a",
+   "sha1": "9e472f09082b"
+  },
+  "lis-0": {
+   "text": "Yes! Hi there! Are you Pete?",
+   "file": "lis-0.m4a",
+   "sha1": "ca05f165833c"
+  },
+  "li-1": {
+   "text": "Are you",
+   "file": "li-1.m4a",
+   "sha1": "0cc832852d81"
+  },
+  "lis-1": {
+   "text": "Yes! Hi there! Are you Pete?",
+   "file": "lis-1.m4a",
+   "sha1": "ca05f165833c"
+  },
+  "li-2": {
+   "text": "I am",
+   "file": "li-2.m4a",
+   "sha1": "e3683d0554cb"
+  },
+  "lis-2": {
+   "text": "I am Pete.",
+   "file": "lis-2.m4a",
+   "sha1": "a7105d70a7f2"
+  },
+  "li-3": {
+   "text": "Nice to meet you",
+   "file": "li-3.m4a",
+   "sha1": "5d20384c954d"
+  },
+  "lis-3": {
+   "text": "Nice to meet you.",
+   "file": "lis-3.m4a",
+   "sha1": "64753c6fe019"
+  },
+  "li-4": {
+   "text": "Let's try that again",
+   "file": "li-4.m4a",
+   "sha1": "9eae938dfd23"
+  },
+  "lis-4": {
+   "text": "Let's try that again. I'm Anna.",
+   "file": "lis-4.m4a",
+   "sha1": "68174cb67454"
+  },
+  "li-5": {
+   "text": "Is that",
+   "file": "li-5.m4a",
+   "sha1": "bcab29a6b37b"
+  },
+  "lis-5": {
+   "text": "Well, Anna with two \"n's\" … Welcome to … 1400 Irving Street!",
+   "file": "lis-5.m4a",
+   "sha1": "9be23c89ffd5"
+  },
+  "sub-0": {
+   "text": "Hi! Are you Anna?",
+   "file": "sub-0.m4a",
+   "sha1": "af7b7322f466"
+  },
+  "sub-1": {
+   "text": "Yes! Hi there! Are you Pete?",
+   "file": "sub-1.m4a",
+   "sha1": "ca05f165833c"
+  },
+  "sub-2": {
+   "text": "I am Pete.",
+   "file": "sub-2.m4a",
+   "sha1": "a7105d70a7f2"
+  },
+  "sub-3": {
+   "text": "Nice to meet you.",
+   "file": "sub-3.m4a",
+   "sha1": "64753c6fe019"
+  },
+  "sub-4": {
+   "text": "Let's try that again. I'm Anna.",
+   "file": "sub-4.m4a",
+   "sha1": "68174cb67454"
+  },
+  "sub-5": {
+   "text": "I'm Pete. \"Anna\" Is that A-N-A?",
+   "file": "sub-5.m4a",
+   "sha1": "f8b8a775346a"
+  },
+  "sub-6": {
+   "text": "No. A-N-N-A.",
+   "file": "sub-6.m4a",
+   "sha1": "1f728644bd51"
+  },
+  "sub-7": {
+   "text": "Well, Anna with two \"n's\" … Welcome to … 1400 Irving Street!",
+   "file": "sub-7.m4a",
+   "sha1": "9be23c89ffd5"
+  },
+  "sub-8": {
+   "text": "My new apartment! Yes!",
+   "file": "sub-8.m4a",
+   "sha1": "ba255f0d6a62"
+  }
+ }
+}

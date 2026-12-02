@@ -1,0 +1,171 @@
+{
+ "voice": "Samantha",
+ "rate": 165,
+ "items": {
+  "kw-0": {
+   "text": "apply to",
+   "file": "kw-0.m4a",
+   "sha1": "26b52a056121"
+  },
+  "kw-1": {
+   "text": "Would you mind",
+   "file": "kw-1.m4a",
+   "sha1": "2c6b6860612c"
+  },
+  "kw-2": {
+   "text": "stop by",
+   "file": "kw-2.m4a",
+   "sha1": "8e31b743911e"
+  },
+  "kw-3": {
+   "text": "Don't mention it",
+   "file": "kw-3.m4a",
+   "sha1": "54db5f5f368d"
+  },
+  "kw-4": {
+   "text": "It's a pleasure to meet you",
+   "file": "kw-4.m4a",
+   "sha1": "c6ba311d7b90"
+  },
+  "kw-5": {
+   "text": "more than happy",
+   "file": "kw-5.m4a",
+   "sha1": "8e46522015c3"
+  },
+  "li-0": {
+   "text": "good morning",
+   "file": "li-0.m4a",
+   "sha1": "a8cbec7254dd"
+  },
+  "lis-0": {
+   "text": "Good morning, James.",
+   "file": "lis-0.m4a",
+   "sha1": "cffdda88da3f"
+  },
+  "li-1": {
+   "text": "it's a pleasure",
+   "file": "li-1.m4a",
+   "sha1": "e92841985376"
+  },
+  "lis-1": {
+   "text": "It's a pleasure to meet you.",
+   "file": "lis-1.m4a",
+   "sha1": "5a4cdfb2a077"
+  },
+  "li-2": {
+   "text": "more than",
+   "file": "li-2.m4a",
+   "sha1": "f9c07b5f6862"
+  },
+  "lis-2": {
+   "text": "I'm more than happy to speak with you.",
+   "file": "lis-2.m4a",
+   "sha1": "4c620d6d0ba1"
+  },
+  "li-3": {
+   "text": "would you",
+   "file": "li-3.m4a",
+   "sha1": "e2dcfa66bdb7"
+  },
+  "lis-3": {
+   "text": "Would you mind telling us about the process, please?",
+   "file": "lis-3.m4a",
+   "sha1": "75936edc089b"
+  },
+  "li-4": {
+   "text": "don't mention",
+   "file": "li-4.m4a",
+   "sha1": "29f4c166304a"
+  },
+  "lis-4": {
+   "text": "Don't mention it.",
+   "file": "lis-4.m4a",
+   "sha1": "3423a5a816c4"
+  },
+  "li-5": {
+   "text": "speak with you",
+   "file": "li-5.m4a",
+   "sha1": "41dbcafe243c"
+  },
+  "lis-5": {
+   "text": "I'm more than happy to speak with you.",
+   "file": "lis-5.m4a",
+   "sha1": "4c620d6d0ba1"
+  },
+  "sub-0": {
+   "text": "Good morning, Professor Austin, how are you doing?",
+   "file": "sub-0.m4a",
+   "sha1": "5b4c8b270a71"
+  },
+  "sub-1": {
+   "text": "Good morning, James.",
+   "file": "sub-1.m4a",
+   "sha1": "cffdda88da3f"
+  },
+  "sub-2": {
+   "text": "I am doing well. And you?",
+   "file": "sub-2.m4a",
+   "sha1": "1b9ad41264cc"
+  },
+  "sub-3": {
+   "text": "I'm great, thank you.",
+   "file": "sub-3.m4a",
+   "sha1": "73a96230b99c"
+  },
+  "sub-4": {
+   "text": "This is my friend Emma.",
+   "file": "sub-4.m4a",
+   "sha1": "1ea8939d6b29"
+  },
+  "sub-5": {
+   "text": "She is thinking about applying to this college.",
+   "file": "sub-5.m4a",
+   "sha1": "5304de4f3aa0"
+  },
+  "sub-6": {
+   "text": "She has a few questions.",
+   "file": "sub-6.m4a",
+   "sha1": "366e684822a8"
+  },
+  "sub-7": {
+   "text": "Would you mind telling us about the process, please?",
+   "file": "sub-7.m4a",
+   "sha1": "75936edc089b"
+  },
+  "sub-8": {
+   "text": "Hello, Emma! It's a pleasure to meet you.",
+   "file": "sub-8.m4a",
+   "sha1": "f584c9ed16e2"
+  },
+  "sub-9": {
+   "text": "I'm more than happy to speak with you.",
+   "file": "sub-9.m4a",
+   "sha1": "4c620d6d0ba1"
+  },
+  "sub-10": {
+   "text": "Please stop by my office next week.",
+   "file": "sub-10.m4a",
+   "sha1": "fafff7a5d4e9"
+  },
+  "sub-11": {
+   "text": "It's a pleasure to meet you, professor.",
+   "file": "sub-11.m4a",
+   "sha1": "4b04baed5215"
+  },
+  "sub-12": {
+   "text": "Thank you so much for helping us.",
+   "file": "sub-12.m4a",
+   "sha1": "8d164caa7f80"
+  },
+  "sub-13": {
+   "text": "Don't mention it.",
+   "file": "sub-13.m4a",
+   "sha1": "3423a5a816c4"
+  },
+  "sub-14": {
+   "text": "Hopefully, I will be able to answer your questions!",
+   "file": "sub-14.m4a",
+   "sha1": "248ab5f310a8"
+  }
+ }
+}

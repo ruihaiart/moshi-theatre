@@ -55,3 +55,13 @@ cd site && python3 -m http.server 8000
 ## 版本
 
 - r0（2026-12-02）：原型 v3.1 原样上线 + 内容构建脚本 + 自动发布。
+
+## 发音音频（预生成，规格 v2 已定 ⑦）
+词汇、连读短语、连读所在整句和每条对白字幕的英文，都用 macOS 自带语音预先生成为 m4a，页面不再依赖浏览器的 speechSynthesis（找不到文件时才退回）。
+
+```
+python3 tools/build_audio.py            # 生成缺的 / 文本变了的，没变的跳过（约 1 秒一段）
+python3 tools/build_audio.py --force    # 全部重生成；--voice Samantha --rate 165 可改
+```
+
+输出在 `site/media/audio/<lid>/`：`kw-<n>.m4a`（第 n 个词汇）、`li-<n>.m4a`（第 n 个连读的原短语）、`lis-<n>.m4a`（该连读所在整句）、`sub-<i>.m4a`（第 i 条对白字幕），下标与 `data/lessons.js` 里的数组一致；`manifest.json` 记录每段文本与文件名。新加一集后跑一次即可，和 `build_data.py` 一样是生成物，不要手改。
