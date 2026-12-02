@@ -26,6 +26,32 @@ SITE = os.path.join(ROOT, 'site')
 TS = re.compile(r'(\d+):(\d\d):(\d\d)[,.](\d{1,3})')
 
 
+def jpeg_width(p):
+    """读 JPEG 的 SOF 宽度（不依赖 PIL）；不是 JPEG 或读不到返回 None。"""
+    import struct
+    try:
+        with open(p, 'rb') as f:
+            if f.read(2) != b'\xff\xd8':
+                return None
+            while True:
+                b = f.read(1)
+                while b and b != b'\xff':
+                    b = f.read(1)
+                while b == b'\xff':
+                    b = f.read(1)
+                if not b:
+                    return None
+                marker = b[0]
+                if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                    f.read(3)
+                    _h, w = struct.unpack('>HH', f.read(4))
+                    return w
+                ln = struct.unpack('>H', f.read(2))[0]
+                f.seek(ln - 2, 1)
+    except Exception:
+        return None
+
+
 def die(msg):
     print('错误：' + msg, file=sys.stderr)
     sys.exit(1)
@@ -127,8 +153,21 @@ def build(check_only=False):
                         problems.append(f'{lid} 连读「{li.get("original")}」的 subtitle_index={si} 超出 0..{len(subs)-1}')
                     elif li.get('context_sentence') and li['context_sentence'].strip() != subs[si]['en'].strip():
                         problems.append(f'提醒：{lid} 连读「{li.get("original")}」的 context_sentence 与 subs[{si}] 不完全一致（页面会按包含匹配兜底）')
-                if not any(re.fullmatch(r'key\s*words\.?', x['en'], re.I) for x in subs):
+                key_idx = [i for i, x in enumerate(subs) if re.fullmatch(r'key\s*words\.?', x['en'].strip(), re.I)]
+                if not key_idx:
                     problems.append(f'提醒：{lid} 字幕里没有「Key words.」分隔段，全部字幕会被当作对白')
+                elif len(key_idx) > 1:
+                    problems.append(f'{lid} 字幕里有 {len(key_idx)} 个「Key words.」分隔段，只能有一个')
+                else:
+                    # 规格 v2 断言 A2：句卡按对白下标找连读，前提是每条连读都落在 Key words 段之前
+                    for li in an.get('liaisons', []):
+                        si = li.get('subtitle_index')
+                        if isinstance(si, int) and si >= key_idx[0]:
+                            problems.append(f'{lid} 连读「{li.get("original")}」的 subtitle_index={si} 落在「Key words.」段（下标 {key_idx[0]}）之后，句卡找不到它')
+                # 规格 v2 断言 A4：海报宽 ≥ 1600（第 10 节：大图最多放大 1.4×），不足只提醒
+                pw = jpeg_width(files['poster'])
+                if pw is not None and pw < 1600:
+                    problems.append(f'提醒：{lid} 海报宽 {pw} < 1600（规格第 10 节要求 ≥1600，大图最多放大 1.4×）')
                 l['lid'] = lid
                 l['duration'] = v.get('duration', '')
                 l['poster'] = f'media/{lid}.jpg'
