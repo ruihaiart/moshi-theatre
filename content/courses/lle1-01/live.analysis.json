@@ -1,0 +1,229 @@
+{
+ "keywords": [
+  {
+   "word": "Nice to meet you",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "很高兴认识你",
+   "definition_en": "A polite expression used when meeting someone for the first time.",
+   "usage_note": "用于初次见面时的礼貌用语。对方回答通常也是 'Nice to meet you too'。注意与 'Nice to see you' 区别，后者用于已经认识的人再次见面时。",
+   "common_mistake": "中国学习者常误用 'Nice to see you' 来回应初次见面的人，应使用 'Nice to meet you'。",
+   "more_examples": [
+    "Nice to meet you, Mr. Johnson. I've heard a lot about you.",
+    "It was nice to meet you at the conference last week."
+   ]
+  },
+  {
+   "word": "Let's try that again",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "informal",
+   "definition_cn": "让我们再试一次",
+   "definition_en": "An expression used to suggest repeating or redoing something that didn't go well the first time.",
+   "usage_note": "常用于对话中纠正错误或重新开始某个动作。语气轻松随意，含有一点幽默感。",
+   "more_examples": [
+    "That didn't work. Let's try that again.",
+    "I didn't hear you clearly. Let's try that again."
+   ]
+  },
+  {
+   "word": "Welcome to",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "欢迎来到……",
+   "definition_en": "A greeting used to express pleasure at someone's arrival to a place or event.",
+   "usage_note": "后接地点名词，如城市、住所、活动等。也可用于抽象语境，如 'Welcome to the team'（欢迎加入团队）。",
+   "more_examples": [
+    "Welcome to Beijing! Is this your first time here?",
+    "Welcome to our company. We hope you'll enjoy working here."
+   ]
+  },
+  {
+   "word": "apartment",
+   "pos": "n.",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "公寓；一套住房",
+   "definition_en": "A set of rooms for living in, usually on one floor of a building.",
+   "usage_note": "美式英语常用 'apartment'，英式英语更常用 'flat'。指一栋楼里的一套住房，通常需要租房或购买。",
+   "common_mistake": "中国学习者有时把 'apartment' 和 'house' 混淆。'Apartment' 是楼里的一套单元，'house' 是独立的房屋。",
+   "more_examples": [
+    "She lives in a small apartment in the city center.",
+    "I'm looking for a two-bedroom apartment near my office."
+   ]
+  },
+  {
+   "word": "spelling out a name",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "拼出名字",
+   "definition_en": "To say the letters of a name one by one so that it can be written down correctly.",
+   "usage_note": "在电话或初次见面中确认名字写法时常用。常用句型为：'How do you spell that?' 或 'Is that A-N-A?'",
+   "common_mistake": "中国学习者在拼写时容易把字母读成中文拼音的发音，应注意使用英文字母的标准读法。",
+   "more_examples": [
+    "Could you spell your last name for me, please?",
+    "My name is Anna. That's A-N-N-A."
+   ]
+  },
+  {
+   "word": "Hi there",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "informal",
+   "definition_cn": "你好呀；嗨，你好",
+   "definition_en": "A friendly, casual greeting used to get someone's attention or start a conversation.",
+   "usage_note": "比 'Hi' 更热情随意，常用于非正式场合。可以用于熟人之间，也可以用于引起不熟悉的人的注意。",
+   "more_examples": [
+    "Hi there! Long time no see. How have you been?",
+    "Hi there! Are you looking for someone?"
+   ]
+  }
+ ],
+ "knowledge_points": [
+  {
+   "title": "“two n's” — 字母名词的复数所有格形式",
+   "type": "grammar",
+   "explanation": "当单个字母需要表示复数时，英语中通常写作“字母 + 's”，如 two n's 表示“两个字母n”。中国学习者容易将字母的复数与普通名词复数混淆，或不确定撇号的位置。这里的撇号不是所有格，而是为了避免混淆（若写成 ns，可能被误读为一个词）。在口语中，n's 读作 /enz/。",
+   "examples": [
+    "Anna with two \"n's\""
+   ],
+   "extended_examples": [
+    "Mind your p's and q's.",
+    "There are three s's in the word 'Mississippi'."
+   ]
+  },
+  {
+   "title": "“Is that A-N-A?” — 逐字母拼读确认信息的交际策略",
+   "type": "pragmatics",
+   "explanation": "在英语中，当听到一个不熟悉的名字或单词时，用“Is that + 逐字母拼读”的方式向对方确认，是一种非常自然且礼貌的交际策略。中国学习者在听力或口语中遇到不确定的信息时，往往选择沉默或含糊应和，而不会主动用拼读的方式澄清。掌握这种确认方式能有效避免误会，尤其适用于电话、问询等场景。",
+   "examples": [
+    "Is that A-N-A?"
+   ],
+   "extended_examples": [
+    "Is that B-r-i-a-n or B-r-y-a-n?",
+    "Did you say 'meet' or 'meat'?"
+   ]
+  },
+  {
+   "title": "“Let's try that again” — 用 try 表示“重新做一次”的日常表达",
+   "type": "expression",
+   "explanation": "try 最常见的含义是“尝试”，但在日常口语中，try that again 或 try again 经常用来表示“重新来一遍”，带有轻松、鼓励的语气。中国学习者容易将 try 仅仅理解为“试着做一件新的事情”，而忽视了它在“修正、重做”场景中的高频使用。说话者用这句话给自己或对方一个缓冲，避免了直接说“我刚才说错了”的尴尬。",
+   "examples": [
+    "Let's try that again."
+   ],
+   "extended_examples": [
+    "I didn't catch that — could you try that again?",
+    "The line was busy, so I'll try again later."
+   ]
+  },
+  {
+   "title": "“Welcome to …” — 欢迎语的结构与回应",
+   "type": "expression",
+   "explanation": "Welcome to 后面直接接地点名词，表示“欢迎来到某地”。中国学习者常犯的错误是在 welcome 后面加介词的误用（如 welcome to here 是错误的），或者混淆 You're welcome（回应感谢）与 Welcome to（欢迎来到）的语用功能。这个表达虽然简单，但在初次见面、接机、接待等场合使用频率极高，值得精确掌握其搭配规则。",
+   "examples": [
+    "Welcome to … 1400 Irving Street!"
+   ],
+   "extended_examples": [
+    "Welcome to Beijing!",
+    "Welcome to our school."
+   ]
+  },
+  {
+   "title": "“Are you Pete?” 与 “I am Pete.” — 确认身份时的系动词句型选择",
+   "type": "grammar",
+   "explanation": "在初次见面的场景中，英语用一般疑问句“Are you + 名字?”来确认对方身份，回答时用“I am + 名字”表示肯定确认。中国学习者在这类场景中容易混淆 be 动词的倒装规则，或将中文的“你是皮特吗？”直接对应为“You are Pete?”，忽略了英语疑问句需要将 be 动词提前的结构要求。这个基础句型是建立人际接触的第一步，准确掌握能增强交流的自信。",
+   "examples": [
+    "Are you Pete?",
+    "I am Pete."
+   ],
+   "extended_examples": [
+    "Are you Mr. Johnson?",
+    "Yes, I am."
+   ]
+  }
+ ],
+ "liaisons": [
+  {
+   "original": "Hi there",
+   "spoken": "Hi there",
+   "ipa_spoken": "/haɪ ˈðer/",
+   "rule": "辅音+元音连读",
+   "explanation": "“Hi” 以元音 /aɪ/ 结尾，“there” 以辅音 /ð/ 开头，但在快速口语中，/aɪ/ 的尾音会自然滑向 /ð/，形成连贯的过渡。训练时可以先放慢速度读 “Hi — there”，再逐渐加快，感受舌头从 /aɪ/ 到 /ð/ 的连贯滑动。",
+   "context_sentence": "Yes! Hi there! Are you Pete?",
+   "subtitle_index": 1,
+   "more_examples": [
+    "no idea",
+    "see you"
+   ]
+  },
+  {
+   "original": "Are you",
+   "spoken": "Are ya",
+   "ipa_spoken": "/ɑr jə/",
+   "rule": "弱化连读",
+   "explanation": "“Are you” 在自然口语中常被弱化为 “Are ya”，/ju/ 中的 /u/ 弱化为央元音 /ə/。这是因为助动词和代词在句中不重读，母语者会自然地压缩发音。听力训练时要注意 “you” 不一定读 /ju/，而常常是 /jə/。",
+   "context_sentence": "Yes! Hi there! Are you Pete?",
+   "subtitle_index": 1,
+   "more_examples": [
+    "How are ya?",
+    "See ya later"
+   ]
+  },
+  {
+   "original": "I am",
+   "spoken": "I'm",
+   "ipa_spoken": "/aɪm/",
+   "rule": "缩略与弱化",
+   "explanation": "“I am” 在口语中几乎总是缩略为 “I'm”，这是语法上的缩略形式，也是语音上的弱化现象。“am” 的元音 /æ/ 被完全省略，只剩 /m/ 附着在前面的 /aɪ/ 上。学习者要习惯识别这种高度压缩的形式，因为它在日常对话中出现频率极高。",
+   "context_sentence": "I am Pete.",
+   "subtitle_index": 2,
+   "more_examples": [
+    "I'm sorry",
+    "I'm here"
+   ]
+  },
+  {
+   "original": "Nice to meet you",
+   "spoken": "Nice t' meetchu",
+   "ipa_spoken": "/naɪs tə ˈmitʃu/",
+   "rule": "辅音+元音连读与音变同化",
+   "explanation": "“Nice to” 中的 “to” 弱化为 /tə/；而 “meet you” 中 /t/ 与 /j/ 相遇，发生同化，合并为 /tʃ/ 音，读作 “meetchu”。这是因为 /t/ 和 /j/ 在快速语流中发音位置互相影响，/j/ 使 /t/ 变成了接近 /tʃ/ 的音。训练时可以先慢读 “meet you”，再加速体会 /tʃ/ 的融合。",
+   "context_sentence": "Nice to meet you.",
+   "subtitle_index": 3,
+   "more_examples": [
+    "Don't you → donchu",
+    "Got you → gotcha"
+   ]
+  },
+  {
+   "original": "Let's try that again",
+   "spoken": "Let's try tha-dagain",
+   "ipa_spoken": "/lɛts traɪ ðət əˈɡen/",
+   "rule": "辅音+元音连读",
+   "explanation": "“that again” 中 “that” 末尾的 /t/ 在美式英语中常读为弹舌音 /ɾ/，并与后面 “again” 的元音 /ə/ 连读，形成 “tha-dagain” 的听感。这种连读让两个词之间的停顿消失，是英语流利度的重要标志。学习者可以通过反复听慢速和常速对比来训练识别。",
+   "context_sentence": "Let's try that again. I'm Anna.",
+   "subtitle_index": 4,
+   "more_examples": [
+    "get out → geddout",
+    "not at all → nodadall"
+   ]
+  },
+  {
+   "original": "Is that",
+   "spoken": "Izza-that",
+   "ipa_spoken": "/ɪzə ðæt/",
+   "rule": "辅音+元音连读与浊化",
+   "explanation": "在疑问句 “Is that” 中，“Is” 的 /z/ 音与 “that” 的 /ð/ 音紧密衔接，形成 “izza-that” 的连续听感，且 “that” 首音 /ð/ 在快速语流中可能弱化。这种辅音到辅音的衔接虽非典型的元音连读，但同样是语流中自然发生的无停顿过渡。训练时可以夸张地读 “Is-that”，体会舌头保持在齿间位置的感觉。",
+   "context_sentence": "Well, Anna with two \"n's\" … Welcome to … 1400 Irving Street!",
+   "subtitle_index": 7,
+   "more_examples": [
+    "What's that?",
+    "It's the one"
+   ]
+  }
+ ],
+ "_v": 5
+}

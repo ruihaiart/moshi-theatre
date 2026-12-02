@@ -1,0 +1,844 @@
+{
+ "series": [
+  {
+   "id": "lle1",
+   "short": "Level 1",
+   "level": "入门",
+   "title": "Let's Learn English · Level 1",
+   "tagline": "52 课，跟着 Anna 在华盛顿的新生活学会日常对话",
+   "source": "VOA Learning English 公有领域剧本 · AI 生成真人场景剧",
+   "units": [
+    {
+     "id": "u1",
+     "title": "初来乍到",
+     "range": [
+      1,
+      5
+     ],
+     "focus": "be 动词、自我介绍、问人在哪"
+    },
+    {
+     "id": "u2",
+     "title": "楼里楼外",
+     "range": [
+      6,
+      9
+     ],
+     "focus": "方位介词、现在进行时、澄清提问"
+    },
+    {
+     "id": "u3",
+     "title": "街区与家人",
+     "range": [
+      10,
+      14
+     ]
+    },
+    {
+     "id": "u4",
+     "title": "城市生活",
+     "range": [
+      15,
+      19
+     ]
+    },
+    {
+     "id": "u5",
+     "title": "工作与计划",
+     "range": [
+      20,
+      24
+     ]
+    },
+    {
+     "id": "u6",
+     "title": "意外与回忆",
+     "range": [
+      25,
+      29
+     ]
+    },
+    {
+     "id": "u7",
+     "title": "出游与运动",
+     "range": [
+      30,
+      34
+     ]
+    },
+    {
+     "id": "u8",
+     "title": "朋友与日常",
+     "range": [
+      35,
+      39
+     ]
+    },
+    {
+     "id": "u9",
+     "title": "户外与选择",
+     "range": [
+      40,
+      44
+     ]
+    },
+    {
+     "id": "u10",
+     "title": "帮忙与经历",
+     "range": [
+      45,
+      49
+     ]
+    },
+    {
+     "id": "u11",
+     "title": "回顾与前行",
+     "range": [
+      50,
+      52
+     ],
+     "focus": "现在完成时、短语动词、时态总复习"
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Welcome!",
+     "cn": "欢迎",
+     "grammar": "be 动词与自我介绍；be + 地点",
+     "summary": "Anna 搬到华盛顿，在 1400 Irving Street 门口遇见邻居 Pete。",
+     "meta": "9 句对话 · 7 个关键词",
+     "versions": [
+      {
+       "id": "live",
+       "label": "",
+       "video": "courses/lle1-01/live.mp4",
+       "srt": "courses/lle1-01/live.srt",
+       "poster": "courses/lle1-01/live.jpg",
+       "duration": "0:58",
+       "analysis": "courses/lle1-01/live.analysis.json"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Hello, I'm Anna!",
+     "cn": "你好，我是 Anna",
+     "grammar": "be + 名词 / 地点；主格代词",
+     "summary": "Anna 跟着 Pete 走进楼里，在门厅遇见邻居 Jonathan。",
+     "meta": "15 句对话 · 7 个关键词",
+     "versions": [
+      {
+       "id": "live",
+       "label": "",
+       "video": "courses/lle1-02/live.mp4",
+       "srt": "courses/lle1-02/live.srt",
+       "poster": "courses/lle1-02/live.jpg",
+       "analysis": "courses/lle1-02/live.analysis.json",
+       "duration": "1:14"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "I'm Here!",
+     "cn": "我到了",
+     "grammar": "here / there；be 的缩写"
+    },
+    {
+     "n": 4,
+     "title": "What Is It?",
+     "cn": "这是什么"
+    },
+    {
+     "n": 5,
+     "title": "Where Are You?",
+     "cn": "你在哪",
+     "grammar": "be + 地点；疑问句语调"
+    },
+    {
+     "n": 6,
+     "title": "Where Is the Gym?",
+     "cn": "健身房在哪",
+     "grammar": "方位介词 next to / behind / across from"
+    },
+    {
+     "n": 7,
+     "title": "What Are You Doing?",
+     "cn": "你在做什么",
+     "grammar": "现在进行时；澄清提问"
+    },
+    {
+     "n": 8,
+     "title": "Are You Busy?",
+     "cn": "你忙吗"
+    },
+    {
+     "n": 9,
+     "title": "Is It Cold?",
+     "cn": "冷吗"
+    },
+    {
+     "n": 10,
+     "title": "Come Over to My Place",
+     "cn": "来我家坐坐"
+    },
+    {
+     "n": 11,
+     "title": "This Is My Neighborhood",
+     "cn": "我住的街区"
+    },
+    {
+     "n": 12,
+     "title": "Meet My Family",
+     "cn": "认识我的家人"
+    },
+    {
+     "n": 13,
+     "title": "Happy Birthday, William Shakespeare!",
+     "cn": "莎士比亚生日快乐"
+    },
+    {
+     "n": 14,
+     "title": "How About This?",
+     "cn": "这个怎么样"
+    },
+    {
+     "n": 15,
+     "title": "I Love People-Watching!",
+     "cn": "我爱看人来人往"
+    },
+    {
+     "n": 16,
+     "title": "Where Are You From?",
+     "cn": "你从哪来"
+    },
+    {
+     "n": 17,
+     "title": "Are You Free on Friday?",
+     "cn": "周五有空吗"
+    },
+    {
+     "n": 18,
+     "title": "She Always Does That",
+     "cn": "她总是这样"
+    },
+    {
+     "n": 19,
+     "title": "When Do I Start?",
+     "cn": "我什么时候开始"
+    },
+    {
+     "n": 20,
+     "title": "What Can You Do?",
+     "cn": "你会做什么"
+    },
+    {
+     "n": 21,
+     "title": "Can You Come to the Party?",
+     "cn": "能来派对吗"
+    },
+    {
+     "n": 22,
+     "title": "Next Summer...",
+     "cn": "明年夏天"
+    },
+    {
+     "n": 23,
+     "title": "What Do You Want?",
+     "cn": "你想要什么"
+    },
+    {
+     "n": 24,
+     "title": "Yesterday Was Amazing!",
+     "cn": "昨天太棒了"
+    },
+    {
+     "n": 25,
+     "title": "Watch Out!",
+     "cn": "小心"
+    },
+    {
+     "n": 26,
+     "title": "This Game Is Fun!",
+     "cn": "这游戏真好玩"
+    },
+    {
+     "n": 27,
+     "title": "I Can't Come In",
+     "cn": "我进不去"
+    },
+    {
+     "n": 28,
+     "title": "I Passed It!",
+     "cn": "我通过了"
+    },
+    {
+     "n": 29,
+     "title": "A Long Time Ago",
+     "cn": "很久以前"
+    },
+    {
+     "n": 30,
+     "title": "Rolling on the River",
+     "cn": "河上泛舟"
+    },
+    {
+     "n": 31,
+     "title": "Take Me Out to the Ball Game",
+     "cn": "带我去看球赛"
+    },
+    {
+     "n": 32,
+     "title": "Welcome to the Treehouse!",
+     "cn": "欢迎来树屋"
+    },
+    {
+     "n": 33,
+     "title": "Learning America's Sport",
+     "cn": "学美国人的运动"
+    },
+    {
+     "n": 34,
+     "title": "What Will I Do?",
+     "cn": "我该怎么办"
+    },
+    {
+     "n": 35,
+     "title": "Let's Make Dinner!",
+     "cn": "一起做晚饭"
+    },
+    {
+     "n": 36,
+     "title": "I Can Fix This!",
+     "cn": "我能修好"
+    },
+    {
+     "n": 37,
+     "title": "Let's Agree to Disagree",
+     "cn": "求同存异"
+    },
+    {
+     "n": 38,
+     "title": "She's My Best Friend!",
+     "cn": "她是我最好的朋友"
+    },
+    {
+     "n": 39,
+     "title": "It's Unbelievable!",
+     "cn": "难以置信"
+    },
+    {
+     "n": 40,
+     "title": "The Woods Are Alive",
+     "cn": "林中有声"
+    },
+    {
+     "n": 41,
+     "title": "Teamwork Works Best With a Team",
+     "cn": "团队合作"
+    },
+    {
+     "n": 42,
+     "title": "I Was Minding My Own Business",
+     "cn": "我只是在忙自己的事"
+    },
+    {
+     "n": 43,
+     "title": "Time for Plan B",
+     "cn": "该用 B 计划了"
+    },
+    {
+     "n": 44,
+     "title": "Making Healthy Choices",
+     "cn": "健康的选择"
+    },
+    {
+     "n": 45,
+     "title": "This Land is Your Land",
+     "cn": "这片土地属于你"
+    },
+    {
+     "n": 46,
+     "title": "May I Borrow That?",
+     "cn": "能借一下吗"
+    },
+    {
+     "n": 47,
+     "title": "How Can I Help?",
+     "cn": "我能帮什么忙"
+    },
+    {
+     "n": 48,
+     "title": "Have You Ever ...?",
+     "cn": "你有没有过"
+    },
+    {
+     "n": 49,
+     "title": "Operation Spy!",
+     "cn": "间谍行动"
+    },
+    {
+     "n": 50,
+     "title": "Back to School",
+     "cn": "重返校园"
+    },
+    {
+     "n": 51,
+     "title": "A Good Habit",
+     "cn": "好习惯",
+     "grammar": "现在完成时；动名词与不定式"
+    },
+    {
+     "n": 52,
+     "title": "Taking Chances",
+     "cn": "冒险一试",
+     "grammar": "短语动词；时态总复习"
+    }
+   ]
+  },
+  {
+   "id": "lle2",
+   "short": "Level 2",
+   "level": "进阶",
+   "title": "Let's Learn English · Level 2",
+   "tagline": "30 课进阶剧集，更长的对话、更接近真实语速",
+   "source": "VOA Learning English 公有领域剧本 · AI 生成真人场景剧",
+   "units": [
+    {
+     "id": "u1",
+     "title": "职场与假期",
+     "range": [
+      1,
+      5
+     ]
+    },
+    {
+     "id": "u2",
+     "title": "出游与生活",
+     "range": [
+      6,
+      10
+     ]
+    },
+    {
+     "id": "u3",
+     "title": "自然与变化",
+     "range": [
+      11,
+      15
+     ]
+    },
+    {
+     "id": "u4",
+     "title": "成长与选择",
+     "range": [
+      16,
+      20
+     ]
+    },
+    {
+     "id": "u5",
+     "title": "创造与自我",
+     "range": [
+      21,
+      25
+     ]
+    },
+    {
+     "id": "u6",
+     "title": "结业篇",
+     "range": [
+      26,
+      30
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Budget Cuts",
+     "cn": "预算削减"
+    },
+    {
+     "n": 2,
+     "title": "The Interview",
+     "cn": "面试"
+    },
+    {
+     "n": 3,
+     "title": "He Said - She Said",
+     "cn": "各执一词"
+    },
+    {
+     "n": 4,
+     "title": "Run Away With the Circus!",
+     "cn": "跟马戏团私奔"
+    },
+    {
+     "n": 5,
+     "title": "Greatest Vacation of All Time",
+     "cn": "史上最棒的假期"
+    },
+    {
+     "n": 6,
+     "title": "Will It Float?",
+     "cn": "它会浮起来吗"
+    },
+    {
+     "n": 7,
+     "title": "Tip Your Tour Guide",
+     "cn": "给导游小费"
+    },
+    {
+     "n": 8,
+     "title": "The Best Barbecue",
+     "cn": "最好的烧烤"
+    },
+    {
+     "n": 9,
+     "title": "Pets Are Family, Too!",
+     "cn": "宠物也是家人"
+    },
+    {
+     "n": 10,
+     "title": "Visit to Peru",
+     "cn": "秘鲁之行"
+    },
+    {
+     "n": 11,
+     "title": "The Big Snow",
+     "cn": "大雪"
+    },
+    {
+     "n": 12,
+     "title": "Run! Bees!",
+     "cn": "快跑，蜜蜂"
+    },
+    {
+     "n": 13,
+     "title": "Save the Bees!",
+     "cn": "拯救蜜蜂"
+    },
+    {
+     "n": 14,
+     "title": "Made for Each Other",
+     "cn": "天生一对"
+    },
+    {
+     "n": 15,
+     "title": "Before and After",
+     "cn": "前后对比"
+    },
+    {
+     "n": 16,
+     "title": "Find Your Joy!",
+     "cn": "找到你的快乐"
+    },
+    {
+     "n": 17,
+     "title": "Flour Baby, Part 1",
+     "cn": "面粉宝宝（上）"
+    },
+    {
+     "n": 18,
+     "title": "Flour Baby, Part 2",
+     "cn": "面粉宝宝（下）"
+    },
+    {
+     "n": 19,
+     "title": "Movie Night",
+     "cn": "电影之夜"
+    },
+    {
+     "n": 20,
+     "title": "The Test Drive",
+     "cn": "试驾"
+    },
+    {
+     "n": 21,
+     "title": "Trash to Treasure, Part 1",
+     "cn": "变废为宝（上）"
+    },
+    {
+     "n": 22,
+     "title": "Trash to Treasure, Part 2",
+     "cn": "变废为宝（下）"
+    },
+    {
+     "n": 23,
+     "title": "Rock Star",
+     "cn": "摇滚明星"
+    },
+    {
+     "n": 24,
+     "title": "I Feel Super!",
+     "cn": "我感觉棒极了"
+    },
+    {
+     "n": 25,
+     "title": "Only Human",
+     "cn": "人非圣贤"
+    },
+    {
+     "n": 26,
+     "title": "Look-alikes",
+     "cn": "长得像"
+    },
+    {
+     "n": 27,
+     "title": "Fish out of Water",
+     "cn": "格格不入"
+    },
+    {
+     "n": 28,
+     "title": "For the Birds",
+     "cn": "为了鸟儿"
+    },
+    {
+     "n": 29,
+     "title": "Where There's Smoke...",
+     "cn": "无风不起浪"
+    },
+    {
+     "n": 30,
+     "title": "Dream a Little Dream",
+     "cn": "做个小梦"
+    }
+   ]
+  },
+  {
+   "id": "ec",
+   "short": "Everyday Conversations",
+   "level": "生活职场",
+   "title": "Everyday Conversations · 美式日常会话",
+   "tagline": "30 段成年人的日常场景对话：问候、看病、问路、购物、度假、婚礼，从学校走进城市生活",
+   "source": "美国国务院 Everyday Conversations 公有领域教材 · AI 生成真人场景剧",
+   "units": [
+    {
+     "id": "c1",
+     "title": "介绍与寒暄",
+     "range": [
+      1,
+      9
+     ],
+     "focus": "正式与非正式问候、介绍、电话、天气、请求重复"
+    },
+    {
+     "id": "c2",
+     "title": "城里办事",
+     "range": [
+      10,
+      19
+     ],
+     "focus": "点餐、就医、问路、购物、邮局、交通"
+    },
+    {
+     "id": "c3",
+     "title": "休闲与观点",
+     "range": [
+      20,
+      30
+     ],
+     "focus": "爱好、运动、电影、度假、发表看法、给建议"
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "lesson": "Dialogue 1-1",
+     "title": "Formal Greetings",
+     "cn": "正式问候",
+     "grammar": "正式问候 good morning；介绍朋友 This is…；委婉请求 Would you mind…?",
+     "summary": "James 在校园台阶前向 Austin 教授问好，并介绍想申请这所大学的朋友 Emma。",
+     "meta": "6 句对话 · 7 个关键词",
+     "versions": [
+      {
+       "id": "live",
+       "label": "",
+       "video": "courses/ec-01/live.mp4",
+       "srt": "courses/ec-01/live.srt",
+       "poster": "courses/ec-01/live.jpg",
+       "analysis": "courses/ec-01/live.analysis.json",
+       "duration": "1:03"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "lesson": "Dialogue 1-2",
+     "title": "Informal Greetings and Farewells",
+     "cn": "非正式问候与道别"
+    },
+    {
+     "n": 3,
+     "lesson": "Dialogue 1-3",
+     "title": "Formal Introductions",
+     "cn": "正式介绍"
+    },
+    {
+     "n": 4,
+     "lesson": "Dialogue 1-4",
+     "title": "Informal Introductions",
+     "cn": "非正式介绍"
+    },
+    {
+     "n": 5,
+     "lesson": "Dialogue 1-5",
+     "title": "What Time Is It?",
+     "cn": "几点了"
+    },
+    {
+     "n": 6,
+     "lesson": "Dialogue 1-6",
+     "title": "A Telephone Call",
+     "cn": "打电话"
+    },
+    {
+     "n": 7,
+     "lesson": "Dialogue 1-7",
+     "title": "Can You Say That Again?",
+     "cn": "能再说一遍吗"
+    },
+    {
+     "n": 8,
+     "lesson": "Dialogue 1-8",
+     "title": "Coincidences",
+     "cn": "巧合"
+    },
+    {
+     "n": 9,
+     "lesson": "Dialogue 1-9",
+     "title": "Weather Report",
+     "cn": "天气预报"
+    },
+    {
+     "n": 10,
+     "lesson": "Dialogue 2-1",
+     "title": "Ordering a Meal",
+     "cn": "点餐"
+    },
+    {
+     "n": 11,
+     "lesson": "Dialogue 2-2",
+     "title": "At the Doctor's Office",
+     "cn": "看医生"
+    },
+    {
+     "n": 12,
+     "lesson": "Dialogue 2-3",
+     "title": "Asking Directions",
+     "cn": "问路"
+    },
+    {
+     "n": 13,
+     "lesson": "Dialogue 2-4",
+     "title": "Calling for Help",
+     "cn": "求助电话"
+    },
+    {
+     "n": 14,
+     "lesson": "Dialogue 2-5",
+     "title": "At the Supermarket",
+     "cn": "在超市"
+    },
+    {
+     "n": 15,
+     "lesson": "Dialogue 2-6",
+     "title": "Running Errands",
+     "cn": "跑腿办事"
+    },
+    {
+     "n": 16,
+     "lesson": "Dialogue 2-7",
+     "title": "At the Post Office",
+     "cn": "在邮局"
+    },
+    {
+     "n": 17,
+     "lesson": "Dialogue 2-8",
+     "title": "Catching Up After Class",
+     "cn": "课后叙旧"
+    },
+    {
+     "n": 18,
+     "lesson": "Dialogue 2-9",
+     "title": "Shopping",
+     "cn": "购物"
+    },
+    {
+     "n": 19,
+     "lesson": "Dialogue 2-10",
+     "title": "Transportation",
+     "cn": "交通出行"
+    },
+    {
+     "n": 20,
+     "lesson": "Dialogue 3-1",
+     "title": "How Old Are You?",
+     "cn": "你多大了"
+    },
+    {
+     "n": 21,
+     "lesson": "Dialogue 3-2",
+     "title": "At the Movies",
+     "cn": "看电影"
+    },
+    {
+     "n": 22,
+     "lesson": "Dialogue 3-3",
+     "title": "What Are You Good At?",
+     "cn": "你擅长什么"
+    },
+    {
+     "n": 23,
+     "lesson": "Dialogue 3-4",
+     "title": "What's Your Favorite Sport?",
+     "cn": "你最喜欢的运动"
+    },
+    {
+     "n": 24,
+     "lesson": "Dialogue 3-5",
+     "title": "A Night at the Theater",
+     "cn": "剧院之夜"
+    },
+    {
+     "n": 25,
+     "lesson": "Dialogue 3-6",
+     "title": "Taking a Vacation",
+     "cn": "度假"
+    },
+    {
+     "n": 26,
+     "lesson": "Dialogue 3-7",
+     "title": "At the Pet Store",
+     "cn": "在宠物店"
+    },
+    {
+     "n": 27,
+     "lesson": "Dialogue 3-8",
+     "title": "Giving Your Opinion",
+     "cn": "发表看法"
+    },
+    {
+     "n": 28,
+     "lesson": "Dialogue 3-9",
+     "title": "Hobbies",
+     "cn": "爱好"
+    },
+    {
+     "n": 29,
+     "lesson": "Dialogue 3-10",
+     "title": "Weddings",
+     "cn": "婚礼"
+    },
+    {
+     "n": 30,
+     "lesson": "Dialogue 3-11",
+     "title": "Giving Advice",
+     "cn": "给建议"
+    }
+   ]
+  }
+ ]
+}

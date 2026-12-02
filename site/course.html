@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>默识 · 课程</title><link rel="icon" type="image/png" href="assets/moshi-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/app.css">
+<style>
+body{padding-top:var(--header-h)}
+.hdr-center{display:flex;gap:var(--space-4);background:var(--color-house-2);border:1px solid var(--color-line);border-radius:var(--radius-pill);padding:3px}
+.hdr-center button{height:34px;padding:0 var(--space-20);border-radius:var(--radius-pill);font-size:var(--text-small);color:var(--color-text-2)}
+.hdr-center button.on{background:var(--color-text);color:var(--color-house)}
+.hdr-center button:hover:not(.on){color:var(--color-text)}
+
+.band{position:relative;height:460px;overflow:hidden;background:var(--color-house-2)}
+.band img{position:absolute;right:0;top:0;width:min(880px,100%);height:100%;object-fit:cover;object-position:70% 30%;filter:saturate(.95);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 32%);mask-image:linear-gradient(90deg,transparent 0%,#000 32%)}
+.band .field{position:absolute;inset:0;background:radial-gradient(90% 100% at 70% 0%,#2F5D4A 0%,#1B3A30 50%,#120F0D 100%)}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,15,13,.9) 0%,rgba(18,15,13,.55) 38%,rgba(18,15,13,.05) 62%,rgba(18,15,13,0) 100%),linear-gradient(180deg,rgba(18,15,13,.1) 0%,rgba(18,15,13,0) 35%,rgba(18,15,13,.3) 70%,#120F0D 100%)}
+.band .in{position:absolute;inset:0;z-index:2;max-width:var(--page-w);margin:0 auto;padding:0 var(--gutter);display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:var(--space-40)}
+.back{display:inline-flex;align-items:center;gap:var(--space-8);color:var(--color-text-3);font-size:var(--text-small);position:absolute;top:var(--space-24);left:var(--gutter)}
+.back:hover{color:var(--color-text)}
+.band h1{font-family:var(--font-display);font-weight:400;font-size:var(--text-h1);line-height:var(--lh-tight)}
+.band h1 small{font-size:var(--text-h3);color:var(--color-text-2);margin-left:var(--space-12)}
+.band .tag{margin-top:var(--space-12);color:var(--color-text-2);max-width:620px}
+.band .row{margin-top:var(--space-24);display:flex;align-items:center;gap:var(--space-24)}
+.band .nums{display:flex;gap:var(--space-20);font-size:var(--text-small);color:var(--color-text-3)}
+.band .nums b{color:var(--color-text);font-weight:500}
+.band .cast{font-size:var(--text-small);color:var(--color-text-3);letter-spacing:.08em}
+
+.layout{max-width:var(--page-w);margin:0 auto;padding:var(--space-40) var(--gutter) var(--space-96);display:grid;grid-template-columns:280px 1fr;gap:var(--space-48);transition:grid-template-columns var(--dur) var(--ease)}
+.layout.collapsed{grid-template-columns:56px 1fr}
+.toc{position:sticky;top:calc(var(--header-h) + var(--space-24));align-self:start}
+.toc .head{display:flex;align-items:center;justify-content:space-between;height:var(--row-h);padding:0 var(--space-12);color:var(--color-text-3);font-size:var(--text-micro);letter-spacing:.18em}
+.toc .head button{width:32px;height:32px;border-radius:var(--radius-8);display:grid;place-items:center;color:var(--color-text-3)}
+.toc .head button:hover{background:var(--color-house-3);color:var(--color-text)}
+.toc .head button svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.toc a{display:grid;grid-template-columns:32px 1fr auto;align-items:center;height:var(--row-h);padding:0 var(--space-12);border-radius:var(--radius-8);color:var(--color-text-2);font-size:var(--text-small);transition:background var(--dur)}
+.toc a:hover{background:var(--color-house-2);color:var(--color-text)}
+.toc a.on{background:var(--color-house-2);color:var(--color-text)}
+.toc a .n{font-family:var(--font-display);color:var(--color-text-3)}
+.toc a.on .n{color:var(--color-amber)}
+.toc a .r{color:var(--color-text-3);font-size:var(--text-micro)}
+.toc a.lit .r{color:var(--color-amber)}
+.toc a .dot{display:none}
+.collapsed .toc a{grid-template-columns:1fr;justify-items:center;padding:0}
+.collapsed .toc a .t,.collapsed .toc a .r,.collapsed .toc .head span{display:none}
+.collapsed .toc .head{justify-content:center;padding:0}
+
+.unit{padding:var(--space-32) 0 var(--space-24);border-top:1px solid var(--color-line);scroll-margin-top:calc(var(--header-h) + var(--space-16))}
+.unit:first-child{border-top:0;padding-top:0}
+.unit .uh{display:grid;grid-template-columns:240px 1fr;gap:var(--space-24);align-items:baseline;margin-bottom:var(--space-20)}
+.unit .uh .num{font-family:var(--font-display);font-size:var(--text-h1);line-height:1;color:var(--color-text-3)}
+.unit .uh .num b{font-weight:400;color:var(--color-text);font-size:var(--text-h2);margin-left:var(--space-8)}
+.unit .uh .focus{color:var(--color-text-2);font-size:var(--text-small)}
+.unit .uh .focus span{color:var(--color-text-3);margin-left:var(--space-12)}
+.row{display:grid;grid-template-columns:240px 1fr;gap:var(--space-24);align-items:center;min-height:var(--row-h);padding:var(--space-12) 0;border-radius:var(--radius-12);transition:background var(--dur)}
+.row.ep{padding:var(--space-12);margin:0 calc(-1 * var(--space-12))}
+.row.ep:hover{background:var(--color-house-2)}
+.row .thumb{width:240px;height:135px;border-radius:var(--radius-8);overflow:hidden;position:relative;background:var(--color-house-2)}
+.row .thumb img{width:100%;height:100%;object-fit:cover;transition:transform 500ms var(--ease)}
+.row.ep:hover .thumb img{transform:scale(1.04)}
+.row .thumb .dur{position:absolute;right:8px;bottom:8px;font-size:var(--text-micro);padding:2px 8px;border-radius:var(--radius-4);background:rgba(18,15,13,.7);font-family:var(--font-mono)}
+.row .thumb .play{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:opacity var(--dur)}
+.row.ep:hover .thumb .play{opacity:1}
+.row .thumb .play i{width:44px;height:44px;border-radius:50%;background:var(--color-amber);display:grid;place-items:center}
+.row .thumb .play i::after{content:"";margin-left:3px;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent var(--color-amber-ink)}
+.row .ep-n{font-size:var(--text-micro);letter-spacing:.14em;color:var(--color-amber)}
+.row h3{font-family:var(--font-display);font-weight:400;font-size:var(--text-h3);margin-top:var(--space-4)}
+.row h3 span{color:var(--color-text-2);font-size:var(--text-body);margin-left:var(--space-12)}
+.row .sum{color:var(--color-text-2);font-size:var(--text-small);margin-top:var(--space-4)}
+.row .gram{color:var(--color-text-3);font-size:var(--text-small);margin-top:var(--space-4)}
+.row .state{margin-top:var(--space-12);display:flex;align-items:center;gap:var(--space-12);font-size:var(--text-micro);color:var(--color-text-3)}
+.row .state .steps{display:flex;gap:3px;width:120px}
+.row .state .steps i{flex:1;height:3px;border-radius:2px;background:var(--color-line)}
+.row .state .steps i.done{background:var(--color-green)} .row .state .steps i.cur{background:var(--color-amber)}
+.row .state .done-lbl{color:var(--color-green)}
+.row.soon .slate,.row.review .slate{width:240px;height:135px;border-radius:var(--radius-8);background:var(--color-house-2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--space-4);color:var(--color-text-3);font-size:var(--text-small)}
+.row.soon .slate b{font-family:var(--font-display);font-weight:400;font-size:var(--text-h2);color:var(--color-text-2);line-height:1.1}
+.row.soon .names{color:var(--color-text-3);font-size:var(--text-small)}
+.row.soon .names .short{display:block;line-height:1.7}
+.row.soon .names .all{display:none;margin-top:var(--space-8);line-height:1.9}
+.row.soon.open .names .all{display:block}
+.row.soon .names b{font-weight:400;color:var(--color-text-2)}
+.row.soon .names .cnt{white-space:nowrap}
+.row.soon{cursor:pointer}
+.row.soon .all .u{display:grid;grid-template-columns:120px 1fr;gap:var(--space-12)}
+.row.soon .all .u i{font-style:normal;color:var(--color-text-3);font-family:var(--font-display)}
+.row.review .slate{color:var(--color-text-2)}
+.row.review .slate svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6}
+.row.review .txt{font-size:var(--text-small);color:var(--color-text-3)}
+.row.review .txt b{font-weight:400;color:var(--color-text-2)}
+.row.review.on{cursor:pointer;padding:var(--space-12);margin:0 calc(-1 * var(--space-12))}
+.row.review.on .slate{background:var(--color-amber);color:var(--color-amber-ink)}
+.row.review.on:hover{background:var(--color-house-2)}
+.unit .uh .focus .lock{display:block;margin-top:var(--space-4);color:var(--color-text-3);font-size:var(--text-micro)}
+.toc a.soon{color:var(--color-text-3)}
+.toc a.soon .n{opacity:.6}
+.toc .grp{height:var(--row-h);display:flex;align-items:center;padding:0 var(--space-12);color:var(--color-text-3);font-size:var(--text-micro);letter-spacing:.18em;border-top:1px solid var(--color-line);margin-top:var(--space-8)}
+.collapsed .toc .grp{display:none}
+</style>
+<link rel="stylesheet" href="assets/mobile.css"></head>
+<body class="course">
+<section class="band" id="band"></section>
+<div class="layout" id="layout">
+  <aside class="toc" id="toc"></aside>
+  <main id="main"></main>
+</div>
+<div class="footer">剧本来自 VOA Learning English 与美国国务院 Everyday Conversations 公有领域教材 · 画面为 AI 生成</div>
+<script src="data/courses.js"></script><script src="data/lessons.js"></script><script src="js/shared.js"></script>
+<script>
+const S=State.get();
+let sid=qs('series')||'lle1';
+renderHeader({solid:true,center:Cat.series.map(s=>`<button data-s="${s.id}">${s.short}</button>`).join('')});
+const tabs=document.querySelectorAll('.hdr-center button');
+tabs.forEach(b=>b.addEventListener('click',()=>{sid=b.dataset.s;history.replaceState(null,'',`?series=${sid}`);render();scrollTo(0,0)}));
+const layout=document.getElementById('layout');
+if(localStorage.getItem('moshi.toc')==='c')layout.classList.add('collapsed');
+
+function lessonState(l){const p=S.progress[l.lid];if(!p)return{lbl:'开始',step:0};if(p.done)return{lbl:'已完成',step:7,done:true};return{lbl:`学到第 ${p.step} 步 · ${Cat.stepNames[p.step-1]}`,step:p.step}}
+function render(){
+  const s=Cat.bySeries(sid);tabs.forEach(b=>b.classList.toggle('on',b.dataset.s===sid));
+  document.title=`默识 · ${s.short}`;
+  const made=Cat.made(s);const done=made.filter(l=>(S.progress[l.lid]||{}).done).length;
+  const cont=S.last&&Cat.lessonByLid(S.last.lid).series.id===sid?S.last:null;
+  let cta;
+  if(cont){const l=Cat.lessonByLid(cont.lid).lesson;cta=`<a class="btn btn-amber" href="lesson.html?id=${cont.lid}&step=${cont.step}">继续 · 第 ${l.n} 集 第 ${cont.step} 步</a>`}
+  else if(made.length)cta=`<a class="btn btn-amber" href="lesson.html?id=${made[0].lid}">从第 ${made[0].n} 集开始</a>`;
+  else cta=`<span class="btn btn-ghost">制作中 · 即将开播</span>`;
+  document.getElementById('band').innerHTML=`${made.length?`<img src="${made[0].poster}" alt="">`:'<div class="field"></div>'}
+    <div class="in"><a class="back" href="index.html">← 首页</a>
+      <h1>${s.title}<small>${s.level}</small></h1><div class="tag">${s.tagline}</div>
+      <div class="row">${cta}<div class="nums"><span><b>${s.lessons.length}</b> ${sid==='ec'?'段':'课'}</span><span><b>${s.units.length}</b> ${sid==='ec'?'章':'单元'}</span><span>已上线 <b>${made.length}</b></span><span>我的进度 <b>${done}</b> / ${s.lessons.length}</span></div><div class="cast">${Cat.cast[sid]}</div></div></div>`;
+  // toc
+  const ulbl=sid==='ec'?'章节':'单元';
+  const soonR=Cat.soonRange(s);const hasMade=u=>s.lessons.some(l=>l.lid&&l.n>=u.range[0]&&l.n<=u.range[1]);
+  const tocRow=(u,i)=>`<a href="#${hasMade(u)?u.id:'soon'}" data-u="${hasMade(u)?u.id:'soon'}" class="${(S.units||{})[`${sid}~${u.id}`]?'lit':''} ${hasMade(u)?'':'soon'}"><span class="n">${String(i+1).padStart(2,'0')}</span><span class="t">${u.title}</span><span class="r">${(S.units||{})[`${sid}~${u.id}`]?'★':u.range[0]+'–'+u.range[1]}</span></a>`;
+  document.getElementById('toc').innerHTML=`<div class="head"><span>${ulbl}目录</span><button id="tocBtn" title="收起目录"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button></div>`+
+    s.units.map((u,i)=>hasMade(u)?tocRow(u,i):'').join('')+(soonR&&soonR.units.length?`<div class="grp">即将上线</div>`+s.units.map((u,i)=>hasMade(u)?'':tocRow(u,i)).join(''):'');
+  document.getElementById('tocBtn').addEventListener('click',()=>{layout.classList.toggle('collapsed');localStorage.setItem('moshi.toc',layout.classList.contains('collapsed')?'c':'o')});
+  // main
+  const ucn=sid==='ec'?'章':'单元';
+  const soonRow=soonR?`<section class="unit" id="soon"><div class="row soon" onclick="this.classList.toggle('open')"><div class="slate"><b>${soonR.a}–${soonR.b}</b>即将上线</div>
+      <div class="names"><span class="short"><b>第 ${soonR.a}–${soonR.b} ${sid==='ec'?'段':'课'}</b> · <span class="cnt">${soonR.n} ${sid==='ec'?'段':'课'}</span>${soonR.units.length?` · <span class="cnt">${soonR.units.length} 个${ulbl}</span>`:''} · 制作中，按${ulbl}陆续上线 · 点开看${ulbl}规划</span>
+      <span class="all">${soonR.units.map(u=>`<div class="u"><i>${u.range[0]}–${u.range[1]}</i><span><b>${u.title}</b>${u.focus?` · ${u.focus}`:''}</span></div>`).join('')}</span></div></div></section>`:'';
+  document.getElementById('main').innerHTML=s.units.map((u,i)=>{
+    const ls=s.lessons.filter(l=>l.n>=u.range[0]&&l.n<=u.range[1]);
+    const madeL=ls.filter(l=>l.lid);if(!madeL.length)return '';
+    const rows=madeL.map(l=>{const st=lessonState(l);return `<a class="row ep" href="lesson.html?id=${l.lid}${st.step&&!st.done?`&step=${st.step}`:''}">
+      <div class="thumb"><img src="${l.poster}" alt=""><span class="dur">${l.duration}</span><span class="play"><i></i></span></div>
+      <div><div class="ep-n">第 ${l.n} 集</div><h3>${l.title}<span>${l.cn}</span></h3>
+        ${l.summary?`<div class="sum">${l.summary}</div>`:''}${l.grammar?`<div class="gram">语法 · ${l.grammar}</div>`:''}
+        <div class="state"><span class="steps">${Cat.stepNames.map((n,k)=>`<i class="${st.done||k+1<st.step?'done':k+1===st.step?'cur':''}"></i>`).join('')}</span><span class="${st.done?'done-lbl':''}">${st.lbl}</span><span>· ${Cat.meta(l)}</span></div></div></a>`}).join('');
+    const unlocked=madeL.every(l=>(S.progress[l.lid]||{}).done);
+    const lit=(S.units||{})[`${sid}~${u.id}`];
+    const review=unlocked?`<a class="row review on" href="lesson.html?review=${sid}~${u.id}"><div class="slate"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.4 6.7 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg>${ulbl}复习</div>
+      <div><div class="ep-n">${ulbl}复习 · 12 题</div><h3>${u.title}<span>词汇抽查 + 连读 + 句子重组</span></h3><div class="sum">${lit?`已点亮 · ${lit.score} 分 · 可再练`:`已解锁 · 覆盖已上线的 ${madeL.length} 集`}${madeL.length<ls.length?` · 余下 ${ls.length-madeL.length} 集上线后补入`:''}</div></div></a>`:'';
+    const lock=unlocked?'':`<span class="lock">学完本${ucn}已上线的 ${madeL.length} 集后解锁${ulbl}复习</span>`;
+    return `<section class="unit" id="${u.id}"><div class="uh"><div class="num">${String(i+1).padStart(2,'0')}<b>${u.title}</b></div><div class="focus">${u.focus||`第 ${u.range[0]}–${u.range[1]} 课`}<span>${u.focus?`第 ${u.range[0]}–${u.range[1]} 课`:''}</span>${lock}</div></div>${rows}${review}</section>`;
+  }).join('')+soonRow;
+  // toc highlight on scroll
+  const links=[...document.querySelectorAll('.toc a')];
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.dataset.u===e.target.id))}})},{rootMargin:'-20% 0px -70% 0px'});
+  document.querySelectorAll('.unit').forEach(u=>io.observe(u));
+  links[0]&&links[0].classList.add('on');
+}
+render();
+</script>
+</body></html>

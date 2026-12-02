@@ -1,0 +1,42 @@
+/* 默识 · 方向 A「剧场」 design tokens. Palette sampled from the three stills:
+   mustard coat, brick, green door, tweed; the house is a warm near-black. */
+:root{
+  --color-house:#120F0D;            /* page ground: the dark house */
+  --color-house-2:#1A1613;          /* raised surface */
+  --color-house-3:#241F1B;          /* hover / inset */
+  --color-line:rgba(243,234,220,.10);
+  --color-line-strong:rgba(243,234,220,.22);
+  --color-text:#F3EADC;             /* primary: warm paper white */
+  --color-text-2:#C2B5A3;           /* definitions / secondary */
+  --color-text-3:#A3978A;           /* notes; 5.6:1 on house, holds on the lit room */
+  --color-amber:#E6B04E;            /* the coat: action, current step */
+  --color-amber-ink:#2A1E08;
+  --color-brick:#C9664A;            /* 易错 / wrong */
+  --color-green:#5E9B7E;            /* done / right */
+  --color-green-ink:#3D6E55;        /* green for text on the cream card, 5.1:1 */
+  --color-card:#F5EEE2;             /* index card under the projector */
+  --color-card-2:#EADFCF;
+  --color-card-ink:#1E1915;
+  --color-card-ink-2:#5B5047;
+  --color-card-ink-3:#73665A;         /* 4.8:1 on card */
+  --color-brick-ink:#A3452B;        /* brick for text on the cream card, 5:1 */
+  --color-card-line:rgba(30,25,21,.5); /* strokes on the cream card, 3.2:1 */
+  --color-mask:rgba(8,6,5,.72);
+  --color-screen-fade:linear-gradient(180deg,rgba(18,15,13,0) 0%,rgba(18,15,13,.55) 55%,#120F0D 100%);
+
+  --font-display:"Iowan Old Style","Palatino","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --font-ui:-apple-system,"PingFang SC","Helvetica Neue","Noto Sans CJK SC",sans-serif;
+  --font-mono:"SF Mono",Menlo,monospace;
+
+  --text-hero:72px; --text-h1:44px; --text-h2:30px; --text-h3:22px;
+  --text-body:16px; --text-small:14px; --text-micro:12px; --text-sub:26px; --text-sentence:34px;
+  --lh-tight:1.1; --lh-text:1.55;
+
+  --space-4:4px; --space-8:8px; --space-12:12px; --space-16:16px; --space-20:20px; --space-24:24px;
+  --space-32:32px; --space-40:40px; --space-48:48px; --space-64:64px; --space-96:96px;
+  --radius-4:4px; --radius-8:8px; --radius-12:12px; --radius-16:16px; --radius-pill:999px;
+  --row-h:56px; --header-h:64px; --page-w:1280px; --gutter:80px;
+  --shadow-card:0 24px 60px rgba(0,0,0,.45);
+  --shadow-soft:0 8px 24px rgba(0,0,0,.35);
+  --ease:cubic-bezier(.2,.7,.2,1); --dur:220ms;
+}

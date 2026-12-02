@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>默识 · 首页</title>
+<link rel="icon" type="image/png" href="assets/moshi-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/app.css">
+<style>
+/* first screen = title card + continue strip + the three doors; nothing else above the fold */
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;gap:var(--space-32);padding:calc(var(--header-h) + var(--space-32)) 0 var(--space-48)}
+.hero .pic{position:absolute;left:0;right:0;top:0;height:min(54vh,520px);overflow:hidden;z-index:0}
+.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;filter:saturate(.92)}
+.hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,15,13,.35) 0%,rgba(18,15,13,.1) 30%,rgba(18,15,13,.55) 62%,#120F0D 100%)}
+.hero .copy{position:relative;z-index:2;text-align:center;padding:0 var(--gutter)}
+.hero h1{font-family:var(--font-display);font-size:var(--text-hero);line-height:var(--lh-tight);font-weight:400;letter-spacing:.02em;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.hero h1 em{font-style:normal;color:var(--color-amber)}
+.hero p{margin-top:var(--space-16);font-size:var(--text-h3);color:var(--color-text-2);font-weight:300;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+
+/* continue strip: one slim line between the title and the doors */
+.cont{position:relative;z-index:3;margin:0 auto;width:calc(100% - 2 * var(--gutter));max-width:960px;display:flex;align-items:center;gap:var(--space-20);background:var(--color-house-2);border:1px solid var(--color-line);border-radius:var(--radius-16);padding:var(--space-12) var(--space-20) var(--space-12) var(--space-12);box-shadow:var(--shadow-card)}
+.cont .thumb{width:112px;height:63px;border-radius:var(--radius-8);overflow:hidden;flex:none}
+.cont .thumb img{width:100%;height:100%;object-fit:cover}
+.cont .meta{flex:1;min-width:0;display:flex;align-items:baseline;gap:var(--space-16);flex-wrap:wrap}
+.cont .title{font-family:var(--font-display);font-size:var(--text-h3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cont .where{color:var(--color-text-2);font-size:var(--text-small)}
+.steps{display:flex;gap:var(--space-4);width:120px;flex:none}
+.steps i{flex:1;height:3px;border-radius:var(--radius-pill);background:var(--color-line)}
+.steps i.done{background:var(--color-green)} .steps i.cur{background:var(--color-amber)}
+
+.series{position:relative;z-index:2;width:100%;max-width:var(--page-w);margin:0 auto;padding:0 var(--gutter)}
+.series .lead{text-align:center;color:var(--color-text-3);font-size:var(--text-small);letter-spacing:.2em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-24);margin-top:var(--space-16)}
+.card{position:relative;height:clamp(380px,48vh,520px);border-radius:var(--radius-16);overflow:hidden;background:var(--color-house-2);display:flex;flex-direction:column;justify-content:flex-end;transition:transform var(--dur) var(--ease),box-shadow var(--dur)}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-card)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 600ms var(--ease)}
+.card:hover img{transform:scale(1.04)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,15,13,.05) 0%,rgba(18,15,13,.2) 40%,rgba(18,15,13,.92) 78%,#120F0D 100%)}
+.card .body{position:relative;z-index:2;padding:var(--space-24)}
+.card .lvl{display:flex;align-items:baseline;gap:var(--space-12);flex-wrap:wrap}
+.card .lvl span{white-space:nowrap}
+.card .lvl b.long{font-size:var(--text-h2);white-space:nowrap}
+.card .lvl b{font-family:var(--font-display);font-weight:400;font-size:var(--text-h1);line-height:1}
+.card .lvl span{font-size:var(--text-small);color:var(--color-amber);letter-spacing:.1em}
+.card h3{margin-top:var(--space-12);font-family:var(--font-display);font-weight:400;font-size:var(--text-h3);line-height:1.3}
+.card .tag{margin-top:var(--space-8);color:var(--color-text-2);font-size:var(--text-small);line-height:1.5;min-height:42px;text-wrap:pretty}
+.card .tag nobr{white-space:nowrap}
+.card .nums{margin-top:var(--space-16);display:flex;gap:var(--space-16);font-size:var(--text-small);color:var(--color-text-3)}
+.card .nums b{color:var(--color-text);font-weight:500}
+.card .prog{margin-top:var(--space-12);display:flex;align-items:center;gap:var(--space-12);font-size:var(--text-micro);color:var(--color-text-3)}
+.card .prog .bar{flex:1}
+.card.soon img{object-position:72% 50%;filter:saturate(.6) brightness(.85)}
+.card.soon .tint{position:absolute;inset:0;background:linear-gradient(180deg,rgba(47,93,74,.55),rgba(27,58,48,.35) 50%,rgba(18,15,13,0) 100%);mix-blend-mode:multiply}
+.card.soon .big{position:absolute;top:24px;left:24px;z-index:2}
+.pill-solid{background:var(--color-house);color:var(--color-text);height:28px}
+.card.soon .lvl span{color:var(--color-text-3)}
+@media (max-height:820px){.hero{gap:var(--space-20)}.card .tag{display:none}}
+</style>
+<link rel="stylesheet" href="assets/mobile.css"></head>
+<body>
+<section class="hero">
+  <div class="pic"><img src="media/ec-01.jpg" alt=""></div>
+  <div class="copy">
+    <h1 data-role="title">走进一部剧，<em>学会说话</em>。</h1>
+    <p data-role="reader">真人短剧当课本：看一集、跟读、记词、练习，一节课六步约 12 分钟。</p>
+  </div>
+  <a class="cont" id="cont" href="lesson.html"></a>
+  <section class="series">
+    <div class="lead">三部剧 · 选一部开始</div>
+    <div class="grid" id="grid"></div>
+  </section>
+</section>
+<div class="footer">剧本来自 VOA Learning English 与美国国务院 Everyday Conversations 公有领域教材 · 画面为 AI 生成</div>
+
+<script src="data/courses.js"></script><script src="js/shared.js"></script>
+<script>
+renderHeader({});
+const hdr=document.querySelector('.hdr');addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>40));
+const S=State.get();
+// continue bar
+const cont=document.getElementById('cont');
+if(S.last){const {series:s,lesson:l}=Cat.lessonByLid(S.last.lid);const p=S.progress[S.last.lid]||{step:1};
+  cont.href=`lesson.html?id=${S.last.lid}&step=${p.step}`;
+  cont.innerHTML=`<div class="thumb"><img src="${l.poster}" alt=""></div>
+   <div class="meta"><span class="eyebrow">继续学习</span><span class="title">${s.short} · 第 ${l.n} 集 · ${l.title}<span class="t3">　${l.cn}</span></span>
+   <span class="where">上次停在第 ${p.step} 步 · ${Cat.stepNames[p.step-1]}</span></div>
+   <span class="steps">${Cat.stepNames.map((n,i)=>`<i class="${i+1<p.step?'done':i+1===p.step?'cur':''}"></i>`).join('')}</span>
+   <span class="btn btn-amber btn-sm">继续 · 第 ${p.step} 步</span>`;
+}else cont.remove();
+// series cards
+const g=document.getElementById('grid');
+const sub=s=>s.title.split(' · ').filter(x=>x!==s.short).join(' · ')||s.level;
+const tag=s=>s.tagline.replace(/(新生活学会日常对话|真实语速|城市生活|问候、看病、问路)/g,'<nobr>$1</nobr>');
+Cat.series.forEach(s=>{
+  const made=Cat.made(s);const done=made.filter(l=>(S.progress[l.lid]||{}).done).length;
+  const first=made[0];const a=document.createElement('a');
+  if(!made.length){a.className='card soon';a.href=`course.html?series=${s.id}`;
+    a.innerHTML=`<img src="media/lle1-02.jpg" alt=""><div class="tint"></div><div class="big"><span class="pill pill-solid">即将开播 · Anna 的故事继续</span></div><div class="body"><div class="lvl"><b>${s.short}</b><span>${s.level}</span></div><h3>${sub(s)}</h3><div class="tag">${tag(s)}</div>
+    <div class="nums"><span><b>${s.lessons.length}</b> 课</span><span><b>${s.units.length}</b> 单元</span><span>已上线 <b>0</b></span></div>
+    <div class="prog"><span>制作中</span><div class="bar"><i style="width:0"></i></div><span>0 / ${s.lessons.length}</span></div></div>`;
+  }else{a.className='card';a.href=`course.html?series=${s.id}`;
+    const long=s.short.length>8;
+    a.innerHTML=`<img src="${first.poster}" alt=""><div class="body"><div class="lvl"><b class="${long?'long':''}">${s.short}</b><span>${s.level}</span></div><h3>${sub(s)}</h3><div class="tag">${tag(s)}</div>
+    <div class="nums"><span><b>${s.lessons.length}</b> ${s.id==='ec'?'段':'课'}</span><span><b>${s.units.length}</b> ${s.id==='ec'?'章':'单元'}</span><span>已上线 <b>${made.length}</b></span></div>
+    <div class="prog"><span>我的进度</span><div class="bar"><i style="width:${Math.round(done/s.lessons.length*100)}%"></i></div><span>${done} / ${s.lessons.length}</span></div></div>`;
+  }
+  g.appendChild(a);
+});
+</script>
+</body></html>

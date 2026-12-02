@@ -1,0 +1,115 @@
+1
+00:00:08,326 --> 00:00:10,706
+Good morning, Professor Austin, how are you doing?
+早上好，Austin 教授，您最近怎么样？
+
+2
+00:00:11,006 --> 00:00:12,226
+Good morning, James.
+早上好，James。
+
+3
+00:00:12,426 --> 00:00:14,186
+I am doing well. And you?
+我很好。你呢？
+
+4
+00:00:15,006 --> 00:00:16,226
+I'm great, thank you.
+我很好，谢谢。
+
+5
+00:00:16,706 --> 00:00:18,046
+This is my friend Emma.
+这是我的朋友 Emma。
+
+6
+00:00:18,586 --> 00:00:20,746
+She is thinking about applying to this college.
+她在考虑申请这所大学。
+
+7
+00:00:20,966 --> 00:00:22,326
+She has a few questions.
+她有几个问题。
+
+8
+00:00:22,646 --> 00:00:24,766
+Would you mind telling us about the process, please?
+您能给我们讲讲申请流程吗？
+
+9
+00:00:26,946 --> 00:00:29,706
+Hello, Emma! It's a pleasure to meet you.
+你好，Emma！很高兴认识你。
+
+10
+00:00:29,926 --> 00:00:31,886
+I'm more than happy to speak with you.
+我非常乐意和你聊聊。
+
+11
+00:00:32,146 --> 00:00:34,126
+Please stop by my office next week.
+下周请到我办公室来一趟。
+
+12
+00:00:34,946 --> 00:00:36,826
+It's a pleasure to meet you, professor.
+很高兴认识您，教授。
+
+13
+00:00:36,946 --> 00:00:39,006
+Thank you so much for helping us.
+非常感谢您帮我们。
+
+14
+00:00:39,646 --> 00:00:40,666
+Don't mention it.
+不客气。
+
+15
+00:00:40,866 --> 00:00:43,626
+Hopefully, I will be able to answer your questions!
+希望我能回答你的问题！
+
+16
+00:00:45,708 --> 00:00:46,908
+Key words.
+关键词
+
+17
+00:00:48,008 --> 00:00:48,808
+greeting
+问候
+
+18
+00:00:50,058 --> 00:00:51,098
+professor
+教授
+
+19
+00:00:52,348 --> 00:00:53,308
+apply
+申请
+
+20
+00:00:54,558 --> 00:00:55,678
+process
+流程；过程
+
+21
+00:00:56,928 --> 00:00:57,968
+pleasure
+荣幸；愉快
+
+22
+00:00:59,218 --> 00:01:00,258
+stop by
+顺道拜访
+
+23
+00:01:01,508 --> 00:01:02,708
+Don't mention it
+不客气
+

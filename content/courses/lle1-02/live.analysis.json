@@ -1,0 +1,237 @@
+{
+ "keywords": [
+  {
+   "word": "new to",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "对……不熟悉；刚接触",
+   "definition_en": "unfamiliar with or having recently arrived in a place",
+   "usage_note": "常用于介绍某人刚到一个城市、学校或工作岗位。与“new at”相比，“new to”更强调地点或领域的不熟悉。",
+   "common_mistake": "中国学习者常误用为“new in D.C.”来表达“刚到”，实际上“new to D.C.”更自然。",
+   "more_examples": [
+    "She's new to this job, so please be patient.",
+    "I'm new to the city and still learning my way around."
+   ]
+  },
+  {
+   "word": "here I come",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "informal",
+   "definition_cn": "我来了；我这就去",
+   "definition_en": "an exclamation indicating one is arriving or about to arrive",
+   "usage_note": "常用于兴奋或决然地表示将前往某处，语气轻松有活力。常见于口语和儿童文学。",
+   "common_mistake": "中国学习者可能逐字翻译为“我在这里来”，这是错误的。它是固定的倒装结构，意为“我来了”。",
+   "more_examples": [
+    "Watch out, world — here I come!",
+    "The train is leaving? Here I come!"
+   ]
+  },
+  {
+   "word": "have to go",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "得走了；必须离开",
+   "definition_en": "must leave or depart",
+   "usage_note": "用于礼貌地表示需要结束谈话或离开某地。比“must go”更口语化、更常用。",
+   "common_mistake": "学习者有时混淆“have to”和“must”。“have to go”更强调客观原因或日常需要，语气更柔和。",
+   "more_examples": [
+    "It's getting late — I have to go.",
+    "Sorry, I have to go now. I have a meeting."
+   ]
+  },
+  {
+   "word": "at work",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "在工作；在上班",
+   "definition_en": "at one's place of employment or engaged in one's job",
+   "usage_note": "固定搭配，表示人正在工作场所或处于工作状态。不要与“in work”（有工作）混淆。",
+   "common_mistake": "中国学习者有时会把“at work”误写为“in work”。“in work”表示“有工作（就业状态）”，而“at work”表示“正在上班”。",
+   "more_examples": [
+    "You can call your mom at work if it's urgent.",
+    "He's at work until six, so he can't answer his phone."
+   ]
+  },
+  {
+   "word": "nice to meet you",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "很高兴认识你",
+   "definition_en": "a polite expression used when meeting someone for the first time",
+   "usage_note": "仅在初次见面时使用。若再次见面，应用“nice to see you”。",
+   "common_mistake": "很多学习者与熟人见面时也说“nice to meet you”，这是错误的。第二次及以后见面应说“nice to see you again”。",
+   "more_examples": [
+    "Nice to meet you — I've heard a lot about you.",
+    "It was nice to meet you. Let's keep in touch."
+   ]
+  },
+  {
+   "word": "remember to",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "记得去做某事",
+   "definition_en": "not to forget to do something",
+   "usage_note": "后接动词不定式（to do），表示“记得要去做某事”。与“remember doing”（记得做过某事）意思不同。",
+   "common_mistake": "学习者常混淆“remember to do”（还没做）和“remember doing”（已经做了）。",
+   "more_examples": [
+    "Remember to lock the door when you leave.",
+    "Did you remember to call your mother?"
+   ]
+  }
+ ],
+ "knowledge_points": [
+  {
+   "title": "be new to + 地点/领域",
+   "type": "expression",
+   "explanation": "“be new to” 表示“对……不熟悉、刚来某地或刚接触某事物”，不同于中文思维中习惯说“我是新来的”，英文用形容词 “new” 加介词 “to” 引出对象。中国学习者容易逐字翻译成 “I just came to D.C.” 或误解为 “我是新的”，而实际上这是极其高频和地道的表达，既可用于地点，也可用于技能或领域，强调“不熟悉”的状态。",
+   "examples": [
+    "She is new to D.C."
+   ],
+   "extended_examples": [
+    "I'm new to this job, so please be patient.",
+    "He's new to the city and doesn't know anyone yet."
+   ]
+  },
+  {
+   "title": "I am in + 公寓/房间号 表示居住位置",
+   "type": "expression",
+   "explanation": "英文中表示“我住在某号公寓/房间”时，常用 “I am in + 房号/楼号”，介词用 “in” 而非 “at” 或 “on”。中国学习者容易说成 “I live in B4” 虽然也对，但在邻里介绍、宿舍楼场景中，“I am in B4” 是更自然、更简洁的口语表达，表示“我被分配/居住在某个单元”。注意 “in” 表示在某个空间内部。",
+   "examples": [
+    "I am in apartment B4.",
+    "I am in apartment C2.",
+    "And I am in Apartment D7."
+   ],
+   "extended_examples": [
+    "Which dorm are you in?",
+    "I'm in Room 305, on the third floor."
+   ]
+  },
+  {
+   "title": "remember to do sth 表“记得要去做某事”",
+   "type": "grammar",
+   "explanation": "“remember to do” 表示“记得去做某件事”，强调这件事还未发生，需要去执行。中国学习者容易与 “remember doing” 混淆，后者表示“记得做过某事”，事情已经发生。字幕中 “Remember to call Marsha at work” 就是在提醒对方接下来要打电话，动作尚未发生。这个动词不定式与动名词的语义差异是中国学生的经典难点，需要结合动作是否发生来判断。",
+   "examples": [
+    "Remember to call Marsha at work."
+   ],
+   "extended_examples": [
+    "Remember to lock the door before you leave.",
+    "I remember locking the door, but I'm not sure."
+   ]
+  },
+  {
+   "title": "call sb at work 表示“打电话到某人工作的地方”",
+   "type": "expression",
+   "explanation": "“at work” 在英语中是一个固定搭配，表示“在工作、在上班”，前面加动词 “call” 则表示“打电话到某人工作的地方找某人”。中国学习者容易逐字理解成“在工作时打电话”，或不知道 “at work” 可以与前缀动词搭配使用来表示地点。这个表达在职场和日常交流中非常实用，说明英语中表示“在某地”的介词短语经常直接修饰动词而不需要额外说明。",
+   "examples": [
+    "Remember to call Marsha at work."
+   ],
+   "extended_examples": [
+    "You can reach me at work during the day.",
+    "She called her husband at work to tell him the news."
+   ]
+  },
+  {
+   "title": "Nice to meet you / You too 的初次见面社交回应",
+   "type": "pragmatics",
+   "explanation": "初次见面时用 “Nice to meet you” 表示“很高兴认识你”，对方常回应 “You too” 来省略重复完整句型，意思相当于 “Nice to meet you too”。中国学习者常会在回应时完整重复 “Nice to meet you too”，虽然不算错，但不够口语化和自然。掌握 “You too” 这类简洁的互惠式回应，能让对话更流畅，也体现了英语口语中倾向省略和替代的语用习惯。",
+   "examples": [
+    "Nice to meet you!",
+    "You too, Bye."
+   ],
+   "extended_examples": [
+    "A: Have a great weekend! B: You too!",
+    "A: Good luck on your exam! B: Thanks, you too!"
+   ]
+  }
+ ],
+ "liaisons": [
+  {
+   "original": "She is",
+   "spoken": "she's",
+   "ipa_spoken": "/ʃiz/",
+   "rule": "辅音+元音连读",
+   "explanation": "前一个词以元音音素/i/结尾，后一个词以元音音素/ɪ/开头，两个元音之间自然过渡，中间产生轻微的/j/音连接。训练时注意不要在两个词之间停顿，要一口气读完。",
+   "context_sentence": "She is Anna. She is new to D.C.",
+   "subtitle_index": 1,
+   "more_examples": [
+    "I am from a small town.",
+    "She is nice."
+   ]
+  },
+  {
+   "original": "Where are",
+   "spoken": "where're",
+   "ipa_spoken": "/wɛrər/",
+   "rule": "元音+元音连读",
+   "explanation": "Where以/r/音结尾（美式发音中r音保留），are以元音/ɑr/开头，两者连读时/r/音自然滑入are，形成连贯的/rər/音。美式英语中，以r结尾的词与元音开头的词连读非常普遍。",
+   "context_sentence": "Where are you from?",
+   "subtitle_index": 2,
+   "more_examples": [
+    "You too, Bye.",
+    "here I come!"
+   ]
+  },
+  {
+   "original": "have to",
+   "spoken": "hafta",
+   "ipa_spoken": "/hæftə/",
+   "rule": "弱化连读",
+   "explanation": "have to在口语中常弱读为hafta，/v/音由于后面的清辅音/t/被同化为清音/f/，同时to弱化为/tə/。这是美式口语中极为常见的弱化现象，学习者需要熟悉这种音变才能听懂快速口语。",
+   "context_sentence": "And I am in Apartment D7. I have to go now.",
+   "subtitle_index": 9,
+   "more_examples": [
+    "I want to go.",
+    "I got to leave."
+   ]
+  },
+  {
+   "original": "tell her",
+   "spoken": "teller",
+   "ipa_spoken": "/tɛlər/",
+   "rule": "辅音+元音连读（h不发音）",
+   "explanation": "tell以/l/音结尾，her以/h/音开头，在快速口语中her的/h/常常弱化消失，只剩下/ər/音，于是tell和her连读为/tɛlər/。英语中代词her、him、his等在非重读位置常发生h脱落。",
+   "context_sentence": "Remember to call Marsha at work. Tell her you're here.",
+   "subtitle_index": 11,
+   "more_examples": [
+    "call him",
+    "see her",
+    "told her"
+   ]
+  },
+  {
+   "original": "Nice to",
+   "spoken": "nice tə",
+   "ipa_spoken": "/naɪs tə/",
+   "rule": "弱化（to的元音弱化）",
+   "explanation": "to在非重读位置元音/u/弱化为央元音/ə/，发音变得轻而短。同时nice以/s/音结尾，to的弱化形式/tə/紧接其后，形成自然的辅音连接。学习者需要习惯to在句中几乎总是读作/tə/而不是/tu/。",
+   "context_sentence": "Right, thanks, Pete. Nice to meet you!",
+   "subtitle_index": 12,
+   "more_examples": [
+    "Welcome to D.C.",
+    "nice to see you",
+    "want to go"
+   ]
+  },
+  {
+   "original": "you're here",
+   "spoken": "your here",
+   "ipa_spoken": "/jʊr hɪr/",
+   "rule": "缩约与r音连接",
+   "explanation": "you're是you are的缩约形式，在美式发音中r音明显，与后面的here形成r音与/h/音的过渡。here的/h/可能轻微弱化，使两个词听起来更加连贯。训练时注意you're的r音要发到位并自然滑入here。",
+   "context_sentence": "Remember to call Marsha at work. Tell her you're here.",
+   "subtitle_index": 11,
+   "more_examples": [
+    "they're here",
+    "we're ready",
+    "you're right"
+   ]
+  }
+ ],
+ "_v": 5
+}

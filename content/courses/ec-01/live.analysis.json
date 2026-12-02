@@ -1,0 +1,232 @@
+{
+ "keywords": [
+  {
+   "word": "apply to",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "申请（学校、职位等）",
+   "definition_en": "to make a formal request for admission to a school or a position",
+   "usage_note": "常与college、university、job、visa等搭配。注意apply to后接机构，apply for后接具体事物（如奖学金）。",
+   "common_mistake": "中国学习者常混淆apply to和apply for：apply to a college（申请学校），apply for a scholarship（申请奖学金）。",
+   "more_examples": [
+    "She decided to apply to three universities in the UK.",
+    "I will apply for the marketing position next week."
+   ]
+  },
+  {
+   "word": "Would you mind",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "formal",
+   "definition_cn": "您介意……吗？（礼貌请求）",
+   "definition_en": "a polite way to ask someone to do something or to ask for permission",
+   "usage_note": "后接动名词（doing），不是不定式。用于正式或礼貌场合，比Can you更委婉。",
+   "common_mistake": "中国学习者常误用不定式：Would you mind to tell us...（错误），应为Would you mind telling us...",
+   "more_examples": [
+    "Would you mind opening the window?",
+    "Would you mind if I sat here?"
+   ]
+  },
+  {
+   "word": "stop by",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "informal",
+   "definition_cn": "顺路拜访；顺便过来",
+   "definition_en": "to visit someone briefly, usually without a formal appointment",
+   "usage_note": "表示短暂、非正式的拜访，比visit更随意。常用于口语和日常交流。",
+   "more_examples": [
+    "I'll stop by your house after work.",
+    "Feel free to stop by anytime."
+   ]
+  },
+  {
+   "word": "Don't mention it",
+   "pos": "idiom",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "不客气；别这么说",
+   "definition_en": "a polite response to thanks, meaning 'you're welcome'",
+   "usage_note": "用于回应对方的感谢，相当于You're welcome，但更谦逊。也可用于对方道歉时表示“没关系”。",
+   "common_mistake": "中国学习者有时会直译成“不要提它”，实际是固定习语，不能字面理解。",
+   "more_examples": [
+    "A: Thanks for your help! B: Don't mention it.",
+    "A: Sorry for bothering you. B: Don't mention it."
+   ]
+  },
+  {
+   "word": "It's a pleasure to meet you",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "formal",
+   "definition_cn": "很高兴认识您",
+   "definition_en": "a polite expression used when meeting someone for the first time",
+   "usage_note": "用于初次见面的正式场合。比Nice to meet you更正式、更礼貌。",
+   "more_examples": [
+    "It's a pleasure to meet you, Dr. Chen.",
+    "A pleasure to meet you after hearing so much about you."
+   ]
+  },
+  {
+   "word": "more than happy",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "非常乐意",
+   "definition_en": "very willing or pleased to do something",
+   "usage_note": "后接不定式（to do）。比very happy语气更强，表示极大的乐意或热情。",
+   "more_examples": [
+    "I'm more than happy to help you with your homework.",
+    "She was more than happy to give us a tour."
+   ]
+  }
+ ],
+ "knowledge_points": [
+  {
+   "title": "Would you mind + doing 的礼貌请求结构",
+   "type": "grammar",
+   "explanation": "这是一个极其重要的礼貌请求句型，字面意思是“你介意做某事吗”，但实际功能是委婉地请求对方做某事。中国学习者常犯两个错误：一是在mind后面用了不定式（to do）；二是按中文思维回答“Yes”（表示愿意帮忙），但实际上Yes意味着“我介意”，即拒绝。正确回答应是“No, not at all”或“Of course not”来表示不介意、愿意帮忙。这个结构比直接说“Can you...”要礼貌得多，在正式场合和向上级、陌生人请求时非常常用。",
+   "examples": [
+    "Would you mind telling us about the process, please?"
+   ],
+   "extended_examples": [
+    "Would you mind opening the window?",
+    "Would you mind if I sat here?"
+   ]
+  },
+  {
+   "title": "“stop by” 短语动词表示顺路拜访",
+   "type": "expression",
+   "explanation": "“stop by”是一个高频口语短语动词，意思是“顺便到访、短暂停留”，它传达的是一种非正式、不刻意的语气。中国学习者往往只会用“visit”或“come to my office”，而“stop by”包含了一种“不用专门约时间、随时路过就可以来”的轻松感。在教授对学生说“Please stop by my office”时，这个表达既体现了友好和开放的态度，又不会给学生太大压力。理解这种微妙的语感差异对提升口语自然度非常重要。",
+   "examples": [
+    "Please stop by my office next week."
+   ],
+   "extended_examples": [
+    "I'll stop by your house after work.",
+    "Feel free to stop by anytime."
+   ]
+  },
+  {
+   "title": "“Don't mention it” 回应感谢的英式表达",
+   "type": "expression",
+   "explanation": "“Don't mention it”是用来回应“Thank you”的一种礼貌用语，字面意思是“别提它了”，实际含义是“不用谢、小事一桩”。中国学习者通常只掌握“You're welcome”，但英语母语者在日常交流中有大量多样的回应方式。“Don't mention it”传递出一种“这件事不值得你专门道谢”的谦逊态度，比“You're welcome”更口语化，也更有人情味。这种表达在英式英语中尤其常见，学会它可以让对话听起来更加自然地道。",
+   "examples": [
+    "Don't mention it."
+   ],
+   "extended_examples": [
+    "—Thanks for the ride. —Don't mention it.",
+    "—I really appreciate your help. —Don't mention it at all."
+   ]
+  },
+  {
+   "title": "“more than happy” 强调程度的委婉加强表达",
+   "type": "expression",
+   "explanation": "“more than happy to do something”是一个固定表达，意思是“非常乐意做某事”。中国学习者容易误以为“more than”只能用于比较级结构，但实际上它在这里是副词性的强调，修饰happy这个形容词，表示程度超过了一般的“happy”。这种用法比单独说“I'm happy to...”或“I'm very happy to...”语气更加热情和真诚。在正式或半正式场合，用“more than happy”回应请求会显得格外有礼貌和乐于助人。",
+   "examples": [
+    "I'm more than happy to speak with you."
+   ],
+   "extended_examples": [
+    "I'd be more than happy to help you with your homework.",
+    "She was more than willing to give us a tour."
+   ]
+  },
+  {
+   "title": "“It's a pleasure to meet you” 正式场合的问候公式",
+   "type": "pragmatics",
+   "explanation": "“It's a pleasure to meet you”是比“Nice to meet you”更正式、更尊敬的初次见面问候语。中国学习者在各种场合都习惯用\"Nice to meet you\"，但在学术场合或对长辈、地位高的人说话时，用“It's a pleasure to meet you”会显得更加得体和尊重。字幕中Emma对教授说这句话，教授也对Emma说同样的话，体现了双向的礼貌。理解不同场合下问候语的正式程度差异，是中国学习者提高语用能力的关键一步。",
+   "examples": [
+    "It's a pleasure to meet you.",
+    "Hello, Emma! It's a pleasure to meet you."
+   ],
+   "extended_examples": [
+    "It's an honor to meet you, Dr. Chen.",
+    "The pleasure is all mine."
+   ]
+  }
+ ],
+ "liaisons": [
+  {
+   "original": "good morning",
+   "spoken": "goo' morning",
+   "ipa_spoken": "/ɡʊˈmɔrnɪŋ/",
+   "rule": "失去爆破",
+   "explanation": "/d/位于词尾后接辅音/m/时，舌尖抵住齿龈但不释放气流，形成不完全爆破。在\"Good morning\"中，/d/只有口型没有声音。训练时可以刻意模仿本地人不发完整的/d/音，只做短暂停顿。",
+   "context_sentence": "Good morning, James.",
+   "subtitle_index": 1,
+   "more_examples": [
+    "stop by",
+    "Don't mention it",
+    "next week"
+   ]
+  },
+  {
+   "original": "it's a pleasure",
+   "spoken": "it'sa pleasure",
+   "ipa_spoken": "/ɪtsəˈplɛʒər/",
+   "rule": "辅音+元音连读",
+   "explanation": "前一个词以辅音结尾，后一个词以元音开头时，辅音直接与后面的元音拼读。\"It's a\"中/z/与/ə/自然连成一个音节。训练时可以把前词尾音拉长，直接滑入后词首元音。",
+   "context_sentence": "It's a pleasure to meet you.",
+   "subtitle_index": 8,
+   "more_examples": [
+    "This is my friend",
+    "She has a few questions",
+    "meet you"
+   ]
+  },
+  {
+   "original": "more than",
+   "spoken": "more'n",
+   "ipa_spoken": "/mɔrn/",
+   "rule": "省音/弱化",
+   "explanation": "\"than\"在口语中常弱读为/n/，元音几乎消失，前词\"more\"直接与/n/连读。因为\"than\"在句中不带重音，功能词被压缩。训练时注意听重音落在\"more\"上，\"than\"只保留一个鼻音。",
+   "context_sentence": "I'm more than happy to speak with you.",
+   "subtitle_index": 9,
+   "more_examples": [
+    "better'n ever",
+    "older'n me"
+   ]
+  },
+  {
+   "original": "would you",
+   "spoken": "wouldja",
+   "ipa_spoken": "/wʊdʒə/",
+   "rule": "同化",
+   "explanation": "/d/与/j/相遇时融合成/dʒ/音，这是腭化同化的典型例子。\"Would you\"中/d/受后面/j/影响，发音部位向后移形成/dʒ/。训练时先慢速念\"wood-ja\"，再加速直到两音完全融合。",
+   "context_sentence": "Would you mind telling us about the process, please?",
+   "subtitle_index": 7,
+   "more_examples": [
+    "did you → didja",
+    "could you → couldja"
+   ]
+  },
+  {
+   "original": "don't mention",
+   "spoken": "don' mention",
+   "ipa_spoken": "/doʊnˈmɛnʃən/",
+   "rule": "失去爆破",
+   "explanation": "/t/在\"don't\"中位于词尾，后接辅音/m/时不释放爆破音，只做舌尖抵齿龈的动作。实际上\"don't\"中的/t/在美式口语中常完全省略，直接鼻音连读。训练时注意听节奏：重音在\"men\"上，\"don't\"轻快带过。",
+   "context_sentence": "Don't mention it.",
+   "subtitle_index": 13,
+   "more_examples": [
+    "can't go",
+    "won't be",
+    "shouldn't say"
+   ]
+  },
+  {
+   "original": "speak with you",
+   "spoken": "speakwithya",
+   "ipa_spoken": "/spikwɪðjə/",
+   "rule": "辅音+元音连读 + 同化",
+   "explanation": "\"with you\"中/ð/与/j/相遇时，/ð/受/j/腭化影响，发音更接近/dʒ/或强化/j/的摩擦。同时\"with\"的/ð/与\"you\"的/j/连读为一个音节。训练时先分别练习\"with\"和\"you\"，再快速合并，感受舌尖从齿间滑向硬腭。",
+   "context_sentence": "I'm more than happy to speak with you.",
+   "subtitle_index": 9,
+   "more_examples": [
+    "with your",
+    "with yesterday's news"
+   ]
+  }
+ ],
+ "_v": 5
+}
