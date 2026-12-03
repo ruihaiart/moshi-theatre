@@ -35,7 +35,7 @@
   /* ---- course ---- */
   body.course{padding-top:calc(var(--header-h) + 52px)}
   .course .hdr{flex-wrap:wrap;height:auto;padding-bottom:var(--space-8)}
-  .course .hdr-center{order:3;width:100%;overflow:auto;justify-content:flex-start;scrollbar-width:none}
+  .course .hdr-center{order:3;width:100%;overflow:auto;justify-content:flex-start;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);padding-right:var(--space-40)}
   .course .hdr-center button{white-space:nowrap}
   .band{height:360px}
   .band .in{padding:0 var(--gutter) var(--space-24)}
@@ -45,7 +45,7 @@
   .band .nums{flex-wrap:wrap;gap:var(--space-12)}
   .band .cast{display:none}
   .layout,.layout.collapsed{grid-template-columns:1fr;gap:var(--space-16);padding:var(--space-16) var(--gutter) var(--space-64)}
-  .toc{position:sticky;top:calc(var(--header-h) + 52px);z-index:5;background:var(--color-house);display:flex;gap:var(--space-4);overflow:auto;padding:var(--space-8) 0;margin:0 calc(-1 * var(--gutter));padding-left:var(--gutter);scrollbar-width:none}
+  .toc{position:sticky;top:calc(var(--header-h) + 52px);z-index:5;background:var(--color-house);display:flex;gap:var(--space-4);overflow:auto;padding:var(--space-8) var(--space-40) var(--space-8) var(--gutter);margin:0 calc(-1 * var(--gutter));scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent)}
   .toc .head{display:none}
   .toc a{height:36px;grid-template-columns:auto auto;gap:var(--space-8);padding:0 var(--space-12);border:1px solid var(--color-line);border-radius:var(--radius-pill);white-space:nowrap;flex:none}
   .toc a .r{display:none}
@@ -63,6 +63,7 @@
   .row .sum,.row .gram{display:none}
   .row .state{margin-top:var(--space-8);flex-wrap:wrap}
   .row .state .steps{width:80px}
+  .row.ep,.row.soon,.row.review{min-height:84px;padding:var(--space-8);margin:0 calc(-1 * var(--space-8))}
   .row.soon .slate,.row.review .slate{width:120px;height:68px;gap:0;font-size:var(--text-micro)}
   .row.soon .slate b{font-size:var(--text-h3)}
   .row.soon .all .u{grid-template-columns:56px 1fr}
@@ -71,7 +72,7 @@
   /* ---- lesson ---- */
   body.lesson{padding-top:calc(var(--header-h) + 52px)}
   .lesson .hdr{flex-wrap:wrap;height:auto;padding-bottom:var(--space-8)}
-  .lesson .hdr .hdr-center{order:3;width:100%;overflow:auto;scrollbar-width:none;padding-top:var(--space-4)}
+  .lesson .hdr .hdr-center{order:3;width:100%;overflow:auto;scrollbar-width:none;padding-top:var(--space-4);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);padding-right:var(--space-40)}
   .lesson .hdr-left .back span,.lesson .hdr-left .cat span{display:none}
   .lesson .hdr-left .cat{width:36px;padding:0;justify-content:center}
   .stepbar{gap:0}
@@ -89,6 +90,9 @@
   .pre2 .pic img,.vband img,.band img,.wrapbg img{width:100%;-webkit-mask-image:none;mask-image:none}
   .pre2 .pic::before,.vband::before{display:none}
   .wrapbg img{height:60%;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 100%);mask-image:linear-gradient(180deg,#000 40%,transparent 100%)}
+  .pre2 .pic::after{background:linear-gradient(180deg,rgba(18,15,13,.2) 0%,rgba(18,15,13,.22) 16%,rgba(18,15,13,.86) 32%,rgba(18,15,13,.96) 50%,#120F0D 100%)}/* the text block starts a third of the way down the phone frame, so the scrim is dark from there */
+  .pre2 .pic .eyebrow,.pre2 .pic h1,.pre2 .pic .scene{text-shadow:0 1px 8px rgba(0,0,0,.9)}
+  .pre2 .pic .eyebrow{color:var(--color-text-2)}/* amber eyebrow over Anna's amber coat fails on the phone frame; light type holds *//* the title sits lower on the phone frame; the scrim rises with it */
   .pre2 .pic .t{left:var(--gutter);right:var(--gutter);bottom:var(--space-20);flex-direction:column;align-items:stretch;gap:var(--space-16)}
   .pre2 .pic h1 span{display:block;margin:var(--space-4) 0 0;font-size:var(--text-h3)}
   .pre2 .pic .scene{font-size:var(--text-body)}
@@ -103,6 +107,7 @@
   .ctrl .seek{order:1}
   .ctrl .grp{order:2;justify-content:center}
   .ctrl .grp:last-child{order:3}
+  .seek{color:var(--color-text-2)} .ctrl button{color:var(--color-text)}/* the controls sit over the lit room on the phone; text-3 drops under 3:1 there */
   .track{height:36px}
   .track .knob{width:18px;height:18px}
   .shadow{grid-template-columns:1fr;gap:var(--space-20)}
@@ -111,7 +116,12 @@
   .slist .s{height:40px;grid-template-columns:28px 1fr auto}
   /* step 4 */
   .vband{height:160px;margin:0 calc(-1 * var(--gutter)) var(--space-24);border-radius:0}
-  .vband .chips{left:var(--gutter);right:var(--gutter);bottom:var(--space-12);flex-wrap:nowrap;overflow:auto;scrollbar-width:none}
+  .vband .chips{left:var(--gutter);right:0;bottom:var(--space-12);flex-wrap:nowrap;overflow:auto;scrollbar-width:none;padding-right:var(--space-40);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent)}
+  .vband{height:200px}
+  .vband .anchors{left:var(--gutter);right:var(--gutter);bottom:var(--space-12)}
+  .vband .chips{bottom:calc(var(--space-12) + 28px + var(--space-8))}
+  .vocab h2{scroll-margin-top:calc(var(--header-h) + 52px + var(--space-24))}
+  .screen .verr span{font-size:var(--text-micro)}
   .vband .chips span{flex:none}
   .vocab h2{flex-direction:column;align-items:flex-start;gap:var(--space-4)}
   .vocab h2 small .btn{margin:var(--space-8) 0 0}
@@ -162,12 +172,12 @@
 }
 
 @media (max-width:760px){
-  .drawer .tabs{overflow:auto;scrollbar-width:none;padding-right:var(--space-24)}
+  .drawer .tabs{overflow:auto;scrollbar-width:none;padding-right:var(--space-40);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent)}
   .drawer .tabs button{white-space:nowrap;flex:none}
   .card::after{background:linear-gradient(180deg,rgba(18,15,13,.05) 0%,rgba(18,15,13,.35) 35%,rgba(18,15,13,.94) 62%,#120F0D 100%)}
   .slist .s{height:auto;min-height:40px;padding:var(--space-8)}
   .slist .s .en{white-space:normal;line-height:1.4}
-  .shadow .slist{margin-top:0;grid-column:1}
+  .shadow .slist{margin-top:0;grid-column:1;max-height:none;overflow:visible}/* the phone shows the whole sentence list; only tablets scroll it inside 260px */
   .screen{width:auto}
   .hero .copy{text-shadow:0 2px 24px rgba(0,0,0,.6)}
 }
@@ -176,4 +186,23 @@
   .list .it{height:auto;min-height:var(--row-h);padding:var(--space-8) 0;align-items:start}
   .wrapbg::after{background:linear-gradient(180deg,rgba(18,15,13,.96) 0%,rgba(18,15,13,.92) 42%,rgba(18,15,13,.3) 58%,rgba(18,15,13,.12) 72%,rgba(18,15,13,.94) 100%)}
   .wrap7 .next{padding-top:var(--space-24)}
+}
+
+/* ---- tablet, spec v2 §5: ≤1240 the home grid goes to two columns with the third card full width; 761–1100 the course index becomes the sticky capsule strip (same as the phone) and the table runs full width (viewport − 160) ---- */
+@media (min-width:761px) and (max-width:1240px){
+  .grid{grid-template-columns:1fr 1fr}
+  .grid .card:nth-child(3):last-child{grid-column:1 / -1}
+  .card{height:clamp(340px,44vh,480px)}
+}
+@media (min-width:761px) and (max-width:1100px){
+  .layout,.layout.collapsed{grid-template-columns:1fr;gap:var(--space-16)}
+  .toc{position:sticky;top:calc(var(--header-h) + var(--space-24));z-index:5;background:var(--color-house);display:flex;gap:var(--space-4);overflow:auto;padding:var(--space-8) var(--space-40) var(--space-8) var(--gutter);margin:0 calc(-1 * var(--gutter));scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent)}
+  .toc::-webkit-scrollbar{display:none}
+  .toc .head{display:none}
+  .toc a{height:36px;grid-template-columns:auto auto;gap:var(--space-8);padding:0 var(--space-12);border:1px solid var(--color-line);border-radius:var(--radius-pill);white-space:nowrap;flex:none}
+  .toc a .r{display:none}
+  .toc .grp{height:36px;border:0;margin:0;padding:0 var(--space-8) 0 var(--space-4);white-space:nowrap;flex:none;letter-spacing:.1em}
+  .band .tag{max-width:520px}
+  .hdr-nav .lbl{display:none}
+  .band .row{flex-wrap:wrap;gap:var(--space-16) var(--space-24)}
 }

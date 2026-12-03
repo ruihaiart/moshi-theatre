@@ -24,7 +24,7 @@
   --color-mask:rgba(8,6,5,.72);
   --color-screen-fade:linear-gradient(180deg,rgba(18,15,13,0) 0%,rgba(18,15,13,.55) 55%,#120F0D 100%);
 
-  --font-display:"Iowan Old Style","Palatino","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --font-display:"Source Serif 4","Iowan Old Style","Palatino","Songti SC","Noto Serif CJK SC",Georgia,serif; /* Source Serif 4 = self-hosted OFL subset (assets/fonts), Latin only; Chinese stays on system fonts */
   --font-ui:-apple-system,"PingFang SC","Helvetica Neue","Noto Sans CJK SC",sans-serif;
   --font-mono:"SF Mono",Menlo,monospace;
 

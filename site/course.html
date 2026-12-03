@@ -71,6 +71,7 @@ body{padding-top:var(--header-h)}
 .row .state .steps i{flex:1;height:3px;border-radius:2px;background:var(--color-line)}
 .row .state .steps i.done{background:var(--color-green)} .row .state .steps i.cur{background:var(--color-amber)}
 .row .state .done-lbl{color:var(--color-green)}
+.row.ep,.row.soon,.row.review{min-height:163px;padding:var(--space-12);margin:0 calc(-1 * var(--space-12))}/* R-07 / D-03: the three row kinds share one box (left edge, slot, height) *//* R-07: one row height for episode, soon and review rows (135 thumb + 12 + 12, text column may add 4) */
 .row.soon .slate,.row.review .slate{width:240px;height:135px;border-radius:var(--radius-8);background:var(--color-house-2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--space-4);color:var(--color-text-3);font-size:var(--text-small)}
 .row.soon .slate b{font-family:var(--font-display);font-weight:400;font-size:var(--text-h2);color:var(--color-text-2);line-height:1.1}
 .row.soon .names{color:var(--color-text-3);font-size:var(--text-small)}
@@ -99,8 +100,8 @@ body{padding-top:var(--header-h)}
 <body class="course">
 <section class="band" id="band"></section>
 <div class="layout" id="layout">
-  <aside class="toc" id="toc"></aside>
-  <main id="main"></main>
+  <aside class="toc" id="toc"><div class="sk w60"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></aside>
+  <main id="main"><div class="sk w40"></div><div class="sk ep"></div><div class="sk ep"></div><div class="sk ep"></div></main>
 </div>
 <div class="footer">剧本来自 VOA Learning English 与美国国务院 Everyday Conversations 公有领域教材 · 画面为 AI 生成</div>
 <script src="data/courses.js"></script><script src="data/lessons.js"></script><script src="js/shared.js"></script>
@@ -117,27 +118,28 @@ function lessonState(l){const p=S.progress[l.lid];if(!p)return{lbl:'开始',step
 function render(){
   const s=Cat.bySeries(sid);tabs.forEach(b=>b.classList.toggle('on',b.dataset.s===sid));
   document.title=`默识 · ${s.short}`;
-  const made=Cat.made(s);const done=made.filter(l=>(S.progress[l.lid]||{}).done).length;
-  const cont=S.last&&Cat.lessonByLid(S.last.lid).series.id===sid?S.last:null;
+  const made=Cat.made(s);const done=made.filter(l=>(S.progress[l.lid]||{}).done).length;const N=Cat.noun(s);
+  const lastF=S.last&&Cat.lessonByLid(S.last.lid);const cont=lastF&&lastF.series.id===sid?S.last:null;
+  revealIn(document.querySelector('.hdr-center'),document.querySelector('.hdr-center button.on'));
   let cta;
   if(cont){const l=Cat.lessonByLid(cont.lid).lesson;cta=`<a class="btn btn-amber" href="lesson.html?id=${cont.lid}&step=${cont.step}">继续 · 第 ${l.n} 集 第 ${cont.step} 步</a>`}
   else if(made.length)cta=`<a class="btn btn-amber" href="lesson.html?id=${made[0].lid}">从第 ${made[0].n} 集开始</a>`;
-  else cta=`<span class="btn btn-ghost">制作中 · 即将开播</span>`;
+  else cta=`<span class="pill pill-solid">即将开播 · 制作中</span>`;
   document.getElementById('band').innerHTML=`${made.length?`<img src="${made[0].poster}" alt="">`:'<div class="field"></div>'}
     <div class="in"><a class="back" href="index.html">← 首页</a>
       <h1>${s.title}<small>${s.level}</small></h1><div class="tag">${s.tagline}</div>
-      <div class="row">${cta}<div class="nums"><span><b>${s.lessons.length}</b> ${sid==='ec'?'段':'课'}</span><span><b>${s.units.length}</b> ${sid==='ec'?'章':'单元'}</span><span>已上线 <b>${made.length}</b></span><span>我的进度 <b>${done}</b> / ${s.lessons.length}</span></div><div class="cast">${Cat.cast[sid]}</div></div></div>`;
+      <div class="row">${cta}<div class="nums"><span><b>${s.lessons.length}</b> ${N.lesson}</span><span><b>${s.units.length}</b> ${N.unit}</span><span>已上线 <b>${made.length}</b></span><span>我的进度 <b>${done}</b> / ${s.lessons.length}</span></div>${Cat.castOf(s)?`<div class="cast">${Cat.castOf(s)}</div>`:''}</div></div>`;
   // toc
-  const ulbl=sid==='ec'?'章节':'单元';
+  const ulbl=N.units;
   const soonR=Cat.soonRange(s);const hasMade=u=>s.lessons.some(l=>l.lid&&l.n>=u.range[0]&&l.n<=u.range[1]);
   const tocRow=(u,i)=>`<a href="#${hasMade(u)?u.id:'soon'}" data-u="${hasMade(u)?u.id:'soon'}" class="${(S.units||{})[`${sid}~${u.id}`]?'lit':''} ${hasMade(u)?'':'soon'}"><span class="n">${String(i+1).padStart(2,'0')}</span><span class="t">${u.title}</span><span class="r">${(S.units||{})[`${sid}~${u.id}`]?'★':u.range[0]+'–'+u.range[1]}</span></a>`;
   document.getElementById('toc').innerHTML=`<div class="head"><span>${ulbl}目录</span><button id="tocBtn" title="收起目录"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button></div>`+
     s.units.map((u,i)=>hasMade(u)?tocRow(u,i):'').join('')+(soonR&&soonR.units.length?`<div class="grp">即将上线</div>`+s.units.map((u,i)=>hasMade(u)?'':tocRow(u,i)).join(''):'');
   document.getElementById('tocBtn').addEventListener('click',()=>{layout.classList.toggle('collapsed');localStorage.setItem('moshi.toc',layout.classList.contains('collapsed')?'c':'o')});
   // main
-  const ucn=sid==='ec'?'章':'单元';
+  const ucn=N.unit;
   const soonRow=soonR?`<section class="unit" id="soon"><div class="row soon" onclick="this.classList.toggle('open')"><div class="slate"><b>${soonR.a}–${soonR.b}</b>即将上线</div>
-      <div class="names"><span class="short"><b>第 ${soonR.a}–${soonR.b} ${sid==='ec'?'段':'课'}</b> · <span class="cnt">${soonR.n} ${sid==='ec'?'段':'课'}</span>${soonR.units.length?` · <span class="cnt">${soonR.units.length} 个${ulbl}</span>`:''} · 制作中，按${ulbl}陆续上线 · 点开看${ulbl}规划</span>
+      <div class="names"><span class="short"><b>第 ${soonR.a}–${soonR.b} ${N.lesson}</b> · <span class="cnt">${soonR.n} ${N.lesson}</span>${soonR.units.length?` · <span class="cnt">${soonR.units.length} 个${ulbl}</span>`:''} · 制作中，按${ulbl}陆续上线 · 点开看${ulbl}规划</span>
       <span class="all">${soonR.units.map(u=>`<div class="u"><i>${u.range[0]}–${u.range[1]}</i><span><b>${u.title}</b>${u.focus?` · ${u.focus}`:''}</span></div>`).join('')}</span></div></div></section>`:'';
   document.getElementById('main').innerHTML=s.units.map((u,i)=>{
     const ls=s.lessons.filter(l=>l.n>=u.range[0]&&l.n<=u.range[1]);
@@ -153,7 +155,7 @@ function render(){
       <div><div class="ep-n">${ulbl}复习 · 12 题</div><h3>${u.title}<span>词汇抽查 + 连读 + 句子重组</span></h3><div class="sum">${lit?`已点亮 · ${lit.score} 分 · 可再练`:`已解锁 · 覆盖已上线的 ${madeL.length} 集`}${madeL.length<ls.length?` · 余下 ${ls.length-madeL.length} 集上线后补入`:''}</div></div></a>`:'';
     const lock=unlocked?'':`<span class="lock">学完本${ucn}已上线的 ${madeL.length} 集后解锁${ulbl}复习</span>`;
     return `<section class="unit" id="${u.id}"><div class="uh"><div class="num">${String(i+1).padStart(2,'0')}<b>${u.title}</b></div><div class="focus">${u.focus||`第 ${u.range[0]}–${u.range[1]} 课`}<span>${u.focus?`第 ${u.range[0]}–${u.range[1]} 课`:''}</span>${lock}</div></div>${rows}${review}</section>`;
-  }).join('')+soonRow;
+  }).join('')+soonRow||`<section class="unit"><div class="uh"><div class="num">01<b>${s.units[0]?s.units[0].title:''}</b></div><div class="focus">这部剧还没有上线的${N.lesson}</div></div></section>`;
   // toc highlight on scroll
   const links=[...document.querySelectorAll('.toc a')];
   const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.dataset.u===e.target.id))}})},{rootMargin:'-20% 0px -70% 0px'});

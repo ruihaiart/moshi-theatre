@@ -1,4 +1,6 @@
 @import "tokens.css";
+/* English serif: Source Serif 4 (OFL), one variable woff2 subset (Latin, wght 400–600, opsz 8–60) served from this folder; no external font request. Licence in fonts/OFL.md */
+@font-face{font-family:"Source Serif 4";src:url(fonts/SourceSerif4-latin.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:var(--color-house);color:var(--color-text);font-family:var(--font-ui);font-size:var(--text-body);line-height:var(--lh-text);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
@@ -13,10 +15,18 @@ body.drawer-open,body.modal-open{overflow:hidden}
 :focus-visible{outline:2px solid var(--color-amber);outline-offset:2px}
 
 /* header: brand / 我的 / 设置 only */
-.hdr{position:fixed;top:0;left:0;right:0;height:var(--header-h);display:flex;align-items:center;justify-content:space-between;padding:0 max(var(--space-40),calc((100vw - var(--page-w)) / 2 + var(--gutter)));z-index:40;transition:background var(--dur) var(--ease)}
+.hdr{position:fixed;top:0;left:0;right:0;height:var(--header-h);display:flex;align-items:center;justify-content:space-between;padding:0 max(var(--gutter),calc((100vw - var(--page-w)) / 2 + var(--gutter)));z-index:40;transition:background var(--dur) var(--ease)}/* same container algorithm as the content: brand left edge == content left edge at every width (D-09) */
+.lesson .hdr{padding:0 max(var(--space-40),calc((100vw - var(--page-w)) / 2 + var(--gutter)))}/* the learning page header is a toolbar, not a content column */
 .hdr.solid{background:rgba(18,15,13,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--color-line)}
-.brand{display:flex;align-items:center;gap:var(--space-12);font-family:var(--font-display);font-size:var(--text-h3);letter-spacing:.06em}
+/* a horizontal scroller fades out on the right so a cut-off item reads as "more" (390 tabs, step bar, chip strips) */
+.hscroll{overflow:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);padding-right:var(--space-40)}
+.hscroll::-webkit-scrollbar{display:none}
+.brand{display:flex;align-items:center;gap:var(--space-12);font-family:var(--font-display);font-size:var(--text-h3);letter-spacing:.06em;white-space:nowrap}
+.hdr-center button,.hdr-nav a,.hdr-nav button,.band .nums span,.band .row .btn{white-space:nowrap}
 .brand .mark{width:42px;height:18px;background:currentColor;-webkit-mask:url(moshi-glyph.png) center/contain no-repeat;mask:url(moshi-glyph.png) center/contain no-repeat;position:relative;top:1px}/* Harry's 默识 mark: the glyph lifted from his icon, tile dropped on the dark house */
+/* the mark on a light ground (cream card, print): card ink, with clear space of one glyph height on every side */
+.light .brand,.light.brand{color:var(--color-card-ink)}
+.light .brand .mark,.light.brand .mark{margin:18px}
 .brand .sub{font-family:var(--font-ui);font-size:var(--text-micro);letter-spacing:.18em;color:var(--color-text-3);margin-left:var(--space-4)}
 .hdr-nav{display:flex;align-items:center;gap:var(--space-8)}
 .hdr-nav a,.hdr-nav button{height:36px;padding:0 var(--space-16);border-radius:var(--radius-pill);display:inline-flex;align-items:center;gap:var(--space-8);color:var(--color-text-2);font-size:var(--text-small);transition:background var(--dur),color var(--dur)}
@@ -93,3 +103,16 @@ body.drawer-open,body.modal-open{overflow:hidden}
 .kwpop .ex{margin-top:var(--space-8);font-size:var(--text-small);color:var(--color-card-ink-2);font-style:italic;font-family:var(--font-display)}
 .kwpop .add{margin-top:var(--space-12);height:32px;padding:0 var(--space-12);border-radius:var(--radius-pill);border:1px solid var(--color-card-line);font-size:var(--text-micro)}
 .kwpop .add.on{background:var(--color-card-ink);color:var(--color-card)}
+
+/* toast (z 70), one per page, created by shared.js */
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--color-text);color:var(--color-house);padding:var(--space-12) var(--space-20);border-radius:var(--radius-pill);font-size:var(--text-small);opacity:0;transition:all var(--dur);z-index:70;pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* loading skeleton: house-2 blocks, 56 high, shown until the page script paints the list */
+.sk{height:var(--row-h);border-radius:var(--radius-8);background:var(--color-house-2);margin-bottom:var(--space-12);animation:sk 220ms ease-in-out infinite alternate}
+.sk.ep{height:163px} .sk.drawer{height:72px;margin-bottom:0}
+.sk.w60{width:60%} .sk.w40{width:40%}
+@keyframes sk{from{opacity:.6}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.sk{animation:none}}
+/* the state pill for a series with nothing made yet: one component on the home card and the course band */
+.pill-solid{background:var(--color-house);color:var(--color-text);height:28px;border:1px solid var(--color-line-strong)}
+.btn:disabled,.btn[disabled]{opacity:.5;cursor:default}

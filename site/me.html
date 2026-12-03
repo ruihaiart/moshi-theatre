@@ -28,9 +28,17 @@ body{padding-top:var(--header-h)}
 .list{margin-top:var(--space-16)}
 .list .grp{font-size:var(--text-micro);letter-spacing:.14em;color:var(--color-text-3);padding:var(--space-16) 0 var(--space-8);border-top:1px solid var(--color-line)}
 .list .grp:first-child{border-top:0;padding-top:var(--space-4)}
-.list .it{display:grid;grid-template-columns:1fr auto;align-items:baseline;height:var(--row-h);border-top:1px solid var(--color-line);gap:var(--space-16)}
+.list .it{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;min-height:var(--row-h);padding:var(--space-8) 0;border-top:1px solid var(--color-line);gap:var(--space-16)}
+.list .it .w{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 var(--space-12)}
+.list .it .w span{margin-left:0}
 .list .it .w{font-family:var(--font-display);font-size:var(--text-h3)}
 .list .it .w span{font-family:var(--font-ui);font-size:var(--text-small);color:var(--color-text-2);margin-left:var(--space-12)}
+.list .it .w .st{display:inline-flex;align-items:center;gap:3px;font-size:var(--text-micro);color:var(--color-text-3);white-space:nowrap}
+.list .it .w .st i{width:6px;height:6px;border-radius:50%;background:var(--color-line-strong)}
+.list .it .w .st i.on{background:var(--color-green)}
+.list .it .w .st i:last-of-type{margin-right:var(--space-4)}
+.today .btn:disabled{opacity:.45;cursor:default}
+.days i.today{box-shadow:inset 0 0 0 1px var(--color-line-strong)}
 .list .it .a{display:flex;gap:var(--space-4)}
 .list .it .a button{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--color-text-3)}
 .list .it .a button:hover{background:var(--color-house-3);color:var(--color-text)}
@@ -71,52 +79,64 @@ body{padding-top:var(--header-h)}
 <link rel="stylesheet" href="assets/mobile.css"></head>
 <body class="me">
 <section class="top"><div><h1>我的<small>今日复习 · 生词本 · 错题本 · 学习记录</small></h1></div>
-  <div class="stats" id="stats"></div></section>
+  <div class="stats" id="stats"><div class="sk"></div><div class="sk"></div><div class="sk"></div></div></section>
 <section class="grid me-grid">
-  <div class="panel today" id="todayPanel"><div><h2>今日复习<small>约 5 分钟</small></h2><p id="todayP"></p><button class="btn" id="startReview">开始今日复习</button></div><div class="due" id="due"></div></div>
-  <div class="panel"><h2>生词本<small id="wc"></small></h2><div class="list" id="words"></div></div>
-  <div class="panel"><h2>错题本<small id="qc"></small></h2><div class="list" id="wrong"></div></div>
-  <div class="panel" style="grid-column:1 / -1"><h2>学习记录<small>每个单元的完成度</small></h2><div class="days" id="days"></div><div class="units" id="units"></div></div>
+  <div class="panel today" id="todayPanel"><div><h2>今日复习<small id="todayT">约 5 分钟</small></h2><p id="todayP"></p><button class="btn" id="startReview">开始今日复习</button></div><div class="due" id="due"><div class="sk w60"></div><div class="sk"></div></div></div>
+  <div class="panel"><h2>生词本<small id="wc"></small></h2><div class="list" id="words"><div class="sk"></div><div class="sk"></div></div></div>
+  <div class="panel"><h2>错题本<small id="qc"></small></h2><div class="list" id="wrong"><div class="sk"></div><div class="sk"></div></div></div>
+  <div class="panel" style="grid-column:1 / -1"><h2>学习记录<small>最近 14 天 · 每个单元的完成度</small></h2><div class="days" id="days"></div><div class="units" id="units"><div class="sk"></div></div></div>
 </section>
 <div class="footer">剧本来自 VOA Learning English 与美国国务院 Everyday Conversations 公有领域教材 · 画面为 AI 生成</div>
 <script src="data/courses.js"></script><script src="js/shared.js"></script>
 <script>
 renderHeader({solid:true,on:'me'});
-const S=State.get();const esc=s=>String(s).replace(/</g,'&lt;');
+const S=State.get();const esc=window.escHtml;
 const doneL=Object.values(S.progress).filter(p=>p.done).length, readN=Object.values(S.progress).reduce((a,p)=>a+(p.read||0),0);
-document.getElementById('stats').innerHTML=`<div><b>${S.streak}</b><span>连续学习 · 天</span></div><div><b>${S.mastered}</b><span>掌握词数</span></div><div><b>${doneL}</b><span>学完的课 · 跟读 ${readN} 句</span></div>`;
-const dueWords=S.words.slice(0,5), dueWrong=S.wrong.slice(-2);
-document.getElementById('todayP').textContent=`${dueWords.length} 个到期的词（学后第 1、3、7 天各见一次）和上次练习的 ${dueWrong.length} 道错题。`;
-document.getElementById('due').innerHTML=`<h4>到期的词</h4>${dueWords.map(w=>`<div class="it"><b>${esc(w.w)}</b><span>${esc(w.cn)}</span></div>`).join('')}<h4>上次错题</h4>${dueWrong.map(w=>`<div class="it"><b style="font-size:var(--text-body)">${esc(w.q)}</b><span>${esc(w.type)}</span></div>`).join('')||'<div class="it"><span>没有错题</span></div>'}`;
-// words grouped by lesson
-const byL={};S.words.forEach(w=>{(byL[w.lid]=byL[w.lid]||[]).push(w)});
-document.getElementById('wc').textContent=`${S.words.length} 个词`;
+document.getElementById('stats').innerHTML=`<div><b>${S.streak}</b><span>连续学习 · 天</span></div><div><b>${S.mastered}</b><span>掌握词数 · 三次都记得</span></div><div><b>${doneL}</b><span>学完的课 · 跟读 ${readN} 句</span></div>`;
+/* today's review set is computed from the local state: words whose next sighting is due (day 1, 3, 7 after adding) and the recent mistakes */
+const dueWords=State.dueWords(), dueWrong=State.dueWrong(), deferred=State.dueWordsAll().length-dueWords.length, items=[...dueWords.map(w=>({kind:'word',w})),...dueWrong.map(q=>({kind:'wrong',q}))];
+const nextDue=State.nextDue();
+const mins=Math.max(1,Math.round(items.length*0.3));
+document.getElementById('todayT').textContent=items.length?`约 ${mins} 分钟`:'今天没有安排';
+document.getElementById('todayP').textContent=items.length?`${dueWords.length} 个到期的词（学后第 1、3、7 天各见一次，三次都记得就算掌握）和最近的 ${dueWrong.length} 道错题。${deferred?`还有 ${deferred} 个顺延到明天。`:''}`:
+  (S.words.length||S.wrong.length?`今天没有到期的词${nextDue?`，下一批 ${nextDue.replace(/^\d{4}-/,'').replace('-','/')} 到期`:''}。错题答对后会移出错题本。`:'还没有要复习的内容。学习页里点「+ 生词本」，第二天这里就会见到它。');
+const startBtn=document.getElementById('startReview');startBtn.disabled=!items.length;
+document.getElementById('due').innerHTML=`<h4>到期的词</h4>${dueWords.map(w=>`<div class="it"><b>${esc(w.w)}</b><span>${esc(w.cn)}</span></div>`).join('')||'<div class="it"><span>没有到期的词</span></div>'}<h4>最近错题</h4>${dueWrong.map(w=>`<div class="it"><b style="font-size:var(--text-body)">${esc(w.q)}</b><span>${esc(w.type)}</span></div>`).join('')||'<div class="it"><span>没有错题</span></div>'}`;
+// words grouped by lesson; mastered words in their own group
+const byL={};S.words.filter(w=>w.stage<3).forEach(w=>{(byL[w.lid]=byL[w.lid]||[]).push(w)});const mastered=S.words.filter(w=>w.stage>=3);
+document.getElementById('wc').textContent=S.words.length?`${S.words.length} 个词 · ${mastered.length} 个已掌握`:'';
 const spk='<svg viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7"/></svg>', x='<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>';
-document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)speak(b.dataset.say)});
-document.getElementById('words').innerHTML=Object.keys(byL).map(lid=>{const f=Cat.lessonByLid(lid);return `<div class="grp">${f.series.short} · 第 ${f.lesson.n} 集 · ${esc(f.lesson.title)}</div>`+byL[lid].map(w=>`<div class="it"><div class="w">${esc(w.w)}<span>${esc(w.cn)}</span></div><div class="a"><button title="发音" data-say="${esc(w.w)}">${spk}</button><button title="移出" data-w="${esc(w.w)}" data-l="${lid}">${x}</button></div></div>`).join('')}).join('')||'<div class="empty">还没有生词。在词汇卡上点「+ 生词本」。</div>';
-/* today's review: flip cards for due words, then the last mistakes as questions */
-document.getElementById('startReview').onclick=()=>{
-  const panel=document.getElementById('todayPanel');const items=[...dueWords.map(w=>({kind:'word',w})),...dueWrong.map(q=>({kind:'wrong',q}))];let i=0,got=0;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)speak(b.dataset.say,b.dataset.file||null)});
+const fileOf=w=>w.kw!=null?audioFor(w.lid,'kw-'+w.kw):'';
+const stageLbl=w=>{const d=State.dueDate(w),t=State.today();return w.stage>=3?'已掌握':d<=t?'今天复习':`${d.replace(/^\d{4}-/,'').replace('-','/')} 再见 · 第 ${w.stage+1} 次`};
+const row=w=>`<div class="it"><div class="w">${esc(w.w)}<span>${esc(w.cn)}</span><span class="st"><i class="${w.stage>=1?'on':''}"></i><i class="${w.stage>=2?'on':''}"></i><i class="${w.stage>=3?'on':''}"></i>${stageLbl(w)}</span></div><div class="a"><button title="发音" data-say="${esc(w.w)}" data-file="${fileOf(w)}">${spk}</button><button title="移出" data-w="${esc(w.w)}" data-l="${w.lid}">${x}</button></div></div>`;
+document.getElementById('words').innerHTML=(Object.keys(byL).map(lid=>{const f=Cat.lessonByLid(lid);return `<div class="grp">${f?`${f.series.short} · 第 ${f.lesson.n} 集 · ${esc(f.lesson.title)}`:lid}</div>`+byL[lid].map(row).join('')}).join('')+(mastered.length?`<div class="grp">已掌握 · ${mastered.length}</div>`+mastered.map(row).join(''):''))||'<div class="empty">还没有生词。在词汇卡上点「+ 生词本」。</div>';
+/* today's review: flip cards for due words (记得 → next stage, 忘了 → from the start tomorrow), then the recent mistakes as questions (right → out of the book) */
+startBtn.onclick=()=>{
+  const panel=document.getElementById('todayPanel');let i=0,got=0,grad=0;
   function paint(){
-    if(i>=items.length){panel.innerHTML=`<div class="rv done"><div class="eyebrow">今日复习</div><div class="big">${got} / ${items.length}</div><p>记得 ${got} 项。忘了的词明天再见；答对的错题已移出错题本。</p><button class="btn" id="rvBack">回到我的</button></div>`;panel.querySelector('#rvBack').onclick=()=>location.reload();State.save();return}
+    if(i>=items.length){State.touch();State.save();panel.innerHTML=`<div class="rv done"><div class="eyebrow">今日复习</div><div class="big">${got} / ${items.length}</div><p>记得 ${got} 项${grad?` · ${grad} 个词三次都记得，计入掌握词`:''}。忘了的词明天再见；答对的错题已移出错题本。</p><button class="btn" id="rvBack">回到我的</button></div>`;panel.querySelector('#rvBack').onclick=()=>location.reload();return}
     const it=items[i];
-    if(it.kind==='word'){panel.innerHTML=`<div class="rv"><div class="top"><span class="eyebrow">今日复习 · ${i+1} / ${items.length} · 到期的词</span><button class="say" title="发音"><svg viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7"/></svg></button></div><div class="word">${esc(it.w.w)}</div><div class="cn hidden" id="cn">${esc(it.w.cn)}</div><div class="acts"><button class="btn ghost" id="show">看释义</button></div></div>`;
-      panel.querySelector('.say').onclick=()=>speak(it.w.w);
-      panel.querySelector('#show').onclick=()=>{panel.querySelector('#cn').classList.remove('hidden');panel.querySelector('.acts').innerHTML=`<button class="btn ghost" id="no">忘了</button><button class="btn" id="yes">记得</button>`;panel.querySelector('#yes').onclick=()=>{got++;i++;paint()};panel.querySelector('#no').onclick=()=>{i++;paint()}}}
-    else{const opts=[it.q.a,...S.words.map(w=>w.cn).filter(c=>c!==it.q.a).slice(0,2),'再来一遍'].sort(()=>Math.random()-.5);
-      panel.innerHTML=`<div class="rv"><div class="top"><span class="eyebrow">今日复习 · ${i+1} / ${items.length} · 上次错题 · ${esc(it.q.type)}</span></div><div class="word q">${esc(it.q.q)}</div><div class="opts">${opts.map(o=>`<button>${esc(o)}</button>`).join('')}</div><div class="acts" id="fb"></div></div>`;
-      panel.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{const ok=b.textContent===it.q.a;panel.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(x.textContent===it.q.a)x.classList.add('ok')});if(!ok)b.classList.add('bad');if(ok){got++;S.wrong=S.wrong.filter(x=>x.q!==it.q.q)}
+    if(it.kind==='word'){panel.innerHTML=`<div class="rv"><div class="top"><span class="eyebrow">今日复习 · ${i+1} / ${items.length} · 到期的词 · 第 ${it.w.stage+1} 次</span><button class="say" title="发音"><svg viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7"/></svg></button></div><div class="word">${esc(it.w.w)}</div><div class="cn hidden" id="cn">${esc(it.w.cn)}</div><div class="acts"><button class="btn ghost" id="show">看释义</button></div></div>`;
+      panel.querySelector('.say').onclick=()=>speak(it.w.w,fileOf(it.w)||null);
+      panel.querySelector('#show').onclick=()=>{panel.querySelector('#cn').classList.remove('hidden');panel.querySelector('.acts').innerHTML=`<button class="btn ghost" id="no">忘了</button><button class="btn" id="yes">记得</button>`;
+        panel.querySelector('#yes').onclick=()=>{got++;it.w.stage=Math.min(3,(it.w.stage||0)+1);if(it.w.stage>=3)grad++;it.w.addedAt=State.today();State.save();i++;paint()};
+        panel.querySelector('#no').onclick=()=>{it.w.stage=0;it.w.addedAt=State.today();State.save();i++;paint()}}}
+    else{const pool=S.words.map(w=>w.cn).concat(S.wrong.map(w=>w.a)).filter((c,k,a)=>c!==it.q.a&&a.indexOf(c)===k);const opts=[it.q.a,...pool.sort(()=>Math.random()-.5).slice(0,3)].sort(()=>Math.random()-.5);
+      panel.innerHTML=`<div class="rv"><div class="top"><span class="eyebrow">今日复习 · ${i+1} / ${items.length} · 最近错题 · ${esc(it.q.type)}</span></div><div class="word q">${esc(it.q.q)}</div><div class="opts">${opts.map(o=>`<button>${esc(o)}</button>`).join('')}</div><div class="acts" id="fb"></div></div>`;
+      panel.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{const ok=b.textContent===it.q.a;panel.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(x.textContent===it.q.a)x.classList.add('ok')});if(!ok)b.classList.add('bad');if(ok){got++;S.wrong=S.wrong.filter(x=>x.q!==it.q.q);State.save()}
         panel.querySelector('#fb').innerHTML=`<span class="${ok?'okt':'badt'}">${ok?'答对了，移出错题本':'正确答案：'+esc(it.q.a)}</span><button class="btn" id="nx">下一项</button>`;panel.querySelector('#nx').onclick=()=>{i++;paint()}})}
   }
   paint();
 };
 document.querySelectorAll('#words [data-w]').forEach(b=>b.onclick=()=>{S.words=S.words.filter(w=>!(w.w===b.dataset.w&&w.lid===b.dataset.l));State.save();location.reload()});
-document.getElementById('qc').textContent=`${S.wrong.length} 题 · 再练对后移出`;
-document.getElementById('wrong').innerHTML=S.wrong.map(w=>{const f=Cat.lessonByLid(w.lid);return `<div class="it"><div><div class="ty">${esc(w.type)}</div><div class="q">${esc(w.q)}<span>答案 · ${esc(w.a)}</span></div></div><div class="t3" style="font-size:var(--text-micro)">${f?f.series.short+' 第 '+f.lesson.n+' 集':''}</div></div>`}).join('')||'<div class="empty">错题本是空的。</div>';
-// days (last 14), seeded by streak
-document.getElementById('days').innerHTML=Array.from({length:14},(_,i)=>`<i class="${i>=14-S.streak?'on':''}">${i>=14-S.streak?'✓':''}</i>`).join('');
+document.getElementById('qc').textContent=S.wrong.length?`${S.wrong.length} 题 · 再练对后移出`:'';
+document.getElementById('wrong').innerHTML=S.wrong.map(w=>{const f=Cat.lessonByLid(w.lid);return `<div class="it"><div><div class="ty">${esc(w.type)}</div><div class="q">${esc(w.q)}<span>答案 · ${esc(w.a)}</span></div></div><div class="t3" style="font-size:var(--text-micro)">${f?f.series.short+' 第 '+f.lesson.n+' 集':''}</div></div>`}).join('')||'<div class="empty">错题本是空的。练习里答错的题会进来，再答对就移出。</div>';
+// the last 14 days, today at the right; a lit cell is a day with any study action
+const t=State.today();const set=new Set(S.days);
+document.getElementById('days').innerHTML=Array.from({length:14},(_,i)=>{const d=State.addDays(t,i-13);const on=set.has(d);return `<i class="${on?'on':''}${d===t?' today':''}" title="${d}">${on?'✓':''}</i>`}).join('');
 // units completion
-document.getElementById('units').innerHTML=Cat.series.map(s=>{const cells=s.units.map(u=>{const ls=s.lessons.filter(l=>l.n>=u.range[0]&&l.n<=u.range[1]);const d=ls.filter(l=>l.lid&&(S.progress[l.lid]||{}).done).length;const part=ls.some(l=>l.lid&&S.progress[l.lid]&&!S.progress[l.lid].done);const lit=(S.units||{})[`${s.id}~${u.id}`];return `<i class="${lit||d===ls.length?'done':d||part?'part':''}" title="${u.title}${lit?' · 已点亮':''}"></i>`}).join('');
-  const d=s.lessons.filter(l=>l.lid&&(S.progress[l.lid]||{}).done).length;return `<div class="s"><div class="n">${s.short}<span>${s.level}</span></div><div class="cells">${cells}</div><div class="c">${d} / ${s.lessons.length} ${s.id==='ec'?'段':'课'}</div></div>`}).join('');
+document.getElementById('units').innerHTML=Cat.series.map(s=>{const N=Cat.noun(s);const cells=s.units.map(u=>{const ls=s.lessons.filter(l=>l.n>=u.range[0]&&l.n<=u.range[1]);const d=ls.filter(l=>l.lid&&(S.progress[l.lid]||{}).done).length;const part=ls.some(l=>l.lid&&S.progress[l.lid]&&!S.progress[l.lid].done);const lit=(S.units||{})[`${s.id}~${u.id}`];return `<i class="${lit||(d&&d===ls.length)?'done':d||part?'part':''}" title="${u.title}${lit?' · 已点亮':''}"></i>`}).join('');
+  const d=s.lessons.filter(l=>l.lid&&(S.progress[l.lid]||{}).done).length;return `<div class="s"><div class="n">${s.short}<span>${s.level}</span></div><div class="cells">${cells}</div><div class="c">${d} / ${s.lessons.length} ${N.lesson}</div></div>`}).join('');
 </script>
 </body></html>

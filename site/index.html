@@ -7,7 +7,7 @@
 .hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;gap:var(--space-32);padding:calc(var(--header-h) + var(--space-32)) 0 var(--space-48)}
 .hero .pic{position:absolute;left:0;right:0;top:0;height:min(54vh,520px);overflow:hidden;z-index:0}
 .hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;filter:saturate(.92)}
-.hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,15,13,.35) 0%,rgba(18,15,13,.1) 30%,rgba(18,15,13,.55) 62%,#120F0D 100%)}
+.hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,15,13,.4) 0%,rgba(18,15,13,.3) 14%,rgba(18,15,13,.5) 34%,rgba(18,15,13,.66) 60%,#120F0D 100%)}/* a touch more scrim under the title band so the 22px line holds over the bright campus */
 .hero .copy{position:relative;z-index:2;text-align:center;padding:0 var(--gutter)}
 .hero h1{font-family:var(--font-display);font-size:var(--text-hero);line-height:var(--lh-tight);font-weight:400;letter-spacing:.02em;text-shadow:0 2px 24px rgba(0,0,0,.5)}
 .hero h1 em{font-style:normal;color:var(--color-amber)}
@@ -18,7 +18,7 @@
 .cont .thumb{width:112px;height:63px;border-radius:var(--radius-8);overflow:hidden;flex:none}
 .cont .thumb img{width:100%;height:100%;object-fit:cover}
 .cont .meta{flex:1;min-width:0;display:flex;align-items:baseline;gap:var(--space-16);flex-wrap:wrap}
-.cont .title{font-family:var(--font-display);font-size:var(--text-h3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cont .title{font-family:var(--font-display);font-size:var(--text-h3);min-width:0}
 .cont .where{color:var(--color-text-2);font-size:var(--text-small)}
 .steps{display:flex;gap:var(--space-4);width:120px;flex:none}
 .steps i{flex:1;height:3px;border-radius:var(--radius-pill);background:var(--color-line)}
@@ -46,10 +46,10 @@
 .card .prog{margin-top:var(--space-12);display:flex;align-items:center;gap:var(--space-12);font-size:var(--text-micro);color:var(--color-text-3)}
 .card .prog .bar{flex:1}
 .card.soon img{object-position:72% 50%;filter:saturate(.6) brightness(.85)}
+.card.soon .field{position:absolute;inset:0;background:radial-gradient(90% 100% at 70% 0%,#2F5D4A 0%,#1B3A30 50%,#120F0D 100%)}/* the green door field when the house has no still yet */
 .card.soon .tint{position:absolute;inset:0;background:linear-gradient(180deg,rgba(47,93,74,.55),rgba(27,58,48,.35) 50%,rgba(18,15,13,0) 100%);mix-blend-mode:multiply}
 .card.soon .big{position:absolute;top:24px;left:24px;z-index:2}
-.pill-solid{background:var(--color-house);color:var(--color-text);height:28px}
-.card.soon .lvl span{color:var(--color-text-3)}
+.card.soon .lvl span{color:var(--color-text-2)}
 @media (max-height:820px){.hero{gap:var(--space-20)}.card .tag{display:none}}
 </style>
 <link rel="stylesheet" href="assets/mobile.css"></head>
@@ -75,7 +75,8 @@ const hdr=document.querySelector('.hdr');addEventListener('scroll',()=>hdr.class
 const S=State.get();
 // continue bar
 const cont=document.getElementById('cont');
-if(S.last){const {series:s,lesson:l}=Cat.lessonByLid(S.last.lid);const p=S.progress[S.last.lid]||{step:1};
+const lastF=S.last&&Cat.lessonByLid(S.last.lid);
+if(lastF){const {series:s,lesson:l}=lastF;const p=S.progress[S.last.lid]||{step:1};
   cont.href=`lesson.html?id=${S.last.lid}&step=${p.step}`;
   cont.innerHTML=`<div class="thumb"><img src="${l.poster}" alt=""></div>
    <div class="meta"><span class="eyebrow">继续学习</span><span class="title">${s.short} · 第 ${l.n} 集 · ${l.title}<span class="t3">　${l.cn}</span></span>
@@ -86,18 +87,19 @@ if(S.last){const {series:s,lesson:l}=Cat.lessonByLid(S.last.lid);const p=S.progr
 // series cards
 const g=document.getElementById('grid');
 const sub=s=>s.title.split(' · ').filter(x=>x!==s.short).join(' · ')||s.level;
-const tag=s=>s.tagline.replace(/(新生活学会日常对话|真实语速|城市生活|问候、看病、问路)/g,'<nobr>$1</nobr>');
+/* short clauses stay on one line so a tagline never breaks inside a phrase */
+const tag=s=>s.tagline.split('，').map(x=>x.length<=8?`<nobr>${x}</nobr>`:x).join('，');
 Cat.series.forEach(s=>{
   const made=Cat.made(s);const done=made.filter(l=>(S.progress[l.lid]||{}).done).length;
   const first=made[0];const a=document.createElement('a');
-  if(!made.length){a.className='card soon';a.href=`course.html?series=${s.id}`;
-    a.innerHTML=`<img src="media/lle1-02.jpg" alt=""><div class="tint"></div><div class="big"><span class="pill pill-solid">即将开播 · Anna 的故事继续</span></div><div class="body"><div class="lvl"><b>${s.short}</b><span>${s.level}</span></div><h3>${sub(s)}</h3><div class="tag">${tag(s)}</div>
-    <div class="nums"><span><b>${s.lessons.length}</b> 课</span><span><b>${s.units.length}</b> 单元</span><span>已上线 <b>0</b></span></div>
+  const N=Cat.noun(s);const long=s.short.length>8;
+  if(!made.length){a.className='card soon';a.href=`course.html?series=${s.id}`;const cover=Cat.coverFor(s);
+    a.innerHTML=`${cover?`<img src="${cover}" alt="">`:'<div class="field"></div>'}<div class="tint"></div><div class="big"><span class="pill pill-solid">即将开播 · 制作中</span></div><div class="body"><div class="lvl"><b class="${long?'long':''}">${s.short}</b><span>${s.level}</span></div><h3>${sub(s)}</h3><div class="tag">${tag(s)}</div>
+    <div class="nums"><span><b>${s.lessons.length}</b> ${N.lesson}</span><span><b>${s.units.length}</b> ${N.unit}</span><span>已上线 <b>0</b></span></div>
     <div class="prog"><span>制作中</span><div class="bar"><i style="width:0"></i></div><span>0 / ${s.lessons.length}</span></div></div>`;
   }else{a.className='card';a.href=`course.html?series=${s.id}`;
-    const long=s.short.length>8;
     a.innerHTML=`<img src="${first.poster}" alt=""><div class="body"><div class="lvl"><b class="${long?'long':''}">${s.short}</b><span>${s.level}</span></div><h3>${sub(s)}</h3><div class="tag">${tag(s)}</div>
-    <div class="nums"><span><b>${s.lessons.length}</b> ${s.id==='ec'?'段':'课'}</span><span><b>${s.units.length}</b> ${s.id==='ec'?'章':'单元'}</span><span>已上线 <b>${made.length}</b></span></div>
+    <div class="nums"><span><b>${s.lessons.length}</b> ${N.lesson}</span><span><b>${s.units.length}</b> ${N.unit}</span><span>已上线 <b>${made.length}</b></span></div>
     <div class="prog"><span>我的进度</span><div class="bar"><i style="width:${Math.round(done/s.lessons.length*100)}%"></i></div><span>${done} / ${s.lessons.length}</span></div></div>`;
   }
   g.appendChild(a);

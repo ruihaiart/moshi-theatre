@@ -45,9 +45,11 @@ body{padding-top:var(--header-h);min-height:100vh}
 .slist .s .n{font-family:var(--font-display);color:var(--color-text-3)}
 .slist .s .en{font-family:var(--font-display);font-size:var(--text-body);color:var(--color-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .slist .s .k{font-size:var(--text-micro);color:var(--color-text-3);font-family:var(--font-mono)}
-.slist .s.cur{background:rgba(230,176,78,.12)}.slist .s.cur .n{color:var(--color-amber)}
+.slist .s.cur{background:rgba(230,176,78,.12)}.slist .s.cur .n{color:var(--color-amber)}.slist .s.cur .k{color:var(--color-text-2)}
 .slist .s.read .k{color:var(--color-green)}
 .view{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:var(--space-48) var(--space-40) var(--space-96)}
+.view.s1,.view.s2{padding-bottom:var(--space-40)}
+.view.s2 .stagehead{margin-bottom:var(--space-20)}
 .stepnav{position:relative;z-index:2;width:100%;max-width:1200px;margin:0 auto;padding:0 var(--space-40) var(--space-48);display:flex;justify-content:space-between;align-items:center}
 .stepnav .t3{font-size:var(--text-small)}
 
@@ -72,6 +74,13 @@ body{padding-top:var(--header-h);min-height:100vh}
 .screen video{width:100%;aspect-ratio:16/9;display:block}
 .screen .bigplay{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.25);opacity:0;transition:opacity var(--dur);pointer-events:none}
 .screen.paused .bigplay{opacity:1}
+.screen .verr{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.25)}/* E1: the poster stays under a 25% black mask */
+.screen .verr[hidden]{display:none}
+.screen .verr div{display:flex;gap:var(--space-8)}
+.screen.err{cursor:default}
+.verr-note{text-align:center;font-size:var(--text-small);color:var(--color-text-2);margin-top:var(--space-12)}
+.verr-note[hidden]{display:none}
+.ctrl.disabled{opacity:.6;pointer-events:none}
 .screen .bigplay i{width:72px;height:72px;border-radius:50%;background:var(--color-amber);display:grid;place-items:center}
 .screen .bigplay i::after{content:"";margin-left:5px;border-style:solid;border-width:13px 0 13px 22px;border-color:transparent transparent transparent var(--color-amber-ink)}
 .sub{min-height:92px;text-align:center;padding:var(--space-24) var(--space-24) 0}
@@ -93,8 +102,8 @@ body{padding-top:var(--header-h);min-height:100vh}
 .track .fill{position:absolute;left:0;top:0;height:100%;background:var(--color-amber);border-radius:var(--radius-pill)}
 .track .knob{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;background:var(--color-text);transform:translate(-50%,-50%);box-shadow:0 0 0 4px rgba(18,15,13,.6);transition:transform var(--dur)}
 .track:hover .knob{transform:translate(-50%,-50%) scale(1.25)}
-.watch .screen{max-width:980px;margin:0 auto}
-.watch .below{max-width:980px;margin:0 auto}
+.watch .screen{max-width:min(980px,calc((100vh - 440px) * 16 / 9));margin:0 auto}/* the screen gives way to the subtitle and controls so step 2 stays inside one 900-high viewport */
+.watch .below{max-width:min(980px,calc((100vh - 440px) * 16 / 9));margin:0 auto}
 .watch .screen{box-shadow:0 40px 120px rgba(0,0,0,.7),0 0 0 1px rgba(243,234,220,.08),0 0 160px rgba(230,176,78,.10)}/* the lit screen in a dark room: deeper than the shadow token, with the screen's own glow */
 .watch .screen::before{content:"";position:absolute;left:4%;right:4%;bottom:-48px;height:48px;background:linear-gradient(180deg,rgba(230,176,78,.10),rgba(230,176,78,0));pointer-events:none}/* light spill on the floor */
 /* vocab step: the words come out of the scene */
@@ -175,10 +184,13 @@ body{padding-top:var(--header-h);min-height:100vh}
 @media (max-width:1560px){.stepbar button .t{display:none}}
 .hdr-left .back,.hdr-left .cat,.stepbar button,.hdr-nav a,.hdr-nav button{white-space:nowrap}
 @media (max-width:1200px){.hdr-left .back span,.hdr-left .cat span{display:none}.hdr-left .cat{width:36px;padding:0;justify-content:center}.stepbar button{padding:0 var(--space-8)}.stepbar .ln{width:8px}.hdr-nav .lbl{display:none}.pre2 .pic h1 span{display:block;margin:var(--space-4) 0 0}}
-@media (max-width:1300px){.shadow{grid-template-columns:1fr 380px;gap:var(--space-24)}}
 
 /* 3 shadow */
 .shadow{display:grid;grid-template-columns:1fr 420px;gap:var(--space-40);align-items:start}
+/* the base .shadow rule sits above, so the narrower layouts must follow it */
+@media (max-width:1300px){.shadow{grid-template-columns:1fr 380px;gap:var(--space-24)}}
+@media (max-width:1000px){.shadow{grid-template-columns:1fr;gap:var(--space-20)}.card-s{min-height:0}.card-s .en{min-height:0}.shadow .slist{max-height:260px;overflow:auto;scrollbar-width:thin}}
+@media (max-width:1100px){.vgrid{grid-template-columns:repeat(2,1fr)}}
 .card-s{background:var(--color-house-2);border:1px solid var(--color-line);border-radius:var(--radius-16);padding:var(--space-32);min-height:520px;display:flex;flex-direction:column}
 .card-s .no{display:flex;justify-content:space-between;align-items:center;font-size:var(--text-micro);letter-spacing:.14em;color:var(--color-text-3)}
 .card-s .no b{color:var(--color-amber);font-weight:400}
@@ -195,14 +207,29 @@ body{padding-top:var(--header-h);min-height:100vh}
 .card-s .lia .rule{display:inline-block;margin-top:var(--space-12);font-size:var(--text-micro);padding:2px 10px;border-radius:var(--radius-pill);background:var(--color-house-3);color:var(--color-text-2)}
 .card-s .lia p{margin-top:var(--space-12);font-size:var(--text-small);color:var(--color-text-2);line-height:1.7}
 .card-s .lia .none{color:var(--color-text-3);font-size:var(--text-small);margin-top:var(--space-12)}
+.card-s .lia .sumline{margin-top:var(--space-12);display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-8) var(--space-16)}
+.card-s .lia .sumline .pr{display:inline-flex;align-items:center;gap:var(--space-8);font-family:var(--font-display);font-size:var(--text-h3)}
+.card-s .lia .sumline b{font-weight:400;color:var(--color-amber)}
+.card-s .lia .golia{margin-left:auto;font-size:var(--text-small);color:var(--color-text-2);border-bottom:1px solid var(--color-line-strong);padding:0 0 2px;white-space:nowrap}
+.card-s .lia .golia:hover{color:var(--color-amber);border-color:var(--color-amber)}
+.clipbtn.round{width:32px;padding:0;justify-content:center}
+.lcard.hl{outline:2px solid var(--color-amber);outline-offset:2px}
+.modal textarea.notes{width:100%;margin-top:var(--space-12);background:var(--color-house);color:var(--color-text);border:1px solid var(--color-line-strong);border-radius:var(--radius-8);padding:var(--space-12);font:12px/1.5 var(--font-mono)}
 .card-s .nav{display:flex;justify-content:space-between;margin-top:var(--space-24)}
 .dots{display:none}
 .dots i{width:14px;height:4px;border-radius:2px;background:var(--color-line-strong);cursor:pointer}
 .dots i.read{background:var(--color-green)} .dots i.cur{background:var(--color-amber)}
 
 /* 4 vocab */
+.vband .anchors{position:absolute;left:var(--space-24);right:var(--space-24);bottom:var(--space-20);z-index:2;display:flex;gap:var(--space-8)}/* three ghost chips on the row under the word chips */
+.vband .anchors a{height:28px;padding:0 var(--space-12);border-radius:var(--radius-pill);border:1px solid var(--color-line-strong);display:inline-flex;align-items:center;font-size:var(--text-micro);letter-spacing:.06em;color:var(--color-text-2)}
+.vband .anchors a:hover{background:var(--color-house-3);color:var(--color-text)}
+.vband .chips{bottom:calc(var(--space-20) + 28px + var(--space-12))}
+.vocab h2{scroll-margin-top:calc(var(--header-h) + var(--space-24))}
+.vocab h2+.vgrid,.vocab h2+.kgrid,.vocab h2+.lgrid{margin-top:var(--space-24)}
+#kp,#lia{margin-top:var(--space-64)}
 .vocab h2{font-family:var(--font-display);font-weight:400;font-size:var(--text-h2);display:flex;align-items:baseline;gap:var(--space-16)}
-.vocab h2 small{font-family:var(--font-ui);font-size:var(--text-small);color:var(--color-text-3)}
+.vocab h2 small{font-family:var(--font-ui);font-size:var(--text-small);color:var(--color-text-2)}/* over the lit room text-3 drops under 4.5:1; text-2 holds */
 .vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-20);margin-top:var(--space-24)}
 .vcard{background:var(--color-card);color:var(--color-card-ink);border-radius:var(--radius-16);padding:var(--space-24);display:flex;flex-direction:column;min-height:300px;box-shadow:var(--shadow-soft)}
 .vcard .w{font-family:var(--font-display);font-size:var(--text-h2);line-height:1.15}
@@ -249,7 +276,7 @@ body{padding-top:var(--header-h);min-height:100vh}
 .ctrl button#subm.on{color:var(--color-text-3)}
 /* 5 quiz */
 .quiz{width:100%;max-width:760px;margin:0 auto}
-.quiz .top{display:flex;justify-content:space-between;align-items:center;font-size:var(--text-small);color:var(--color-text-3)}
+.quiz .top{display:flex;justify-content:space-between;align-items:center;font-size:var(--text-small);color:var(--color-text-2)}
 .quiz .top b{color:var(--color-text);font-weight:500}
 .quiz .q{margin-top:var(--space-32);background:var(--color-house-2);border:1px solid var(--color-line);border-radius:var(--radius-16);padding:var(--space-40)}
 .quiz .q .ty{font-size:var(--text-micro);letter-spacing:.18em;color:var(--color-amber)}
@@ -319,15 +346,12 @@ body.drawer-open .mask{opacity:1;pointer-events:auto} body.drawer-open .drawer{t
 .drawer .soon{display:grid;grid-template-columns:96px 1fr;gap:var(--space-16);align-items:center;height:44px;padding:0 var(--space-8);margin:0 calc(-1 * var(--space-8));color:var(--color-text-3);font-size:var(--text-small)}
 .drawer .soon .th{font-family:var(--font-display);font-size:var(--text-body);color:var(--color-text-3);text-align:right;padding-right:var(--space-8)}
 .drawer .soon .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--color-text);color:var(--color-house);padding:var(--space-12) var(--space-20);border-radius:var(--radius-pill);font-size:var(--text-small);opacity:0;transition:all var(--dur);z-index:70;pointer-events:none}
-.toast.show{opacity:1;transform:translate(-50%,0)}
 </style>
 <link rel="stylesheet" href="assets/mobile.css"></head>
 <body class="lesson">
 <div class="stage"><div class="amb" id="amb"></div><div class="view" id="view"></div><div class="stepnav" id="stepnav"></div></div>
 <div class="mask" id="mask"></div>
-<aside class="drawer" id="drawer" aria-label="课程"></aside>
-<div class="toast" id="toast"></div>
+<aside class="drawer" id="drawer" aria-label="课程"><div class="list"><div class="sk drawer"></div><div class="sk drawer"></div><div class="sk drawer"></div></div></aside>
 <script src="data/courses.js"></script><script src="data/lessons.js"></script><script src="js/shared.js"></script>
 <script src="js/lesson.js"></script>
 </body></html>
