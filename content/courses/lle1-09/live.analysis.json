@@ -1,239 +1,239 @@
 {
- "keywords": [
-  {
-   "word": "check the forecast",
-   "pos": "phrase",
-   "difficulty": "intermediate",
-   "register": "neutral",
-   "definition_cn": "查看天气预报",
-   "definition_en": "to look at or consult the weather prediction",
-   "usage_note": "常用搭配，forecast 可指天气、经济等方面的预测。比 look at the weather 更正式和常用。",
-   "common_mistake": "学生常漏掉定冠词 the，说成 check forecast",
-   "more_examples": [
-    "I always check the forecast before going hiking.",
-    "Did you check the forecast for tomorrow?"
-   ]
-  },
-  {
-   "word": "degrees Celsius",
-   "pos": "phrase",
-   "difficulty": "intermediate",
-   "register": "neutral",
-   "definition_cn": "摄氏度",
-   "definition_en": "a unit of temperature measurement (metric system)",
-   "usage_note": "与 degrees Fahrenheit（华氏度）相对。美国常用华氏度，中国和大多数国家用摄氏度。",
-   "common_mistake": "学生经常只说 degrees，不说 Celsius 或 Fahrenheit，导致歧义",
-   "more_examples": [
-    "Water boils at 100 degrees Celsius.",
-    "The temperature dropped to minus 5 degrees Celsius."
-   ]
-  },
-  {
-   "word": "changes often",
-   "pos": "phrase",
-   "difficulty": "basic",
-   "register": "neutral",
-   "definition_cn": "经常变化",
-   "definition_en": "to vary frequently; not staying the same",
-   "usage_note": "描述天气、心情、计划等不稳定的事物。often 放在动词后面。",
-   "common_mistake": "学生常把 often 放错位置，说成 often changes 虽然也可，但 changes often 更自然",
-   "more_examples": [
-    "The weather in spring changes often.",
-    "Her moods change often during the week."
-   ]
-  },
-  {
-   "word": "warm and sunny",
-   "pos": "phrase",
-   "difficulty": "basic",
-   "register": "neutral",
-   "definition_cn": "温暖晴朗",
-   "definition_en": "pleasantly warm with sunshine",
-   "usage_note": "常用于描述好天气，是两个形容词并列。类似搭配还有 cold and windy, rainy and cloudy。",
-   "common_mistake": "学生常把 sunny 说成 sun 或 shining，正确形容词是 sunny",
-   "more_examples": [
-    "It's warm and sunny today, perfect for a picnic.",
-    "We enjoyed the warm and sunny afternoon at the beach."
-   ]
-  },
-  {
-   "word": "the right forecast",
-   "pos": "phrase",
-   "difficulty": "intermediate",
-   "register": "neutral",
-   "definition_cn": "正确的天气预报（指正确地区的预报）",
-   "definition_en": "the correct weather prediction, especially for the right location",
-   "usage_note": "right 在此强调\"正确的、对应的\"。常与 check, get, find 等动词搭配使用。",
-   "common_mistake": "学生可能把 right 理解成\"右边\"，此处是\"正确的\"之意",
-   "more_examples": [
-    "Make sure you're checking the right forecast for your city.",
-    "I got the wrong forecast and forgot my umbrella."
-   ]
-  },
-  {
-   "word": "until next time",
-   "pos": "phrase",
-   "difficulty": "intermediate",
-   "register": "neutral",
-   "definition_cn": "下次再见",
-   "definition_en": "a farewell expression meaning \"goodbye until we meet again\"",
-   "usage_note": "常用于视频结尾、节目结束或写信结尾，比 goodbye 更温和、正式一些。",
-   "common_mistake": "学生常省略 until，说成 next time，失去了\"告别\"的完整含义",
-   "more_examples": [
-    "That's all for today's lesson. Until next time!",
-    "Until next time, take care of yourself."
-   ]
-  }
- ],
- "knowledge_points": [
-  {
-   "title": "程度副词“often”的位置与频率表达",
-   "type": "grammar",
-   "explanation": "英语中表示频率的副词如 often、always、usually 通常放在实义动词之前、be 动词之后。中国学习者常受中文语序影响，把“经常”直接放在句首或动词后，导致语序错误。例如字幕中“The weather changes often” 和 “Washington weather changes often” 都体现出 often 可以放在句末表示强调，而更常见的自然是放在动词前：The weather often changes. 理解副词在不同位置的语气差别，有助于更地道地安排句子结构。",
-   "examples": [
-    "Here in Washington, DC, the weather changes often.",
-    "Washington weather changes often."
-   ],
-   "extended_examples": [
-    "I often check the weather before going out.",
-    "She is always late for class."
-   ]
-  },
-  {
-   "title": "用一般现在时表达习惯性、经常性的天气变化",
-   "type": "grammar",
-   "explanation": "一般现在时不仅表示现在的动作，更重要的是表示经常发生或客观规律性的事情。中国学习者往往只把一般现在时理解为“现在正在做”，忽略了它表达习惯或常态的功能。字幕用“changes often”“One day is cold and windy. But the next day is warm and sunny” 说明华盛顿天气变化是一种常态规律，而不是某一次特定行为，这正是英语一般现在时的核心用法之一。",
-   "examples": [
-    "Here in Washington, DC, the weather changes often.",
-    "One day is cold and windy."
-   ],
-   "extended_examples": [
-    "The sun rises in the east.",
-    "He goes to the gym three times a week."
-   ]
-  },
-  {
-   "title": "“It is + 天气形容词”描述天气的固定句型",
-   "type": "grammar",
-   "explanation": "英语中描述天气时通常用虚主语 it 加 be 动词再加天气形容词，如“It is sunny/windy/snowy”。中国学习者会不自觉地按照中文习惯说“Today is sunny”或“The weather is sunny today”虽然语法不都错，但 “It is + 天气词” 是最自然、最常见的表达。字幕反复出现“Is it windy today?” “It is not snowy”等，非常好地示范了这一固定结构。",
-   "examples": [
-    "Is it windy today?",
-    "It is not snowy."
-   ],
-   "extended_examples": [
-    "It was rainy yesterday.",
-    "It will be cloudy tomorrow."
-   ]
-  },
-  {
-   "title": "摄氏度与华氏度的表达差异及文化背景",
-   "type": "culture",
-   "explanation": "美国日常生活普遍使用华氏度（Fahrenheit），而中国和多数国家使用摄氏度（Celsius）。英语中表达温度要说“18 degrees Celsius”或“65 degrees Fahrenheit”，不能只说“18 degrees”而不说明单位，否则容易造成误解。字幕中 Anna 一开始只听到“18 degrees”就以为是华氏度并觉得冷，随后发现是摄氏度才明白实际是温暖的天气，这正体现了单位说明的重要性，也提醒学习者在国际交流中注意温标差异。",
-   "examples": [
-    "Today it is 18 degrees ...",
-    "That is 65 degrees Fahrenheit."
-   ],
-   "extended_examples": [
-    "The temperature dropped to 32 degrees Fahrenheit last night.",
-    "Water boils at 100 degrees Celsius."
-   ]
-  },
-  {
-   "title": "反意疑问与确认信息的口语策略",
-   "type": "pragmatics",
-   "explanation": "字幕中 Anna 多次用“Excuse me, Phone? Is it windy today?” 等方式向手机询问天气，体现了一种礼貌、逐步确认信息的交际策略。中国学习者在用英语确认信息时，往往直接说“Windy?”或“Is it windy?”，而加上“Excuse me”或先呼对方名字/称呼，会显得更自然、礼貌。这种小策略在日常对话、电话交流或人机对话中都值得模仿，使表达更符合英语交际习惯。",
-   "examples": [
-    "Excuse me, Phone? Is it windy today?",
-    "Phone! It is not warm and sunny!"
-   ],
-   "extended_examples": [
-    "Excuse me, could you tell me if it will rain tomorrow?",
-    "Sarah, is the meeting still on for 3 p.m.?"
-   ]
-  }
- ],
- "liaisons": [
-  {
-   "original": "warm and sunny",
-   "spoken": "warm 'n' sunny",
-   "ipa_spoken": "/wɔrm ən ˈsʌni/",
-   "rule": "辅音+元音连读",
-   "explanation": "\"warm\" 以辅音 /m/ 结尾，\"and\" 以元音 /ə/ 开头，两者自然连读为 /wɔrmən/。母语者不会在两个词之间停顿，而是把 /m/ 带入下一个音节。训练时可以反复听 \"warm and\" 这一串，注意 /m/ 与 /ə/ 的平滑过渡。",
-   "context_sentence": "But the next day is warm and sunny!",
-   "subtitle_index": 3,
-   "more_examples": [
-    "Today the weather is warm and sunny -- great for seeing Washington, D.C.",
-    "It is cold and windy and snowy!",
-    "It is warm and sunny … in Mexico City, Mexico."
-   ]
-  },
-  {
-   "original": "is it",
-   "spoken": "izit",
-   "ipa_spoken": "/ɪzɪt/",
-   "rule": "辅音+元音连读",
-   "explanation": "\"is\" 以辅音 /z/ 结尾，\"it\" 以元音 /ɪ/ 开头，两个词连读为 /ɪzɪt/。在快速口语中，这两个高频词常常紧密结合成一个音节。训练时可以把 \"is it\" 当作一个单词来听和说，帮助提升听力反应速度。",
-   "context_sentence": "Excuse me, Phone. Is it windy today?",
-   "subtitle_index": 11,
-   "more_examples": [
-    "Excuse me, Phone. Is it windy today?",
-    "Is it sunny today?",
-    "Is it snowy today?"
-   ]
-  },
-  {
-   "original": "what is",
-   "spoken": "wudiz",
-   "ipa_spoken": "/wʌdɪz/",
-   "rule": "弱化连读",
-   "explanation": "\"what\" 末尾的 /t/ 在快速语流中常被弱化为类似 /d/ 的闪音 /ɾ/，并与后面的 \"is\" 连读为 /wʌdɪz/。这是因为 /t/ 夹在两个元音之间时，美式英语中常发生闪音化。训练时注意不要读成清晰的 /wʌt ɪz/，而是把 \"what is\" 当作一个整体。",
-   "context_sentence": "Hello, Phone? What is today’s temperature?",
-   "subtitle_index": 5,
-   "more_examples": [
-    "What is today’s temperature?",
-    "What is the forecast?"
-   ]
-  },
-  {
-   "original": "warm and sunny … in Mexico City",
-   "spoken": "warm 'n' sunny … in Mex-i-co Ci-ty",
-   "ipa_spoken": "/wɔrm ən ˈsʌni … ɪn ˈmɛksɪkoʊ ˈsɪti/",
-   "rule": "辅音+元音连读（介词并入）",
-   "explanation": "\"sunny\" 以元音 /i/ 结尾，后接介词 \"in\" 以元音 /ɪ/ 开头，两者之间产生 /j/ 滑音连读为 /ˈsʌni jɪn/。同时 \"in\" 在非重读位置被弱化为 /ɪn/ 而非 /in/。训练时注意听 \"sunny in\" 之间的平滑过渡，不要把 \"in\" 读得过重。",
-   "context_sentence": "Anna, it is not cold, windy, or snowy. It is warm and sunny … in Mexico City, Mexico.",
-   "subtitle_index": 23,
-   "more_examples": [
-    "Here in Washington, DC, the weather changes often.",
-    "That is 65 degrees Fahrenheit."
-   ]
-  },
-  {
-   "original": "in Washington",
-   "spoken": "'n Washington",
-   "ipa_spoken": "/ɪn ˈwɑʃɪŋtən/",
-   "rule": "弱化连读",
-   "explanation": "\"in\" 在句中处于非重读位置，元音发生弱化，从 /ɪn/ 变为更短的 /ən/ 或仅保留 /n/，与后面的 \"Washington\" 衔接紧密。这是典型的功能词弱化现象，冠词、介词等语法词在语流中经常被压缩。训练时注意 \"in Washington\" 听起来像 \"n' Washington\"，不要将 \"in\" 读得过重。",
-   "context_sentence": "Here in Washington, DC, the weather changes often.",
-   "subtitle_index": 1,
-   "more_examples": [
-    "It is warm and sunny … in Mexico City, Mexico.",
-    "Eighteen degrees! That is cold!"
-   ]
-  },
-  {
-   "original": "That is",
-   "spoken": "Thadis",
-   "ipa_spoken": "/ðædɪz/",
-   "rule": "弱化连读",
-   "explanation": "\"that\" 末尾的 /t/ 在美式英语中夹在两个元音之间（前为 /æ/，后为 \"is\" 的 /ɪ/），发生闪音化变成 /d/ 音（实际为闪音 /ɾ/），并与 \"is\" 连读为 /ðædɪz/。训练时注意听 \"that is\" 的 /t/ 不再是清辅音，而是快速的浊化闪音，与 \"is\" 紧密相连。",
-   "context_sentence": "Oh, Celsius. That is 65 degrees Fahrenheit. That’s warm.",
-   "subtitle_index": 9,
-   "more_examples": [
-    "Today it is 18 degrees ...",
-    "Eighteen degrees! That is cold!",
-    "Yes, Anna. It is warm."
-   ]
-  }
- ],
- "_v": 5
+  "keywords": [
+    {
+      "word": "check the forecast",
+      "pos": "phrase",
+      "difficulty": "intermediate",
+      "register": "neutral",
+      "definition_cn": "查看天气预报",
+      "definition_en": "to look at or consult the weather prediction",
+      "usage_note": "常用搭配，forecast 可指天气、经济等方面的预测。比 look at the weather 更正式和常用。",
+      "common_mistake": "学生常漏掉定冠词 the，说成 check forecast",
+      "more_examples": [
+        "I always check the forecast before going hiking.",
+        "Did you check the forecast for tomorrow?"
+      ]
+    },
+    {
+      "word": "degrees Celsius",
+      "pos": "phrase",
+      "difficulty": "intermediate",
+      "register": "neutral",
+      "definition_cn": "摄氏度",
+      "definition_en": "a unit of temperature measurement (metric system)",
+      "usage_note": "与 degrees Fahrenheit（华氏度）相对。美国常用华氏度，中国和大多数国家用摄氏度。",
+      "common_mistake": "学生经常只说 degrees，不说 Celsius 或 Fahrenheit，导致歧义",
+      "more_examples": [
+        "Water boils at 100 degrees Celsius.",
+        "The temperature dropped to minus 5 degrees Celsius."
+      ]
+    },
+    {
+      "word": "changes often",
+      "pos": "phrase",
+      "difficulty": "basic",
+      "register": "neutral",
+      "definition_cn": "经常变化",
+      "definition_en": "to vary frequently; not staying the same",
+      "usage_note": "描述天气、心情、计划等不稳定的事物。often 放在动词后面。",
+      "common_mistake": "学生常把 often 放错位置，说成 often changes 虽然也可，但 changes often 更自然",
+      "more_examples": [
+        "The weather in spring changes often.",
+        "Her moods change often during the week."
+      ]
+    },
+    {
+      "word": "warm and sunny",
+      "pos": "phrase",
+      "difficulty": "basic",
+      "register": "neutral",
+      "definition_cn": "温暖晴朗",
+      "definition_en": "pleasantly warm with sunshine",
+      "usage_note": "常用于描述好天气，是两个形容词并列。类似搭配还有 cold and windy, rainy and cloudy。",
+      "common_mistake": "学生常把 sunny 说成 sun 或 shining，正确形容词是 sunny",
+      "more_examples": [
+        "It's warm and sunny today, perfect for a picnic.",
+        "We enjoyed the warm and sunny afternoon at the beach."
+      ]
+    },
+    {
+      "word": "the right forecast",
+      "pos": "phrase",
+      "difficulty": "intermediate",
+      "register": "neutral",
+      "definition_cn": "正确的天气预报（指正确地区的预报）",
+      "definition_en": "the correct weather prediction, especially for the right location",
+      "usage_note": "right 在此强调\"正确的、对应的\"。常与 check, get, find 等动词搭配使用。",
+      "common_mistake": "学生可能把 right 理解成\"右边\"，此处是\"正确的\"之意",
+      "more_examples": [
+        "Make sure you're checking the right forecast for your city.",
+        "I got the wrong forecast and forgot my umbrella."
+      ]
+    },
+    {
+      "word": "until next time",
+      "pos": "phrase",
+      "difficulty": "intermediate",
+      "register": "neutral",
+      "definition_cn": "下次再见",
+      "definition_en": "a farewell expression meaning \"goodbye until we meet again\"",
+      "usage_note": "常用于视频结尾、节目结束或写信结尾，比 goodbye 更温和、正式一些。",
+      "common_mistake": "学生常省略 until，说成 next time，失去了\"告别\"的完整含义",
+      "more_examples": [
+        "That's all for today's lesson. Until next time!",
+        "Until next time, take care of yourself."
+      ]
+    }
+  ],
+  "knowledge_points": [
+    {
+      "title": "程度副词“often”的位置与频率表达",
+      "type": "grammar",
+      "explanation": "英语中表示频率的副词如 often、always、usually 通常放在实义动词之前、be 动词之后。中国学习者常受中文语序影响，把“经常”直接放在句首或动词后，导致语序错误。例如字幕中“The weather changes often” 和 “Washington weather changes often” 都体现出 often 可以放在句末表示强调，而更常见的自然是放在动词前：The weather often changes. 理解副词在不同位置的语气差别，有助于更地道地安排句子结构。",
+      "examples": [
+        "Here in Washington, DC, the weather changes often.",
+        "Washington weather changes often."
+      ],
+      "extended_examples": [
+        "I often check the weather before going out.",
+        "She is always late for class."
+      ]
+    },
+    {
+      "title": "用一般现在时表达习惯性、经常性的天气变化",
+      "type": "grammar",
+      "explanation": "一般现在时不仅表示现在的动作，更重要的是表示经常发生或客观规律性的事情。中国学习者往往只把一般现在时理解为“现在正在做”，忽略了它表达习惯或常态的功能。字幕用“changes often”“One day is cold and windy. But the next day is warm and sunny” 说明华盛顿天气变化是一种常态规律，而不是某一次特定行为，这正是英语一般现在时的核心用法之一。",
+      "examples": [
+        "Here in Washington, DC, the weather changes often.",
+        "One day is cold and windy."
+      ],
+      "extended_examples": [
+        "The sun rises in the east.",
+        "He goes to the gym three times a week."
+      ]
+    },
+    {
+      "title": "“It is + 天气形容词”描述天气的固定句型",
+      "type": "grammar",
+      "explanation": "英语中描述天气时通常用虚主语 it 加 be 动词再加天气形容词，如“It is sunny/windy/snowy”。中国学习者会不自觉地按照中文习惯说“Today is sunny”或“The weather is sunny today”虽然语法不都错，但 “It is + 天气词” 是最自然、最常见的表达。字幕反复出现“Is it windy today?” “It is not snowy”等，非常好地示范了这一固定结构。",
+      "examples": [
+        "Is it windy today?",
+        "It is not snowy."
+      ],
+      "extended_examples": [
+        "It was rainy yesterday.",
+        "It will be cloudy tomorrow."
+      ]
+    },
+    {
+      "title": "摄氏度与华氏度的表达差异及文化背景",
+      "type": "culture",
+      "explanation": "美国日常生活普遍使用华氏度（Fahrenheit），而中国和多数国家使用摄氏度（Celsius）。英语中表达温度要说“18 degrees Celsius”或“65 degrees Fahrenheit”，不能只说“18 degrees”而不说明单位，否则容易造成误解。字幕中 Anna 一开始只听到“18 degrees”就以为是华氏度并觉得冷，随后发现是摄氏度才明白实际是温暖的天气，这正体现了单位说明的重要性，也提醒学习者在国际交流中注意温标差异。",
+      "examples": [
+        "Today it is 18 degrees ...",
+        "That is 65 degrees Fahrenheit."
+      ],
+      "extended_examples": [
+        "The temperature dropped to 32 degrees Fahrenheit last night.",
+        "Water boils at 100 degrees Celsius."
+      ]
+    },
+    {
+      "title": "反意疑问与确认信息的口语策略",
+      "type": "pragmatics",
+      "explanation": "字幕中 Anna 多次用“Excuse me, Phone? Is it windy today?” 等方式向手机询问天气，体现了一种礼貌、逐步确认信息的交际策略。中国学习者在用英语确认信息时，往往直接说“Windy?”或“Is it windy?”，而加上“Excuse me”或先呼对方名字/称呼，会显得更自然、礼貌。这种小策略在日常对话、电话交流或人机对话中都值得模仿，使表达更符合英语交际习惯。",
+      "examples": [
+        "Excuse me, Phone? Is it windy today?",
+        "Phone! It is not warm and sunny!"
+      ],
+      "extended_examples": [
+        "Excuse me, could you tell me if it will rain tomorrow?",
+        "Sarah, is the meeting still on for 3 p.m.?"
+      ]
+    }
+  ],
+  "liaisons": [
+    {
+      "original": "warm and sunny",
+      "spoken": "warm 'n' sunny",
+      "ipa_spoken": "/wɔrm ən ˈsʌni/",
+      "rule": "辅音+元音连读",
+      "explanation": "\"warm\" 以辅音 /m/ 结尾，\"and\" 以元音 /ə/ 开头，两者自然连读为 /wɔrmən/。母语者不会在两个词之间停顿，而是把 /m/ 带入下一个音节。训练时可以反复听 \"warm and\" 这一串，注意 /m/ 与 /ə/ 的平滑过渡。",
+      "context_sentence": "But the next day is warm and sunny!",
+      "subtitle_index": 3,
+      "more_examples": [
+        "Today the weather is warm and sunny -- great for seeing Washington, D.C.",
+        "It is cold and windy and snowy!",
+        "It is warm and sunny … in Mexico City, Mexico."
+      ]
+    },
+    {
+      "original": "is it",
+      "spoken": "izit",
+      "ipa_spoken": "/ɪzɪt/",
+      "rule": "辅音+元音连读",
+      "explanation": "\"is\" 以辅音 /z/ 结尾，\"it\" 以元音 /ɪ/ 开头，两个词连读为 /ɪzɪt/。在快速口语中，这两个高频词常常紧密结合成一个音节。训练时可以把 \"is it\" 当作一个单词来听和说，帮助提升听力反应速度。",
+      "context_sentence": "Excuse me, Phone. Is it windy today?",
+      "subtitle_index": 11,
+      "more_examples": [
+        "Excuse me, Phone. Is it windy today?",
+        "Is it sunny today?",
+        "Is it snowy today?"
+      ]
+    },
+    {
+      "original": "what is",
+      "spoken": "wudiz",
+      "ipa_spoken": "/wʌdɪz/",
+      "rule": "弱化连读",
+      "explanation": "\"what\" 末尾的 /t/ 在快速语流中常被弱化为类似 /d/ 的闪音 /ɾ/，并与后面的 \"is\" 连读为 /wʌdɪz/。这是因为 /t/ 夹在两个元音之间时，美式英语中常发生闪音化。训练时注意不要读成清晰的 /wʌt ɪz/，而是把 \"what is\" 当作一个整体。",
+      "context_sentence": "Hello, Phone? What is today’s temperature?",
+      "subtitle_index": 5,
+      "more_examples": [
+        "What is today’s temperature?",
+        "What is the forecast?"
+      ]
+    },
+    {
+      "original": "warm and sunny … in Mexico City",
+      "spoken": "warm 'n' sunny … in Mex-i-co Ci-ty",
+      "ipa_spoken": "/wɔrm ən ˈsʌni … ɪn ˈmɛksɪkoʊ ˈsɪti/",
+      "rule": "辅音+元音连读（介词并入）",
+      "explanation": "\"sunny\" 以元音 /i/ 结尾，后接介词 \"in\" 以元音 /ɪ/ 开头，两者之间产生 /j/ 滑音连读为 /ˈsʌni jɪn/。同时 \"in\" 在非重读位置被弱化为 /ɪn/ 而非 /in/。训练时注意听 \"sunny in\" 之间的平滑过渡，不要把 \"in\" 读得过重。",
+      "context_sentence": "It is warm and sunny … in Mexico City, Mexico.",
+      "subtitle_index": 24,
+      "more_examples": [
+        "Here in Washington, DC, the weather changes often.",
+        "That is 65 degrees Fahrenheit."
+      ]
+    },
+    {
+      "original": "in Washington",
+      "spoken": "'n Washington",
+      "ipa_spoken": "/ɪn ˈwɑʃɪŋtən/",
+      "rule": "弱化连读",
+      "explanation": "\"in\" 在句中处于非重读位置，元音发生弱化，从 /ɪn/ 变为更短的 /ən/ 或仅保留 /n/，与后面的 \"Washington\" 衔接紧密。这是典型的功能词弱化现象，冠词、介词等语法词在语流中经常被压缩。训练时注意 \"in Washington\" 听起来像 \"n' Washington\"，不要将 \"in\" 读得过重。",
+      "context_sentence": "Here in Washington, DC, the weather changes often.",
+      "subtitle_index": 1,
+      "more_examples": [
+        "It is warm and sunny … in Mexico City, Mexico.",
+        "Eighteen degrees! That is cold!"
+      ]
+    },
+    {
+      "original": "That is",
+      "spoken": "Thadis",
+      "ipa_spoken": "/ðædɪz/",
+      "rule": "弱化连读",
+      "explanation": "\"that\" 末尾的 /t/ 在美式英语中夹在两个元音之间（前为 /æ/，后为 \"is\" 的 /ɪ/），发生闪音化变成 /d/ 音（实际为闪音 /ɾ/），并与 \"is\" 连读为 /ðædɪz/。训练时注意听 \"that is\" 的 /t/ 不再是清辅音，而是快速的浊化闪音，与 \"is\" 紧密相连。",
+      "context_sentence": "Oh, Celsius. That is 65 degrees Fahrenheit. That’s warm.",
+      "subtitle_index": 9,
+      "more_examples": [
+        "Today it is 18 degrees ...",
+        "Eighteen degrees! That is cold!",
+        "Yes, Anna. It is warm."
+      ]
+    }
+  ],
+  "_v": 5
 }

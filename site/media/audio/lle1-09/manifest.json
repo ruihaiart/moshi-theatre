@@ -68,9 +68,9 @@
    "sha1": "b6174a79cc64"
   },
   "lis-3": {
-   "text": "Anna, it is not cold, windy, or snowy. It is warm and sunny … in Mexico City, Mexico.",
+   "text": "It is warm and sunny … in Mexico City, Mexico.",
    "file": "lis-3.m4a",
-   "sha1": "08d2e78e37b6"
+   "sha1": "cdbbc5549d87"
   },
   "li-4": {
    "text": "in Washington",
@@ -208,38 +208,43 @@
    "sha1": "1c7577fcd8f0"
   },
   "sub-23": {
-   "text": "Anna, it is not cold, windy, or snowy. It is warm and sunny … in Mexico City, Mexico.",
+   "text": "Anna, it is not cold, windy, or snowy.",
    "file": "sub-23.m4a",
-   "sha1": "08d2e78e37b6"
+   "sha1": "8739cb0794d9"
   },
   "sub-24": {
-   "text": "Oh. I see. Mexico.",
+   "text": "It is warm and sunny … in Mexico City, Mexico.",
    "file": "sub-24.m4a",
-   "sha1": "ecac1cc00fd4"
+   "sha1": "cdbbc5549d87"
   },
   "sub-25": {
-   "text": "Washington weather changes often.",
+   "text": "Oh. I see. Mexico.",
    "file": "sub-25.m4a",
-   "sha1": "e7e2780de20b"
+   "sha1": "ecac1cc00fd4"
   },
   "sub-26": {
-   "text": "Remember to check the forecast -- the right forecast.",
+   "text": "Washington weather changes often.",
    "file": "sub-26.m4a",
-   "sha1": "d6a05c17d0e8"
+   "sha1": "e7e2780de20b"
   },
   "sub-27": {
-   "text": "Yes, Anna. Next time remember to check the right fore…",
+   "text": "Remember to check the forecast -- the right forecast.",
    "file": "sub-27.m4a",
-   "sha1": "0b4aa2120e67"
+   "sha1": "d6a05c17d0e8"
   },
   "sub-28": {
-   "text": "Okay, thank you Phone. Goodbye, Phone.",
+   "text": "Yes, Anna. Next time remember to check the right fore…",
    "file": "sub-28.m4a",
-   "sha1": "5395652d8310"
+   "sha1": "0b4aa2120e67"
   },
   "sub-29": {
-   "text": "Until next time",
+   "text": "Okay, thank you Phone. Goodbye, Phone.",
    "file": "sub-29.m4a",
+   "sha1": "5395652d8310"
+  },
+  "sub-30": {
+   "text": "Until next time",
+   "file": "sub-30.m4a",
    "sha1": "3d6eecf9dda1"
   }
  }

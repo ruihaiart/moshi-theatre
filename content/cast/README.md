@@ -26,6 +26,7 @@
 - 声库：默认是 ElevenLabs v4 TTS。默认声库里没人用过的美式女声只剩 Eve（留给 Ashley），所以 Caty 和第 9 集的手机语音用的是 Gemini TTS 声库，`cast.json` 里这两条带 `voice_engine` 字段，写明声库和声音 id。以后的新女角从这个声库里挑。
 - Anna 登记了两套换装（`outfits`）：室内造型（芥末黄开衫，第 3、5–9 集）、街头造型（默认大衣 + 炭灰背包，第 4 集）。换装参考图都是从 `people/anna.png` 同一张脸出的。
 - 路人声音池：Grandpa（第 3 集电话里打错号码的男人）、Sulafat（第 9 集 Anna 手机里的语音助手），都只出声不出镜。
-- 已知的小偏差：第 2 集 Pete 发色在暖光下偏深（第 4 集已恢复）；第 5 集客厅暖光下 Marsha 的金发偏蜜色；第 7、8 集录音间门上的红灯牌写成了「N AIR」（应为 ON AIR）。
+- 已知的小偏差：第 2 集 Pete 发色在暖光下偏深（第 4 集已恢复）；第 5 集客厅暖光下 Marsha 的金发偏蜜色。
+- 走廊的灯牌：场景图 `places/office-hallway.png` 里录音间门上的红灯是侧面，只露出「N AIR」，第 7、8 集的镜头照着写错了，成片已后期逐帧贴成「ON AIR」。下次再用走廊，先把这张场景图改成 ON AIR 再出镜头。
 - 待定角：Ashley（第 10 集，建议声音 Eve）。
 - 待修：日常会话 1-1 的 James / Emma / Austin 借用了 Pete / Anna / Jonathan 的声音（`voice_conflict`），需要各换一条新声音并重做该集对白镜头。
