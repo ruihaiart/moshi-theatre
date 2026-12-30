@@ -1,0 +1,281 @@
+{
+ "voice": "Samantha",
+ "rate": 165,
+ "items": {
+  "kw-0": {
+   "text": "apologize to my co-workers",
+   "file": "kw-0.m4a",
+   "sha1": "6c96a0753ea3"
+  },
+  "kw-1": {
+   "text": "Are you busy?",
+   "file": "kw-1.m4a",
+   "sha1": "2212878a795c"
+  },
+  "kw-2": {
+   "text": "See you later",
+   "file": "kw-2.m4a",
+   "sha1": "c11a58f9ee42"
+  },
+  "kw-3": {
+   "text": "No worries",
+   "file": "kw-3.m4a",
+   "sha1": "915faff561dd"
+  },
+  "kw-4": {
+   "text": "maybe another time",
+   "file": "kw-4.m4a",
+   "sha1": "c2a6bd130ef5"
+  },
+  "kw-5": {
+   "text": "Come by",
+   "file": "kw-5.m4a",
+   "sha1": "711e51a74291"
+  },
+  "li-0": {
+   "text": "Here I am",
+   "file": "li-0.m4a",
+   "sha1": "c5a17274b6fd"
+  },
+  "lis-0": {
+   "text": "Hello, everyone. Here I am at my new job!",
+   "file": "lis-0.m4a",
+   "sha1": "3a3e7c888a1b"
+  },
+  "li-1": {
+   "text": "want to",
+   "file": "li-1.m4a",
+   "sha1": "7f32b4b8ad58"
+  },
+  "lis-1": {
+   "text": "Today I want to apologize to my co-workers.",
+   "file": "lis-1.m4a",
+   "sha1": "766a1713f46b"
+  },
+  "li-2": {
+   "text": "not talk",
+   "file": "li-2.m4a",
+   "sha1": "7b841f861857"
+  },
+  "lis-2": {
+   "text": "Well, let’s not talk about yesterday.",
+   "file": "lis-2.m4a",
+   "sha1": "42a9a5c15141"
+  },
+  "li-3": {
+   "text": "See you",
+   "file": "li-3.m4a",
+   "sha1": "1c6f590377ba"
+  },
+  "lis-3": {
+   "text": "Okay. See you later, maybe.",
+   "file": "lis-3.m4a",
+   "sha1": "8d683d96542c"
+  },
+  "li-4": {
+   "text": "am at",
+   "file": "li-4.m4a",
+   "sha1": "4b3795dc6e15"
+  },
+  "lis-4": {
+   "text": "Hello, everyone. Here I am at my new job!",
+   "file": "lis-4.m4a",
+   "sha1": "3a3e7c888a1b"
+  },
+  "li-5": {
+   "text": "I am",
+   "file": "li-5.m4a",
+   "sha1": "e3683d0554cb"
+  },
+  "lis-5": {
+   "text": "Yes, Ms. Weaver. I am busy.",
+   "file": "lis-5.m4a",
+   "sha1": "1f6a2bab1b2f"
+  },
+  "sub-0": {
+   "text": "Hello, everyone. Here I am at my new job!",
+   "file": "sub-0.m4a",
+   "sha1": "3a3e7c888a1b"
+  },
+  "sub-1": {
+   "text": "Yesterday at my first day of work …",
+   "file": "sub-1.m4a",
+   "sha1": "dd0407fd5dcd"
+  },
+  "sub-2": {
+   "text": "Well, let’s not talk about yesterday.",
+   "file": "sub-2.m4a",
+   "sha1": "42a9a5c15141"
+  },
+  "sub-3": {
+   "text": "Today is a new day!",
+   "file": "sub-3.m4a",
+   "sha1": "71754f73eedb"
+  },
+  "sub-4": {
+   "text": "Today I want to apologize to my co-workers.",
+   "file": "sub-4.m4a",
+   "sha1": "766a1713f46b"
+  },
+  "sub-5": {
+   "text": "Hi, Anne. Are you busy?",
+   "file": "sub-5.m4a",
+   "sha1": "9065eb2f3988"
+  },
+  "sub-6": {
+   "text": "Hi, Anna. Yes. At 10 a.m. I am writing.",
+   "file": "sub-6.m4a",
+   "sha1": "4f5eea680b73"
+  },
+  "sub-7": {
+   "text": "Every day I do my morning show. Sorry!",
+   "file": "sub-7.m4a",
+   "sha1": "d04f1ac060fc"
+  },
+  "sub-8": {
+   "text": "Okay. See you later, maybe.",
+   "file": "sub-8.m4a",
+   "sha1": "8d683d96542c"
+  },
+  "sub-9": {
+   "text": "Maybe I’ll see you later.",
+   "file": "sub-9.m4a",
+   "sha1": "9988f9fdc518"
+  },
+  "sub-10": {
+   "text": "Hi, Jonathan. Are you busy?",
+   "file": "sub-10.m4a",
+   "sha1": "cd791c8b2793"
+  },
+  "sub-11": {
+   "text": "Yes, I’m busy.",
+   "file": "sub-11.m4a",
+   "sha1": "780657c297dd"
+  },
+  "sub-12": {
+   "text": "When the studio light is on, I am recording my evening show.",
+   "file": "sub-12.m4a",
+   "sha1": "7ecbe6352687"
+  },
+  "sub-13": {
+   "text": "Right. Sorry about yesterday.",
+   "file": "sub-13.m4a",
+   "sha1": "119063587938"
+  },
+  "sub-14": {
+   "text": "No worries.",
+   "file": "sub-14.m4a",
+   "sha1": "99832728b019"
+  },
+  "sub-15": {
+   "text": "May I see the studio?",
+   "file": "sub-15.m4a",
+   "sha1": "afd8e5d51a62"
+  },
+  "sub-16": {
+   "text": "Um, maybe another time? Right now I am busy.",
+   "file": "sub-16.m4a",
+   "sha1": "bf79378317ae"
+  },
+  "sub-17": {
+   "text": "Sure. Okay, ’bye.",
+   "file": "sub-17.m4a",
+   "sha1": "0d4494c3c350"
+  },
+  "sub-18": {
+   "text": "‘Bye.",
+   "file": "sub-18.m4a",
+   "sha1": "fb69e6d434df"
+  },
+  "sub-19": {
+   "text": "Hi, Amelia! Are you busy?",
+   "file": "sub-19.m4a",
+   "sha1": "97f8200917f0"
+  },
+  "sub-20": {
+   "text": "I’m a little busy.",
+   "file": "sub-20.m4a",
+   "sha1": "2300f2fd4ca4"
+  },
+  "sub-21": {
+   "text": "I want to say I’m sorry for yesterday.",
+   "file": "sub-21.m4a",
+   "sha1": "725f23a8db50"
+  },
+  "sub-22": {
+   "text": "It’s okay, Anna.",
+   "file": "sub-22.m4a",
+   "sha1": "6e5e8e4af5a7"
+  },
+  "sub-23": {
+   "text": "Well, I am sorry.",
+   "file": "sub-23.m4a",
+   "sha1": "a4c971ca6929"
+  },
+  "sub-24": {
+   "text": "It’s okay, Anna. Come by this afternoon.",
+   "file": "sub-24.m4a",
+   "sha1": "56dab3ccd623"
+  },
+  "sub-25": {
+   "text": "Okay.",
+   "file": "sub-25.m4a",
+   "sha1": "4371ac3060a8"
+  },
+  "sub-26": {
+   "text": "Anna.",
+   "file": "sub-26.m4a",
+   "sha1": "dc8a4acbecb0"
+  },
+  "sub-27": {
+   "text": "Yes, Ms. Weaver.",
+   "file": "sub-27.m4a",
+   "sha1": "757a99132f3f"
+  },
+  "sub-28": {
+   "text": "Are you busy?",
+   "file": "sub-28.m4a",
+   "sha1": "2212878a795c"
+  },
+  "sub-29": {
+   "text": "Yes, Ms. Weaver. I am busy.",
+   "file": "sub-29.m4a",
+   "sha1": "1f6a2bab1b2f"
+  },
+  "sub-30": {
+   "text": "My office. 5:00 p.m.",
+   "file": "sub-30.m4a",
+   "sha1": "5f4c2d332a25"
+  },
+  "sub-31": {
+   "text": "5:00 p.m.",
+   "file": "sub-31.m4a",
+   "sha1": "6835fda603d7"
+  },
+  "sub-32": {
+   "text": "Come in.",
+   "file": "sub-32.m4a",
+   "sha1": "ecbb5ece3f68"
+  },
+  "sub-33": {
+   "text": "Surprise!",
+   "file": "sub-33.m4a",
+   "sha1": "9c8db440674a"
+  },
+  "sub-34": {
+   "text": "A party! Awesome!",
+   "file": "sub-34.m4a",
+   "sha1": "2ab18d6e5b4e"
+  },
+  "sub-35": {
+   "text": "And I still have my job! Phew!",
+   "file": "sub-35.m4a",
+   "sha1": "72271a326c73"
+  },
+  "sub-36": {
+   "text": "Until next time!",
+   "file": "sub-36.m4a",
+   "sha1": "e01f4d8c3efc"
+  }
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "keywords": [
+  {
+   "word": "Sure thing",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "informal",
+   "definition_cn": "当然；没问题",
+   "definition_en": "an informal way to say \"certainly\" or \"no problem\"",
+   "usage_note": "用于口语中表示同意或答应，比 \"sure\" 更热情、更强调。",
+   "common_mistake": "学习者有时会直译成“确定的事情”，但它是固定口语表达，不按字面理解。",
+   "more_examples": [
+    "Sure thing, I'll call you tomorrow.",
+    "— Can you help me? — Sure thing!"
+   ]
+  },
+  {
+   "word": "Oh dear",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "哎呀；天哪",
+   "definition_en": "an expression of mild worry, surprise, or sympathy",
+   "usage_note": "英式英语中更常见，用于表达轻微的担忧、惊讶或同情，语气比 \"Oh my God\" 温和。",
+   "common_mistake": "学习者容易误以为 dear 只能表示“亲爱的”，此处是感叹语。",
+   "more_examples": [
+    "Oh dear, I forgot my keys.",
+    "Oh dear, that must hurt."
+   ]
+  },
+  {
+   "word": "have a good show",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "祝你节目顺利/演出成功",
+   "definition_en": "a friendly wish for someone's show or performance to go well",
+   "usage_note": "结构来自 \"have a good + 名词\"，可用于祝愿各种活动，如 have a good day/trip/meeting。",
+   "common_mistake": "学习者可能会漏掉冠词 \"a\"，说成 have good show，这是错误的。",
+   "more_examples": [
+    "Break a leg! Have a good show tonight.",
+    "I hope you have a good show tomorrow."
+   ]
+  },
+  {
+   "word": "word of the day",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "每日一词",
+   "definition_en": "a word featured and explained on a particular day, often in a language-learning or news program",
+   "usage_note": "常见于教学或媒体节目，作为固定栏目名称。",
+   "common_mistake": "学习者有时会误加冠词说成 the word of the day，但栏目名通常不加。",
+   "more_examples": [
+    "Today's word of the day is 'resilience'.",
+    "I learned a new word of the day from that app."
+   ]
+  },
+  {
+   "word": "not going well",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "进展不顺利",
+   "definition_en": "progressing poorly or unsuccessfully",
+   "usage_note": "常与 \"things are\" 或 \"it's\" 连用，描述情况或一天的状态。否定时把 not 放在 going 前。",
+   "common_mistake": "学习者可能误说成 \"not going good\"，但此处 well 是副词，修饰 going。",
+   "more_examples": [
+    "My presentation is not going well.",
+    "This day is not going well at all."
+   ]
+  },
+  {
+   "word": "bother someone",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "打扰某人；烦扰某人",
+   "definition_en": "to annoy, disturb, or interrupt someone",
+   "usage_note": "语气比 \"disturb\" 稍轻，口语中常用。\"Sorry to bother you\" 是打断别人前的礼貌用语。",
+   "common_mistake": "学习者有时会说 bother to someone，多余加 to；bother 直接接宾语。",
+   "more_examples": [
+    "Sorry to bother you, but can I ask a question?",
+    "Stop bothering me while I'm working."
+   ]
+  }
+ ],
+ "knowledge_points": [
+  {
+   "title": "“Please call me Caty”中省略主语的祈使句与英语称呼习惯",
+   "type": "pragmatics",
+   "explanation": "英语中上级对下级说“Please call me Caty”是典型的工作场合拉近关系的表达，中国学习者常因中文里“请叫我…”需要带出“你”而误加主语“you”。英语祈使句普遍省略主语，而且这种“please call me + 名字”结构不仅是语法省略，更体现英语文化中偏好以名相称、淡化等级差异的交际习惯。字幕中Anna反复坚持叫“Ms. Weaver”，说明她受中文“称谓礼貌”影响，没意识到英语语境中对方明确要求直呼其名后继续用尊称反而会让对方觉得生疏。",
+   "examples": [
+    "Please call me Caty.",
+    "Just Caty."
+   ],
+   "extended_examples": [
+    "Please call me John.",
+    "Just call me Tom, everyone does."
+   ]
+  },
+  {
+   "title": "现在进行时表示“当下正在做”与反复打断的交际冲突",
+   "type": "grammar",
+   "explanation": "整个对话反复出现“What are you doing? I’m writing/doing my show/reading”，这些都不是简单的动作描写，而是在“此刻正在进行的动作”中制造出打扰他人工作的戏剧冲突。中国学习者常把现在进行时只理解为语法填空题，忽略它天然带有“当下、未完成、易被打断”的语用含义。Anna不断用进行时提问打断别人，恰恰是因为她只关注了语法形式，没意识到英语中用进行时询问正在工作的人往往意味着造成干扰，配合情境理解进行时的“未完成性”和“被打断的可能”才能真正掌握这个时态的交际功能。",
+   "examples": [
+    "What are you doing?",
+    "I am doing my show!"
+   ],
+   "extended_examples": [
+    "I’m in the middle of recording, can we talk later?",
+    "She is writing her report right now, don’t interrupt her."
+   ]
+  },
+  {
+   "title": "“Sure thing”作为口语化肯定回应与过度正式表达的对比",
+   "type": "expression",
+   "explanation": "当Caty说“Just Caty”时，Anna回答“Sure thing, Ms. Weaver”，这里面“Sure thing”是非常地道的美式口语表达，相当于“当然可以、没问题”，比“Sure”多了一层轻松热情的语气。中国学习者容易被课本中的“Of course”或“Certainly”固定住，在口语场合说得过于正式甚至显得生硬。这里Anna嘴上说着最口语化的“Sure thing”，称呼上却用最正式的“Ms. Weaver”，形成强烈反差，正好说明她只会背口语短语但不理解英语中言语亲密程度和称呼方式需要配套协调。",
+   "examples": [
+    "Sure thing, Ms. Weaver.",
+    "Sure. Thanks, Ms. Weaver."
+   ],
+   "extended_examples": [
+    "—Could you send me the file? —Sure thing.",
+    "—Wanna grab lunch? —Sure thing, let’s go."
+   ]
+  },
+  {
+   "title": "“have to”表示客观被迫与“must”的主观必要性区别",
+   "type": "grammar",
+   "explanation": "Jonathan被Anna打断后说“now I have to record again”，这里的“have to”表达的是由于外部原因（节目被干扰）而不得不重新录制，而非他本人主观意愿想重录。中国学习者常把“have to”和“must”混为一谈，但实际上“must”多表示说话人自己的主观判断或强烈的内在义务，而“have to”强调外界压力或客观情况迫使。此处Jonathan用“have to”极其自然，因为重录不是他计划内的事，而是被Anna意外打断的无奈结果，理解这种细微差异能帮助学习者在表达抱怨、无奈或被迫做某事时选对情态动词。",
+   "examples": [
+    "And, now I have to record again!",
+    "Yes, I am excited!"
+   ],
+   "extended_examples": [
+    "I have to finish this before 5, the boss is waiting.",
+    "I must remember to call my mom, she’ll be worried."
+   ]
+  },
+  {
+   "title": "“Oh dear”与“That’s okay. Really.”中的安抚性重复和英语道歉文化",
+   "type": "pragmatics",
+   "explanation": "当Anna不小心把水洒到Anne桌上时，Anne连说“That’s okay. Really.”和“Please stop. Please.”，这种连续重复短句进行安抚是英语中常见的缓解对方过度道歉的交际策略。中国学习者受中文“对不起没关系”对话模式影响，往往说一次“It doesn’t matter”就觉得完成了回应，不明白英语中当对方反复道歉时需要用“Really”“Please stop”“It’s fine”等话语不断降级事态，否则对方可能感到道歉未被真正接受。Anne的不耐烦不是生气被弄湿，而是对Anna不停道歉却不懂停止的交际行为感到疲惫，这反映出道歉过量和道歉不足在英语中都是失礼。",
+   "examples": [
+    "That’s okay. Really.",
+    "Please. Please. Please stop. Please."
+   ],
+   "extended_examples": [
+    "—I’m so sorry about that! —It’s really fine, don’t worry about it.",
+    "—I feel terrible. —Please, it’s nothing. Let’s move on."
+   ]
+  }
+ ],
+ "liaisons": [
+  {
+   "original": "come in",
+   "spoken": "cʌmɪn",
+   "ipa_spoken": "/kʌmɪn/",
+   "rule": "辅音+元音连读",
+   "explanation": "前一个单词以辅音/m/结尾，后一个单词以元音/ɪ/开头，说话时/m/直接滑向/ɪ/形成一个音节。训练时注意听两个词之间没有停顿，感觉像是一个词。",
+   "context_sentence": "Come in.",
+   "subtitle_index": 0,
+   "more_examples": [
+    "what are you doing?",
+    "I am excited"
+   ]
+  },
+  {
+   "original": "what are",
+   "spoken": "whaddə",
+   "ipa_spoken": "/wʌdə/",
+   "rule": "弱化连读",
+   "explanation": "'what'的/t/在美音中常变成弹舌音/d/，'are'弱化为/ə/，两者快速连读变成'whaddə'。训练时注意/t/发成轻拍弹舌，'are'几乎消失只剩元音。",
+   "context_sentence": "Nice to meet you. What are you doing?",
+   "subtitle_index": 16,
+   "more_examples": [
+    "what're you doing?",
+    "Are you recording?"
+   ]
+  },
+  {
+   "original": "I am",
+   "spoken": "I'm",
+   "ipa_spoken": "/aɪm/",
+   "rule": "缩略弱读",
+   "explanation": "'I am'在日常快速口语中几乎总是缩合成'I'm'，/aɪ/直接接/m/，中间不发音/æ/。训练时注意听'我'后面直接出现/m/声，而不是两个词的间隔。",
+   "context_sentence": "Yes, I am excited!",
+   "subtitle_index": 9,
+   "more_examples": [
+    "I'm Anna",
+    "I'm writing",
+    "I'm reading"
+   ]
+  },
+  {
+   "original": "to talk",
+   "spoken": "tə talk",
+   "ipa_spoken": "/tə tɔk/",
+   "rule": "元音弱化",
+   "explanation": "介词'to'的元音/uː/弱化为中元音/ə/，发音变短变轻。训练时注意'to'不要读成/tuː/，而是一个很轻的/tə/，重点落在后面的动词上。",
+   "context_sentence": "I like to talk with you, Ms. Weaver.",
+   "subtitle_index": 52,
+   "more_examples": [
+    "I like to talk with you",
+    "waiting to hear"
+   ]
+  },
+  {
+   "original": "and people",
+   "spoken": "ənˈpiːpl",
+   "ipa_spoken": "/ənˈpiːpl/",
+   "rule": "弱读连读",
+   "explanation": "'and'在句中快速弱化为/ən/，/d/音几乎消失，直接连到people的/p/上。训练时注意'and'的尾音/d/常脱落，只剩鼻音/n/与后词连读。",
+   "context_sentence": "“and people all around the world are waiting to hear news about the next president…”",
+   "subtitle_index": 26,
+   "more_examples": [
+    "go to my office and talk",
+    "Have a good show"
+   ]
+  },
+  {
+   "original": "to hear",
+   "spoken": "tə hɪr",
+   "ipa_spoken": "/tə hɪr/",
+   "rule": "h音弱化连读",
+   "explanation": "介词'to'弱化为/tə/，与后词hear的/h/快速过渡，/h/音在弱读时几乎不送气。训练时注意两个词之间几乎没有停顿，'hear'的/h/有时像消失一样直接到/ɪr/。",
+   "context_sentence": "“and people all around the world are waiting to hear news about the next president…”",
+   "subtitle_index": 26,
+   "more_examples": [
+    "Nice to meet you",
+    "have to record again"
+   ]
+  }
+ ],
+ "_v": 5
+}

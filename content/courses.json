@@ -200,23 +200,77 @@
      "n": 6,
      "title": "Where Is the Gym?",
      "cn": "健身房在哪",
-     "grammar": "方位介词 next to / behind / across from"
+     "grammar": "方位介词 next to / behind / across from",
+     "summary": "Anna 想健身，Pete 告诉她健身房在休息室对面、收发室旁边、大堂后面，她却先后走进了收发室、休息室、停车场和楼顶。",
+     "meta": "23 句对话 · 7 个关键词",
+     "versions": [
+      {
+       "id": "live",
+       "label": "",
+       "video": "courses/lle1-06/live.mp4",
+       "srt": "courses/lle1-06/live.srt",
+       "poster": "courses/lle1-06/live.jpg",
+       "analysis": "courses/lle1-06/live.analysis.json",
+       "duration": "1:39"
+      }
+     ]
     },
     {
      "n": 7,
      "title": "What Are You Doing?",
      "cn": "你在做什么",
-     "grammar": "现在进行时；澄清提问"
+     "grammar": "现在进行时；澄清提问",
+     "summary": "Anna 第一天上班，见过上司 Caty 后去认识同事，结果碰倒了 Anne 的稿纸，打断了 Jonathan 的录音和 Amelia 的录像。",
+     "meta": "51 句对话 · 7 个关键词",
+     "versions": [
+      {
+       "id": "live",
+       "label": "",
+       "video": "courses/lle1-07/live.mp4",
+       "srt": "courses/lle1-07/live.srt",
+       "poster": "courses/lle1-07/live.jpg",
+       "analysis": "courses/lle1-07/live.analysis.json",
+       "duration": "2:27"
+      }
+     ]
     },
     {
      "n": 8,
      "title": "Are You Busy?",
-     "cn": "你忙吗"
+     "cn": "你忙吗",
+     "grammar": "时间表达 at 10 a.m. / this afternoon；Are you busy? 的问与答",
+     "summary": "第二天 Anna 挨个向同事道歉，大家都在忙；Caty 叫她下午 5 点去办公室，等着她的是一场惊喜派对。",
+     "meta": "29 句对话 · 7 个关键词",
+     "versions": [
+      {
+       "id": "live",
+       "label": "",
+       "video": "courses/lle1-08/live.mp4",
+       "srt": "courses/lle1-08/live.srt",
+       "poster": "courses/lle1-08/live.jpg",
+       "analysis": "courses/lle1-08/live.analysis.json",
+       "duration": "1:53"
+      }
+     ]
     },
     {
      "n": 9,
      "title": "Is It Cold?",
-     "cn": "冷吗"
+     "cn": "冷吗",
+     "grammar": "天气形容词 cold / windy / sunny / snowy；Is it …? 的问与答",
+     "summary": "Anna 问手机今天的天气，听到又暖和又晴朗就出了门，外面却在下雪，原来手机报的是墨西哥城的天气。",
+     "meta": "23 句对话 · 7 个关键词",
+     "versions": [
+      {
+       "id": "live",
+       "label": "",
+       "video": "courses/lle1-09/live.mp4",
+       "srt": "courses/lle1-09/live.srt",
+       "poster": "courses/lle1-09/live.jpg",
+       "analysis": "courses/lle1-09/live.analysis.json",
+       "duration": "1:53"
+      }
+     ]
     },
     {
      "n": 10,

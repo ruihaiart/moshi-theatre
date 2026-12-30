@@ -1,0 +1,246 @@
+{
+ "voice": "Samantha",
+ "rate": 165,
+ "items": {
+  "kw-0": {
+   "text": "check the forecast",
+   "file": "kw-0.m4a",
+   "sha1": "7da24dc0df8f"
+  },
+  "kw-1": {
+   "text": "degrees Celsius",
+   "file": "kw-1.m4a",
+   "sha1": "81fc6eef577e"
+  },
+  "kw-2": {
+   "text": "changes often",
+   "file": "kw-2.m4a",
+   "sha1": "d59289e88de6"
+  },
+  "kw-3": {
+   "text": "warm and sunny",
+   "file": "kw-3.m4a",
+   "sha1": "dbc63108bfd5"
+  },
+  "kw-4": {
+   "text": "the right forecast",
+   "file": "kw-4.m4a",
+   "sha1": "6f51d6f57a57"
+  },
+  "kw-5": {
+   "text": "until next time",
+   "file": "kw-5.m4a",
+   "sha1": "03a3a7ea8bd5"
+  },
+  "li-0": {
+   "text": "warm and sunny",
+   "file": "li-0.m4a",
+   "sha1": "dbc63108bfd5"
+  },
+  "lis-0": {
+   "text": "But the next day is warm and sunny!",
+   "file": "lis-0.m4a",
+   "sha1": "7cf0139e8992"
+  },
+  "li-1": {
+   "text": "is it",
+   "file": "li-1.m4a",
+   "sha1": "02b52b38de95"
+  },
+  "lis-1": {
+   "text": "Excuse me, Phone. Is it windy today?",
+   "file": "lis-1.m4a",
+   "sha1": "aa84e99312b4"
+  },
+  "li-2": {
+   "text": "what is",
+   "file": "li-2.m4a",
+   "sha1": "f8359e59868f"
+  },
+  "lis-2": {
+   "text": "Hello, Phone? What is today’s temperature?",
+   "file": "lis-2.m4a",
+   "sha1": "133cfd11b580"
+  },
+  "li-3": {
+   "text": "warm and sunny … in Mexico City",
+   "file": "li-3.m4a",
+   "sha1": "b6174a79cc64"
+  },
+  "lis-3": {
+   "text": "Anna, it is not cold, windy, or snowy. It is warm and sunny … in Mexico City, Mexico.",
+   "file": "lis-3.m4a",
+   "sha1": "08d2e78e37b6"
+  },
+  "li-4": {
+   "text": "in Washington",
+   "file": "li-4.m4a",
+   "sha1": "a8d9c8505ac0"
+  },
+  "lis-4": {
+   "text": "Here in Washington, DC, the weather changes often.",
+   "file": "lis-4.m4a",
+   "sha1": "437644e96d5c"
+  },
+  "li-5": {
+   "text": "That is",
+   "file": "li-5.m4a",
+   "sha1": "30792f9db54a"
+  },
+  "lis-5": {
+   "text": "Oh, Celsius. That is 65 degrees Fahrenheit. That’s warm.",
+   "file": "lis-5.m4a",
+   "sha1": "67469235cb0c"
+  },
+  "sub-0": {
+   "text": "Oh, hi, everyone!",
+   "file": "sub-0.m4a",
+   "sha1": "c0039fe06420"
+  },
+  "sub-1": {
+   "text": "Here in Washington, DC, the weather changes often.",
+   "file": "sub-1.m4a",
+   "sha1": "437644e96d5c"
+  },
+  "sub-2": {
+   "text": "One day is cold and windy.",
+   "file": "sub-2.m4a",
+   "sha1": "22b4986b7a5c"
+  },
+  "sub-3": {
+   "text": "But the next day is warm and sunny!",
+   "file": "sub-3.m4a",
+   "sha1": "7cf0139e8992"
+  },
+  "sub-4": {
+   "text": "So, every day I check the forecast.",
+   "file": "sub-4.m4a",
+   "sha1": "9d35de38256b"
+  },
+  "sub-5": {
+   "text": "Hello, Phone? What is today’s temperature?",
+   "file": "sub-5.m4a",
+   "sha1": "133cfd11b580"
+  },
+  "sub-6": {
+   "text": "Today it is 18 degrees ...",
+   "file": "sub-6.m4a",
+   "sha1": "57fa5ef1c743"
+  },
+  "sub-7": {
+   "text": "Eighteen degrees! That is cold!",
+   "file": "sub-7.m4a",
+   "sha1": "97b6ca8816ed"
+  },
+  "sub-8": {
+   "text": "… eighteen degrees Celsius.",
+   "file": "sub-8.m4a",
+   "sha1": "01df613ebe8a"
+  },
+  "sub-9": {
+   "text": "Oh, Celsius. That is 65 degrees Fahrenheit. That’s warm.",
+   "file": "sub-9.m4a",
+   "sha1": "67469235cb0c"
+  },
+  "sub-10": {
+   "text": "Yes, Anna. It is warm.",
+   "file": "sub-10.m4a",
+   "sha1": "e770332fb58a"
+  },
+  "sub-11": {
+   "text": "Excuse me, Phone. Is it windy today?",
+   "file": "sub-11.m4a",
+   "sha1": "aa84e99312b4"
+  },
+  "sub-12": {
+   "text": "No, it is not windy today.",
+   "file": "sub-12.m4a",
+   "sha1": "967c05080420"
+  },
+  "sub-13": {
+   "text": "Is it sunny today?",
+   "file": "sub-13.m4a",
+   "sha1": "0ba2e3e8e95a"
+  },
+  "sub-14": {
+   "text": "Yes, Anna. It is sunny.",
+   "file": "sub-14.m4a",
+   "sha1": "225ccadbdda0"
+  },
+  "sub-15": {
+   "text": "Excuse me, Phone?",
+   "file": "sub-15.m4a",
+   "sha1": "d40fe01ab3d9"
+  },
+  "sub-16": {
+   "text": "Yes, Anna.",
+   "file": "sub-16.m4a",
+   "sha1": "b38692f75030"
+  },
+  "sub-17": {
+   "text": "Is it snowy today?",
+   "file": "sub-17.m4a",
+   "sha1": "88cb6c6fff51"
+  },
+  "sub-18": {
+   "text": "No, Anna. It is not snowy.",
+   "file": "sub-18.m4a",
+   "sha1": "7999a9b20436"
+  },
+  "sub-19": {
+   "text": "Thank you, Phone!",
+   "file": "sub-19.m4a",
+   "sha1": "0eb315d15ccb"
+  },
+  "sub-20": {
+   "text": "Today the weather is warm and sunny -- great for seeing Washington, D.C.",
+   "file": "sub-20.m4a",
+   "sha1": "226c49070bad"
+  },
+  "sub-21": {
+   "text": "Phone! It is not warm and sunny!",
+   "file": "sub-21.m4a",
+   "sha1": "242e85e2f9ad"
+  },
+  "sub-22": {
+   "text": "It is cold and windy and snowy!",
+   "file": "sub-22.m4a",
+   "sha1": "1c7577fcd8f0"
+  },
+  "sub-23": {
+   "text": "Anna, it is not cold, windy, or snowy. It is warm and sunny … in Mexico City, Mexico.",
+   "file": "sub-23.m4a",
+   "sha1": "08d2e78e37b6"
+  },
+  "sub-24": {
+   "text": "Oh. I see. Mexico.",
+   "file": "sub-24.m4a",
+   "sha1": "ecac1cc00fd4"
+  },
+  "sub-25": {
+   "text": "Washington weather changes often.",
+   "file": "sub-25.m4a",
+   "sha1": "e7e2780de20b"
+  },
+  "sub-26": {
+   "text": "Remember to check the forecast -- the right forecast.",
+   "file": "sub-26.m4a",
+   "sha1": "d6a05c17d0e8"
+  },
+  "sub-27": {
+   "text": "Yes, Anna. Next time remember to check the right fore…",
+   "file": "sub-27.m4a",
+   "sha1": "0b4aa2120e67"
+  },
+  "sub-28": {
+   "text": "Okay, thank you Phone. Goodbye, Phone.",
+   "file": "sub-28.m4a",
+   "sha1": "5395652d8310"
+  },
+  "sub-29": {
+   "text": "Until next time",
+   "file": "sub-29.m4a",
+   "sha1": "3d6eecf9dda1"
+  }
+ }
+}

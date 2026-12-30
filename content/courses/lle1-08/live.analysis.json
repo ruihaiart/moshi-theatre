@@ -1,0 +1,236 @@
+{
+ "keywords": [
+  {
+   "word": "apologize to my co-workers",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "向同事们道歉",
+   "definition_en": "to say sorry to the people you work with",
+   "usage_note": "介词用to，后接人；比单独说sorry更正式、完整。co-worker是同事，比colleague更口语化。",
+   "common_mistake": "误用介词：apologize at/to my co-workers，应说apologize to；或漏掉介词，直接说apologize my co-workers。",
+   "more_examples": [
+    "I need to apologize to my team for the delay.",
+    "She apologized to her boss for being late."
+   ]
+  },
+  {
+   "word": "Are you busy?",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "你忙吗？",
+   "definition_en": "a common way to ask if someone is occupied or has time",
+   "usage_note": "日常寒暄或打断别人前常用。回答可用Yes, I'm busy / No, I'm free / A little busy。比Do you have time?更直接。",
+   "common_mistake": "中国学习者有时会说Do you busy?，应加be动词：Are you busy?",
+   "more_examples": [
+    "Are you busy right now? I need a hand.",
+    "She's always busy in the morning."
+   ]
+  },
+  {
+   "word": "See you later",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "informal",
+   "definition_cn": "回头见；待会儿见",
+   "definition_en": "a casual way to say goodbye when you expect to see someone again soon",
+   "usage_note": "比Goodbye随意，适合朋友、同事之间。可缩写为See ya或Later。不限于当天再见，也可指未来某个不确定时间。",
+   "common_mistake": "部分学习者误以为See you later只能用于当天再见，实际也可指将来。",
+   "more_examples": [
+    "I have to go now. See you later!",
+    "See you later, maybe."
+   ]
+  },
+  {
+   "word": "No worries",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "informal",
+   "definition_cn": "没关系；别担心",
+   "definition_en": "a casual way to say \"it's okay\" or \"don't worry about it\"",
+   "usage_note": "英澳常用，美式英语也越来越普遍。回应道歉或感谢都可以。比No problem更轻松。",
+   "common_mistake": "中国学习者有时会逐字理解为“没有烦恼”，实际是固定回应语，相当于“没事”。",
+   "more_examples": [
+    "—Sorry I'm late. —No worries!",
+    "—Thanks for your help. —No worries."
+   ]
+  },
+  {
+   "word": "maybe another time",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "改天吧；下次吧",
+   "definition_en": "a polite way to decline an invitation or request for now while leaving it open for later",
+   "usage_note": "用于委婉拒绝，给对方留有余地，比直接说No更礼貌。常与maybe连用。",
+   "common_mistake": "学习者可能说another time maybe，语序虽可接受，但maybe another time更自然。",
+   "more_examples": [
+    "—Can you join us for dinner? —Maybe another time.",
+    "I'm busy now. Let's do it another time."
+   ]
+  },
+  {
+   "word": "Come by",
+   "pos": "phrasal verb",
+   "difficulty": "intermediate",
+   "register": "informal",
+   "definition_cn": "顺便来访；过来一下",
+   "definition_en": "to visit someone informally, often without a fixed appointment",
+   "usage_note": "比visit更随意，暗示短暂停留或顺路拜访。后可接地点或人物。",
+   "common_mistake": "学习者可能混淆come by和come over：come by强调“顺便”，come over强调“到说话人所在处”。",
+   "more_examples": [
+    "Come by this afternoon and we'll talk.",
+    "Why don't you come by my office later?"
+   ]
+  }
+ ],
+ "knowledge_points": [
+  {
+   "title": "一般现在时表习惯性、规律性动作",
+   "type": "grammar",
+   "explanation": "Anne 说 'Every day I do my morning show'，用一般现在时（do）而不是现在进行时，因为她表达的是每天固定安排，而非当下正在做的事。中国学习者常常因为汉语中没有严格对应的时态标记，习惯把'每天'和'正在做'都用同一个动词形式，导致在该用一般现在时的地方误用进行时。这个知识点关键在于：当句中有 every day、usually、always 等表示频率或规律的副词，且描述的是习惯性行为时，英语必须使用一般现在时，动词只需用原形或三单形式。",
+   "examples": [
+    "Every day I do my morning show.",
+    "When the studio light is on, I am recording my evening show."
+   ],
+   "extended_examples": [
+    "She drinks coffee every morning.",
+    "We usually have lunch at noon."
+   ]
+  },
+  {
+   "title": "英语道歉的表达层次：sorry 与 apology 的语用差异",
+   "type": "pragmatics",
+   "explanation": "字幕中 Anna 先说 'I want to apologize to my co-workers'，后来又逐个说 'I'm sorry for yesterday'，这两种表达看似同义，但 apologize 更正式、更郑重，适合在郑重场合或公开表达中启动道歉；而 sorry 更口语化、更直接，适合面对面一对一的致歉。中国学习者常把'sorry'当作万能道歉词，忽略了英语中道歉有不同的正式程度和适用语境。理解这一差异有助于学习者在职场或社交场合选择更恰当的措辞，避免过于随便或过于生硬。",
+   "examples": [
+    "Today I want to apologize to my co-workers.",
+    "I want to say I’m sorry for yesterday."
+   ],
+   "extended_examples": [
+    "I owe you an apology for my behavior.",
+    "Sorry I’m late — traffic was terrible."
+   ]
+  },
+  {
+   "title": "May I... 请求许可的礼貌用法",
+   "type": "expression",
+   "explanation": "Anna 问 'May I see the studio?'，用 may 而不用 can，是因为 may 在请求许可时比 can 更正式、更礼貌，尤其适用于职场或对不太熟悉的人说话。很多中国学习者在学校学的是 can I...，但实际英语交流中，may I 在某些场合更得体。Jonathan 回答 'maybe another time' 是一种委婉拒绝，虽然没有直接说 no，但通过 maybe 和 another time 给出了软性拒绝，这是英语中常见的'不伤面子'的表达策略，值得学习者注意其弦外之音。",
+   "examples": [
+    "May I see the studio?",
+    "Um, maybe another time? Right now I am busy."
+   ],
+   "extended_examples": [
+    "May I ask you a question?",
+    "Could I possibly borrow your pen for a second?"
+   ]
+  },
+  {
+   "title": "'Phew' 等感叹词的语气功能",
+   "type": "expression",
+   "explanation": "Anna 在得知自己还有工作时说 'Phew!'，这是一个表示如释重负的感叹词，类似于汉语的'呼——'或'松了一口气'。中国学习者往往只关注有实义的词汇，忽略这类语气词在口语交流中的高频使用和情感表达功能。英语中有大量此类感叹词（whew、oops、yikes、ugh 等），它们不需要翻译成具体的词，但能极大增强口语的自然度和情感色彩。学会在合适的情绪场景中使用感叹词，是口语从'课本英语'走向'真实英语'的重要一步。",
+   "examples": [
+    "And I still have my job! Phew!",
+    "A party! Awesome!"
+   ],
+   "extended_examples": [
+    "Phew, that exam is finally over.",
+    "Oops, I dropped my phone!"
+   ]
+  },
+  {
+   "title": "将来时 will 的缩略形式与自然口语",
+   "type": "grammar",
+   "explanation": "Anna 说 'Maybe I’ll see you later'，这里的 I’ll 是 I will 的缩略，在英语口语中，will 与主语几乎总是缩合，不缩合反而显得过于正式或带强调意味。中国学习者在初学阶段往往习惯于读写出完整的 I will，导致口语听起来生硬、不自然。此外，'Maybe I’ll see you later' 这一句型本身也是英语告别时的常见客气话，类似于'real soon'或'see you around'，并不一定是确定要约，而是一种礼貌的收尾，这种'寒暄而非字面承诺'的语用功能也值得注意。",
+   "examples": [
+    "Maybe I’ll see you later.",
+    "Okay. See you later, maybe."
+   ],
+   "extended_examples": [
+    "I’ll call you when I get home.",
+    "She’ll be here any minute."
+   ]
+  }
+ ],
+ "liaisons": [
+  {
+   "original": "Here I am",
+   "spoken": "Heer-eye-yam",
+   "ipa_spoken": "/hɪr aɪ jæm/",
+   "rule": "辅音+元音连读（r-linking）",
+   "explanation": "以不发音的 r 结尾的词，后接元音开头的词时，r 会重新发出并连到后面的元音上。这是英语中常见的 r-linking 现象。训练时注意听词尾 r 与后词词首元音之间是否出现一个自然的 /r/ 音。",
+   "context_sentence": "Hello, everyone. Here I am at my new job!",
+   "subtitle_index": 0,
+   "more_examples": [
+    "Where are you?",
+    "There is a book on the table."
+   ]
+  },
+  {
+   "original": "want to",
+   "spoken": "wanna",
+   "ipa_spoken": "/wɑnə/",
+   "rule": "弱化连读（want to 缩合）",
+   "explanation": "want to 在自然口语中常缩合为 wanna，/t/ 音脱落，元音弱化为 /ə/。这是因为高频词组在快速语流中被压缩简化。训练时要有意识地把 want to 听成一个整体，而不是两个独立的词。",
+   "context_sentence": "Today I want to apologize to my co-workers.",
+   "subtitle_index": 4,
+   "more_examples": [
+    "I want to go home.",
+    "Do you want to come with us?"
+   ]
+  },
+  {
+   "original": "not talk",
+   "spoken": "no(t) talk",
+   "ipa_spoken": "/nɑ tɔk/",
+   "rule": "失去爆破（t 不完全爆破）",
+   "explanation": "not 以 /t/ 结尾，后接以 /t/ 开头的 talk 时，前一个 /t/ 只做发音动作但不送气，形成短暂的停顿后直接过渡到后一个 /t/。这是双辅音连缀中常见的省略现象。训练时注意听两个相同辅音之间是否有约半拍的停顿感。",
+   "context_sentence": "Well, let’s not talk about yesterday.",
+   "subtitle_index": 2,
+   "more_examples": [
+    "I can't tell you.",
+    "She stopped talking."
+   ]
+  },
+  {
+   "original": "See you",
+   "spoken": "See ya",
+   "ipa_spoken": "/si jə/",
+   "rule": "弱化（you 弱读为 ya）",
+   "explanation": "代词 you 在非重读位置常弱化为 /jə/ 或 /jɑ/，拼写上常写作 ya。元音 /u/ 弱化为央元音 /ə/，这是英语中代词语音弱化的典型现象。训练时注意高频短语 see you 中 you 的音高和音量比 see 低。",
+   "context_sentence": "Okay. See you later, maybe.",
+   "subtitle_index": 8,
+   "more_examples": [
+    "I'll see you tomorrow.",
+    "See ya around."
+   ]
+  },
+  {
+   "original": "am at",
+   "spoken": "am-at",
+   "ipa_spoken": "/æm æt/",
+   "rule": "辅音+元音连读",
+   "explanation": "am 以辅音 /m/ 结尾，at 以元音 /æ/ 开头，两词自然连读为 /æmæt/。辅音与元音相邻时，辅音会滑向后一个词的元音，形成音节重组的听感。训练时注意不要在两个词之间停顿，要让 /m/ 直接过渡到 /æ/。",
+   "context_sentence": "Hello, everyone. Here I am at my new job!",
+   "subtitle_index": 0,
+   "more_examples": [
+    "I'm at work.",
+    "Look at it."
+   ]
+  },
+  {
+   "original": "I am",
+   "spoken": "I'm",
+   "ipa_spoken": "/aɪm/",
+   "rule": "缩合（be 动词与人称代词缩合）",
+   "explanation": "人称代词 I 与 be 动词 am 在口语中常缩合为 I'm，元音 /æ/ 完全省略，只保留辅音 /m/。这是英语中最常见的缩合现象，属于语法性弱化。训练时注意 I'm 在句中通常快而轻，不要读成两个清晰的音节。",
+   "context_sentence": "Yes, Ms. Weaver. I am busy.",
+   "subtitle_index": 29,
+   "more_examples": [
+    "I'm sorry.",
+    "I'm a teacher."
+   ]
+  }
+ ],
+ "_v": 5
+}

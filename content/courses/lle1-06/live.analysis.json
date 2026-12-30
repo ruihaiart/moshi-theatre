@@ -1,0 +1,236 @@
+{
+ "keywords": [
+  {
+   "word": "work out",
+   "pos": "phrasal verb",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "锻炼，健身",
+   "definition_en": "to exercise, especially in a gym",
+   "usage_note": "可作不及物动词，也可作名词'workout'。与'exercise'相比更口语化，常用于日常对话中表示健身。",
+   "common_mistake": "中国学习者常漏掉'out'，只写'work'，导致意思变成'工作'。",
+   "more_examples": [
+    "I work out three times a week.",
+    "She's at the gym working out right now."
+   ]
+  },
+  {
+   "word": "across from",
+   "pos": "prep.",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "在……对面",
+   "definition_en": "on the opposite side of something",
+   "usage_note": "用于描述位置关系，常与建筑物或地点搭配。与'opposite'意思相近，但'across from'更常用于美式英语口语。",
+   "common_mistake": "学习者容易与'cross from'混淆，'across'本身是介词/副词，不需要再加'to'。",
+   "more_examples": [
+    "The bank is across from the post office.",
+    "She lives across from a school."
+   ]
+  },
+  {
+   "word": "next to",
+   "pos": "prep.",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "在……旁边；紧挨着",
+   "definition_en": "adjacent to; immediately beside",
+   "usage_note": "指紧邻某物，距离感比'near'更近。常与'behind'、'in front of'、'across from'等方位介词一起用于指路。",
+   "common_mistake": "学习者可能会说'next of'，是错误的搭配。",
+   "more_examples": [
+    "The gym is next to the mailroom.",
+    "He sat next to me during the meeting."
+   ]
+  },
+  {
+   "word": "How's it going?",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "informal",
+   "definition_cn": "最近怎么样？过得如何？",
+   "definition_en": "a casual greeting meaning 'How are you?'",
+   "usage_note": "非常口语化的问候语，朋友、同事之间常用。回答可说'It's going great'、'Not bad'、'Pretty good'等。比'How are you?'更随意。",
+   "common_mistake": "学习者容易照字面理解成'怎么走'，实际上它是问候语，与方向无关。",
+   "more_examples": [
+    "Hey, how's it going?",
+    "How's it going with your new job?"
+   ]
+  },
+  {
+   "word": "I'm good",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "informal",
+   "definition_cn": "不用了，我没事；我很好",
+   "definition_en": "a polite way to decline an offer; also means 'I'm fine'",
+   "usage_note": "此处用于委婉拒绝对方的邀请。注意语境：回答问候时表示'我很好'，回应邀请时表示'不用了'。",
+   "common_mistake": "中国学习者常把它与'I'm fine'混淆，'I'm good'在拒绝邀请时更自然地道。",
+   "more_examples": [
+    "A: Want more coffee? B: I'm good, thanks.",
+    "I'm good, I'll just wait here."
+   ]
+  },
+  {
+   "word": "That's right",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "没错；对；正是如此",
+   "definition_en": "used to confirm that something is correct",
+   "usage_note": "用于确认对方说的正确，也可用于强调自己的话。相当于'That's correct'，但更口语化。",
+   "common_mistake": "学习者有时会与'All right'混淆，后者表示'好的'（同意去做某事），而'That's right'表示'你说的对'。",
+   "more_examples": [
+    "A: You live in Beijing, right? B: That's right.",
+    "That's right — the gym is behind the lobby."
+   ]
+  }
+ ],
+ "knowledge_points": [
+  {
+   "title": "地点介词 across from 与 next to 的空间语义区分",
+   "type": "grammar",
+   "explanation": "中国学习者常将“在……对面”和“在……旁边”混用，因为中文里描述方位时更依赖“对面、旁边、附近”等词汇，而英文中这些介词短语的语义边界非常清晰。across from 强调两点之间隔着一段空间（如走廊、街道）形成相对关系，next to 则强调紧邻、无间隔。字幕中反复出现 across from the lounge 和 next to the mailroom，正是帮助理解“隔空相对”与“紧挨着”的绝佳对比。掌握这个区别能避免在实际指路或描述位置时产生方向性误解。",
+   "examples": [
+    "The gym is across from the lounge.",
+    "It’s next to the mailroom."
+   ],
+   "extended_examples": [
+    "The coffee shop is across from the bank, on the other side of the street.",
+    "My desk is next to the window, so I get a lot of natural light."
+   ]
+  },
+  {
+   "title": "How’s it going? 作为日常寒暄的真实语用功能",
+   "type": "pragmatics",
+   "explanation": "该条目类型应为 pragmatics。How’s it going? 在中国英语教学中常被直译为“事情进展如何”，导致学习者在被问候时产生必须汇报近况的误解。实际上它是美式英语中最高频的寒暄语之一，回答只需一个简短评价加一个反向问候即可完成社交仪式。字幕中的 Things are awesome! 和 How’s it going with you? 完整展示了这一“问候—回应—反问”的微型对话结构。",
+   "examples": [
+    "How’s it going?",
+    "Things are awesome!"
+   ],
+   "extended_examples": [
+    "— How’s it going? — Pretty good, you?",
+    "— How’s it going? — Not bad, how about yourself?"
+   ]
+  },
+  {
+   "title": "way 在指路语境中作为可数名词表示“方向/路线”",
+   "type": "expression",
+   "explanation": "中国学习者对 way 的常见理解停留在“方法、方式”（如 the way to do something）上，很少注意到它在指路场景中可以单独作为可数名词表示“方向、路线”。字幕中 Go that way 和 Not that way! 里的 way 就是指具体的行走方向，前面不加冠词，直接与指示代词 that/this 搭配。这种用法在口语中极高频，但教科书里较少将其单独列为考点，导致学习者在真实指路对话中容易卡壳。",
+   "examples": [
+    "Go that way.",
+    "No, Anna! Not that way! Go that way!"
+   ],
+   "extended_examples": [
+    "The station is that way, just follow the signs.",
+    "If you go this way, you’ll end up at the river."
+   ]
+  },
+  {
+   "title": "英语中空间位置描述常以地标为参照点而非路径",
+   "type": "culture",
+   "explanation": "中文指路时习惯用“先直走、再左转、然后……”这样的路径式描述，而美式英语更倾向于直接用“在某地标对面、在某地标后面”这样的空间关系定位。字幕中 Pete 反复说 The gym is across from the lounge 和 It is behind the lobby，始终用静态地标作为参照，而不是给出一步步的路线。这种差异反映了英语空间思维中“锚点定位”的偏好，中国学习者如果能适应这种“先找参照物”的描述习惯，在听力和问路场景中会轻松很多。",
+   "examples": [
+    "The gym is across from the lounge.",
+    "It is behind the lobby."
+   ],
+   "extended_examples": [
+    "The bookstore is right off the main square, you can’t miss it.",
+    "My office is two blocks past the museum, on the left."
+   ]
+  },
+  {
+   "title": "That’s right 在纠错语境中的确认功能",
+   "type": "pragmatics",
+   "explanation": "中国学习者常把 That’s right 简单等同于“你说得对”，但在纠错或引导性对话中，它有更微妙的语用功能——通过补充或确认信息来纠正对方的错误理解，而不是单纯表示赞同。字幕中 Pete 对走错路的 Anna 说 That’s right. This is the mailroom，这里的 That’s right 表面上是肯定，实际是在建立一个对照框架：你没错，这里确实是 mailroom，但 gym 在别处。这种“先用肯定引入再修正”的交际策略在英语中非常常见，学习者若只按字面理解，就很难捕捉说话人真正的会话意图。",
+   "examples": [
+    "That’s right, Anna. This is the mailroom.",
+    "Across from the lounge. Right. Thanks!"
+   ],
+   "extended_examples": [
+    "— Is this the bus to downtown? — That’s right, but it doesn’t stop at the mall.",
+    "You’re on the right floor, but the office is at the other end."
+   ]
+  }
+ ],
+ "liaisons": [
+  {
+   "original": "want to",
+   "spoken": "wanna",
+   "ipa_spoken": "/wɑnə/",
+   "rule": "弱化连读",
+   "explanation": "“want to” 在日常口语中常被弱化合并为 “wanna”。这是因为 /t/ 在两个元音之间被省略，/u/ 弱化为 /ə/，使得两个词连成一个音节。训练时要多听母语者的自然语速，注意不要听到单独的 “want” 和 “to” 两个词。",
+   "context_sentence": "Pete, I want to work out. Where is the gym?",
+   "subtitle_index": 6,
+   "more_examples": [
+    "I want to go home.",
+    "Do you want to eat?"
+   ]
+  },
+  {
+   "original": "How’s it",
+   "spoken": "How-zit",
+   "ipa_spoken": "/haʊzɪt/",
+   "rule": "辅音+元音连读",
+   "explanation": "“How’s it” 中的 /z/ 与后面的元音 /ɪ/ 连读，变成 /haʊzɪt/，听起来像一个词。这是因为英语中前一个词以辅音结尾、后一个词以元音开头时，辅音会自然滑入下一个音节。练习时可以尝试把 “How’s” 和 “it” 连在一起快速读出来。",
+   "context_sentence": "Oh, hi, Pete. How’s it going?",
+   "subtitle_index": 3,
+   "more_examples": [
+    "What's up?",
+    "That's it."
+   ]
+  },
+  {
+   "original": "across from",
+   "spoken": "across-from",
+   "ipa_spoken": "/əkrɔs frəm/",
+   "rule": "失去爆破",
+   "explanation": "“across from” 中 “across” 的 /s/ 与 “from” 的 /f/ 相邻，/s/ 的发音被缩短。在自然语速中，两个清辅音连在一起时，前一个会被弱化。训练时要体会 /s/ 和 /f/ 之间的过渡，不要在两个词之间插入元音。",
+   "context_sentence": "The gym is across from the lounge.",
+   "subtitle_index": 7,
+   "more_examples": [
+    "next to",
+    "best friend"
+   ]
+  },
+  {
+   "original": "It’s going",
+   "spoken": "It’s-goin",
+   "ipa_spoken": "/ɪts goʊɪn/",
+   "rule": "辅音+元音连读",
+   "explanation": "“It’s going” 中的 /s/ 与 “going” 的 /g/ 连读，同时 “going” 的 /ŋ/ 在口语中常发成 /n/，即 “goin'”。这是因为 /ŋ/ 在非正式语速中会简化。注意听 “It’s” 结尾的 /s/ 是否直接接到 “going” 的开头。",
+   "context_sentence": "Hi, Anna. It’s going great. How’s it going with you?",
+   "subtitle_index": 4,
+   "more_examples": [
+    "That's great.",
+    "It's fine."
+   ]
+  },
+  {
+   "original": "not the",
+   "spoken": "not-the",
+   "ipa_spoken": "/nɑt ðə/",
+   "rule": "失去爆破",
+   "explanation": "“not the” 中 “not” 的 /t/ 后接 “the” 的 /ð/，/t/ 被削弱甚至省略，形成 /nɑðə/。这是因为 /t/ 在齿音 /ð/ 前难以完整爆破。练习时先分别读 “not” 和 “the”，然后快速连读，感受 /t/ 的消失。",
+   "context_sentence": "Oh, Pete. This is not the gym.",
+   "subtitle_index": 11,
+   "more_examples": [
+    "at the",
+    "that thing"
+   ]
+  },
+  {
+   "original": "See you",
+   "spoken": "See-ya",
+   "ipa_spoken": "/si jə/",
+   "rule": "辅音+元音连读",
+   "explanation": "“See you” 中的 /i/ 与 “you” 的 /j/ 连读，听起来像 “see-ya”。这是因为 “you” 在口语中常弱化为 /jə/，与前面的元音自然衔接。注意不要读成两个分开的音节 “see” + “you”。",
+   "context_sentence": "Right. Right. See you.",
+   "subtitle_index": 19,
+   "more_examples": [
+    "See you later.",
+    "I'll see you soon."
+   ]
+  }
+ ],
+ "_v": 5
+}

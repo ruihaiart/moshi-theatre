@@ -1,6 +1,6 @@
 {
  "_about": "默识·剧场 人物表：一个人 = 一张参考图 + 一条声音，全系列不变。规则见同目录 README.md。status: locked 已定角可用 / to_cast 首次出场前先定角 / voice_conflict 声音与别人撞了待换。",
- "voice_engine": "ElevenLabs v4 TTS（gsk elevenlabs/v4-tts，speaker 名即下面的 voice）",
+ "voice_engine": "默认 ElevenLabs v4 TTS（gsk elevenlabs/v4-tts，speaker 名即下面的 voice）。个别人物另有 voice_engine 字段，写明用的是哪个声库和声音 id；没有这个字段的都是默认引擎。",
  "people": [
   {
    "id": "anna",
@@ -20,7 +20,11 @@
     "lle1-02",
     "lle1-03",
     "lle1-04",
-    "lle1-05"
+    "lle1-05",
+    "lle1-06",
+    "lle1-07",
+    "lle1-08",
+    "lle1-09"
    ],
    "status": "locked",
    "outfits": [
@@ -30,7 +34,11 @@
      "ref": "people/anna-indoor.png",
      "appears": [
       "lle1-03",
-      "lle1-05"
+      "lle1-05",
+      "lle1-06",
+      "lle1-07",
+      "lle1-08",
+      "lle1-09"
      ]
     },
     {
@@ -42,7 +50,7 @@
      ]
     }
    ],
-   "notes": "镜头提示里写明「三十五岁上下、有浅笑纹，不要更年轻」；第 3–5 集核对与参考一致"
+   "notes": "镜头提示里写明「三十五岁上下、有浅笑纹，不要更年轻」；第 3–9 集核对与参考一致。第 6–9 集（公寓楼里、上班、在家和临时出门）都用室内造型"
   },
   {
    "id": "pete",
@@ -60,7 +68,8 @@
    "appears": [
     "lle1-01",
     "lle1-02",
-    "lle1-04"
+    "lle1-04",
+    "lle1-06"
    ],
    "status": "locked",
    "notes": "第 2 集门厅暖光下发色偏深，后续镜头提示里写明「沙金浅棕发色，不随灯光变深」；第 4 集已照此写，发色与参考一致"
@@ -79,9 +88,12 @@
    "voice": "Sam",
    "first_seen": "lle1-02",
    "appears": [
-    "lle1-02"
+    "lle1-02",
+    "lle1-07",
+    "lle1-08"
    ],
-   "status": "locked"
+   "status": "locked",
+   "notes": "第 7、8 集在公司里仍穿默认造型；镜头提示里写明「黑色短发、面部干净无须」"
   },
   {
    "id": "narrator",
@@ -101,7 +113,11 @@
     "ec-01",
     "lle1-03",
     "lle1-04",
-    "lle1-05"
+    "lle1-05",
+    "lle1-06",
+    "lle1-07",
+    "lle1-08",
+    "lle1-09"
    ],
    "status": "locked"
   },
@@ -134,11 +150,18 @@
     "lle2"
    ],
    "role": "Anna 的上司",
-   "ref": null,
-   "voice": null,
+   "ref": "people/caty.png",
+   "voice": "Gacrux",
    "first_seen": "lle1-07",
-   "appears": [],
-   "status": "to_cast"
+   "appears": [
+    "lle1-07",
+    "lle1-08"
+   ],
+   "status": "locked",
+   "look": "52 岁上下的白人女性，中等身高，银灰色齐下巴波波头、侧分，浅蓝色眼睛，眼角有细纹，不戴眼镜",
+   "outfit_default": "深青色西装外套、白色真丝内搭、黑色西裤、黑色低跟鞋、细金项链",
+   "voice_engine": "Gemini 3.8 TTS 声库（gsk google/gemini-3.8-flash-tts，custom_voice_id = gacrux）",
+   "notes": "名字读作 Katie（/ˈkeɪti/）。台词录音和镜头提示里把 Caty 写成 Katie 才读得对，直接写 Caty 会读成 Catty；字幕仍写 Caty。镜头提示里写明「银灰发色，不随灯光变；明显比 Anna 年长」"
   },
   {
    "id": "amelia",
@@ -148,11 +171,16 @@
     "lle2"
    ],
    "role": "同事",
-   "ref": null,
-   "voice": null,
+   "ref": "people/amelia.png",
+   "voice": "Hope",
    "first_seen": "lle1-07",
-   "appears": [],
-   "status": "to_cast"
+   "appears": [
+    "lle1-07",
+    "lle1-08"
+   ],
+   "status": "locked",
+   "look": "28 岁上下的拉丁裔女性，身材娇小，浅棕肤色，黑色长发编成一条粗麻花辫搭在肩前，深色眼睛，眉形明显",
+   "outfit_default": "淡紫色衬衫、高腰藏青阔腿裤、棕色平底鞋、小银耳钉"
   },
   {
    "id": "anne",
@@ -161,11 +189,16 @@
     "lle1"
    ],
    "role": "同事",
-   "ref": null,
-   "voice": null,
+   "ref": "people/anne.png",
+   "voice": "Arabella",
    "first_seen": "lle1-07",
-   "appears": [],
-   "status": "to_cast"
+   "appears": [
+    "lle1-07",
+    "lle1-08"
+   ],
+   "status": "locked",
+   "look": "34 岁上下的黑人女性，中等身高，中棕肤色，深色自然卷发、及肩蓬松圆形轮廓，深棕色眼睛，不戴眼镜",
+   "outfit_default": "珊瑚橙圆领针织衫、浅灰直筒裤、白色皮质球鞋、小金耳环"
   },
   {
    "id": "ashley",
@@ -179,7 +212,8 @@
    "voice": null,
    "first_seen": "lle1-10",
    "appears": [],
-   "status": "to_cast"
+   "status": "to_cast",
+   "notes": "建议声音 Eve：默认引擎里最后一条没人用过的美式女声，这批特意留着没用"
   },
   {
    "id": "james",
@@ -245,6 +279,14 @@
     "appears": [
      "lle1-03"
     ]
+   },
+   {
+    "voice": "Sulafat",
+    "voice_engine": "Gemini 3.8 TTS 声库（gsk google/gemini-3.8-flash-tts，custom_voice_id = sulafat）",
+    "used_as": "Anna 手机里的语音助手（只出声不出镜，后期叠入手机音色）",
+    "appears": [
+     "lle1-09"
+    ]
    }
   ]
  },
@@ -262,7 +304,8 @@
    "name": "1400 Irving Street 门厅（木楼梯、黑白格地砖、黄铜信箱）",
    "ref": "places/irving-street-hallway.png",
    "appears": [
-    "lle1-02"
+    "lle1-02",
+    "lle1-06"
    ]
   },
   {
@@ -278,7 +321,8 @@
    "name": "Anna 和 Marsha 的公寓 C2（左侧开放式厨房、中间圆餐桌、右侧窗下灰沙发、搬家纸箱）",
    "ref": "places/apartment-c2.png",
    "appears": [
-    "lle1-03"
+    "lle1-03",
+    "lle1-09"
    ]
   },
   {
@@ -335,6 +379,98 @@
    "ref": "places/friend-house-bedroom.png",
    "appears": [
     "lle1-05"
+   ]
+  },
+  {
+   "id": "building-mailroom",
+   "name": "公寓楼收发室（左墙整面黄铜信箱、木柜台、右侧门洞）",
+   "ref": "places/building-mailroom.png",
+   "appears": [
+    "lle1-06"
+   ]
+  },
+  {
+   "id": "building-lounge",
+   "name": "公寓楼休息室（墨绿丝绒沙发、皮扶手椅、矮茶几、左侧书架、右侧玻璃双开门）",
+   "ref": "places/building-lounge.png",
+   "appears": [
+    "lle1-06"
+   ]
+  },
+  {
+   "id": "building-garage",
+   "name": "公寓楼地下停车场（水泥柱、两侧停着的车、日光灯）",
+   "ref": "places/building-garage.png",
+   "appears": [
+    "lle1-06"
+   ]
+  },
+  {
+   "id": "building-rooftop",
+   "name": "公寓楼楼顶露台（木地板、花箱、躺椅、远处华盛顿纪念碑）",
+   "ref": "places/building-rooftop.png",
+   "appears": [
+    "lle1-06"
+   ]
+  },
+  {
+   "id": "building-gym",
+   "name": "公寓楼健身房（左侧跑步机、镜墙前的哑铃架和长凳、右侧玻璃门）",
+   "ref": "places/building-gym.png",
+   "appears": [
+    "lle1-06"
+   ]
+  },
+  {
+   "id": "office-caty",
+   "name": "Caty 的办公室（胡桃木办公桌、左侧放奖杯的书架、桌后大窗、右侧房门）",
+   "ref": "places/office-caty.png",
+   "appears": [
+    "lle1-07",
+    "lle1-08"
+   ]
+  },
+  {
+   "id": "office-newsroom",
+   "name": "公司开放式编辑部（前景一张桌子、两摞高高的稿纸、后面成排工位和窗）",
+   "ref": "places/office-newsroom.png",
+   "appears": [
+    "lle1-07",
+    "lle1-08"
+   ]
+  },
+  {
+   "id": "office-radio-studio",
+   "name": "电台录音间（悬臂话筒、耳机、吸音棉墙、右侧带圆窗的木门、门上红灯）",
+   "ref": "places/office-radio-studio.png",
+   "appears": [
+    "lle1-07"
+   ]
+  },
+  {
+   "id": "office-video-studio",
+   "name": "电视演播室（深蓝背景布、白色高桌、两侧柔光灯、前景摄像机）",
+   "ref": "places/office-video-studio.png",
+   "appears": [
+    "lle1-07",
+    "lle1-08"
+   ]
+  },
+  {
+   "id": "office-hallway",
+   "name": "公司走廊（左侧玻璃隔断办公室、右侧深灰录音间门和门上红灯、远处木门）",
+   "ref": "places/office-hallway.png",
+   "appears": [
+    "lle1-07",
+    "lle1-08"
+   ]
+  },
+  {
+   "id": "irving-street-rowhouse-snow",
+   "name": "1400 Irving Street 门口的雪天版（同一机位，由 irving-street-rowhouse 改出：积雪台阶、大雪）",
+   "ref": "places/irving-street-rowhouse-snow.png",
+   "appears": [
+    "lle1-09"
    ]
   }
  ]

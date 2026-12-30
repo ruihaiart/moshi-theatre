@@ -53,13 +53,17 @@ def collect(lid):
 def synth(text, path, voice, rate):
     with tempfile.NamedTemporaryFile(suffix='.aiff', delete=False) as t:
         aiff = t.name
+    # 文本经文件传入：字幕可能以 "-" 开头（如第 7 课 "- is an adjective."），直接当参数会被 say 当成选项
+    with tempfile.NamedTemporaryFile('w', suffix='.txt', delete=False, encoding='utf-8') as t:
+        t.write(text); txt = t.name
     try:
-        subprocess.run(['say', '-v', voice, '-r', str(rate), '-o', aiff, text], check=True)
+        subprocess.run(['say', '-v', voice, '-r', str(rate), '-o', aiff, '-f', txt], check=True)
         subprocess.run(['afconvert', '-f', 'm4af', '-d', 'aac', '-b', '48000', aiff, path], check=True,
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     finally:
-        try: os.remove(aiff)
-        except OSError: pass
+        for f in (aiff, txt):
+            try: os.remove(f)
+            except OSError: pass
 
 
 def main():

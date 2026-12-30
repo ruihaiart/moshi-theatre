@@ -1,0 +1,185 @@
+1
+00:00:03,320 --> 00:00:06,720
+Hi there! I’m Anna and I live in Washington, D.C.
+大家好！我是 Anna，我住在华盛顿。
+
+2
+00:00:07,400 --> 00:00:09,860
+Every day I learn more about this great city.
+每天我都更了解这座了不起的城市。
+
+3
+00:00:10,780 --> 00:00:12,920
+People in Washington like to work out!
+华盛顿人爱健身！
+
+4
+00:00:14,720 --> 00:00:16,340
+Oh, hi, Pete. How’s it going?
+哦，嗨，Pete。最近怎么样？
+
+5
+00:00:16,460 --> 00:00:18,480
+Hi, Anna. It’s going great. How’s it going with you?
+嗨，Anna。挺好的。你呢？
+
+6
+00:00:18,920 --> 00:00:19,960
+Things are awesome!
+一切都很棒！
+
+7
+00:00:20,220 --> 00:00:22,560
+Pete, I want to work out. Where is the gym?
+Pete，我想健身。健身房在哪？
+
+8
+00:00:23,280 --> 00:00:25,000
+The gym is across from the lounge.
+健身房在休息室对面，
+
+9
+00:00:25,300 --> 00:00:27,060
+It’s next to the mailroom. Go that way.
+紧挨着收发室。往那边走。
+
+10
+00:00:27,880 --> 00:00:28,580
+Thanks, Pete!
+谢谢，Pete！
+
+11
+00:00:30,660 --> 00:00:32,980
+No, Anna! Not that way! Go that way!
+不对，Anna！不是那边！往那边走！
+
+12
+00:00:34,720 --> 00:00:37,400
+Oh, Pete. This is not the gym.
+哦，Pete。这不是健身房。
+
+13
+00:00:37,920 --> 00:00:39,020
+That’s right, Anna. This is the mailroom.
+没错，Anna。这是收发室。
+
+14
+00:00:40,600 --> 00:00:42,600
+The gym is across from … what?
+健身房在……什么对面？
+
+15
+00:00:43,140 --> 00:00:45,020
+The gym is across from the lounge.
+健身房在休息室对面。
+
+16
+00:00:46,520 --> 00:00:49,000
+Across from the lounge. Right. Thanks!
+休息室对面。好的。谢谢！
+
+17
+00:00:51,660 --> 00:00:53,980
+Pete! This is not the gym!
+Pete！这不是健身房！
+
+18
+00:00:54,900 --> 00:00:56,500
+The gym is across from the lounge.
+健身房在休息室对面，
+
+19
+00:00:56,680 --> 00:00:57,860
+It is behind the lobby.
+在大堂后面。
+
+20
+00:00:58,540 --> 00:01:00,100
+Right. Right. See you.
+好的，好的。回头见。
+
+21
+00:01:00,520 --> 00:01:01,020
+See you, Anna!
+回头见，Anna！
+
+22
+00:01:01,240 --> 00:01:01,690
+See you.
+回头见。
+
+23
+00:01:02,140 --> 00:01:02,780
+See you, Anna.
+回头见，Anna。
+
+24
+00:01:03,780 --> 00:01:06,300
+This is not the gym. This is a parking garage.
+这不是健身房。这是停车场。
+
+25
+00:01:06,940 --> 00:01:08,620
+Hello? Pete?
+喂？Pete？
+
+26
+00:01:12,260 --> 00:01:14,120
+This is not a gym. This is a rooftop.
+这不是健身房。这是楼顶。
+
+27
+00:01:16,500 --> 00:01:18,060
+Pete! Pete?
+Pete！Pete？
+
+28
+00:01:18,780 --> 00:01:20,640
+I want to work out too! Join me!
+我也想健身！一起来吧！
+
+29
+00:01:20,960 --> 00:01:21,410
+I’m good.
+我就不了。
+
+30
+00:01:22,000 --> 00:01:23,200
+Key words.
+关键词
+
+31
+00:01:24,300 --> 00:01:25,180
+gym
+健身房
+
+32
+00:01:26,430 --> 00:01:27,390
+lounge
+休息室
+
+33
+00:01:28,640 --> 00:01:29,600
+mailroom
+收发室
+
+34
+00:01:30,850 --> 00:01:31,650
+lobby
+大堂
+
+35
+00:01:32,900 --> 00:01:34,100
+across from
+在……对面
+
+36
+00:01:35,350 --> 00:01:36,310
+next to
+紧挨着
+
+37
+00:01:37,560 --> 00:01:38,600
+behind
+在……后面
+
