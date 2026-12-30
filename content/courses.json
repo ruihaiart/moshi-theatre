@@ -143,18 +143,58 @@
      "n": 3,
      "title": "I'm Here!",
      "cn": "我到了",
-     "grammar": "here / there；be 的缩写"
+     "grammar": "here / there；be 的缩写",
+     "summary": "Anna 在新公寓想做晚饭，打电话问 Marsha 超市在哪，第一次还拨错了号码。",
+     "meta": "19 句对话 · 7 个关键词",
+     "versions": [
+      {
+       "id": "live",
+       "label": "",
+       "video": "courses/lle1-03/live.mp4",
+       "srt": "courses/lle1-03/live.srt",
+       "poster": "courses/lle1-03/live.jpg",
+       "analysis": "courses/lle1-03/live.analysis.json",
+       "duration": "1:42"
+      }
+     ]
     },
     {
      "n": 4,
      "title": "What Is It?",
-     "cn": "这是什么"
+     "cn": "这是什么",
+     "grammar": "be + 名词；have + 名词；It is not …",
+     "summary": "Anna 和 Marsha 在咖啡店外遇到 Pete，Anna 从包里翻笔，先掏出了书、玩具、枕头、世界地图和台灯。",
+     "meta": "22 句对话 · 7 个关键词",
+     "versions": [
+      {
+       "id": "live",
+       "label": "",
+       "video": "courses/lle1-04/live.mp4",
+       "srt": "courses/lle1-04/live.srt",
+       "poster": "courses/lle1-04/live.jpg",
+       "analysis": "courses/lle1-04/live.analysis.json",
+       "duration": "1:33"
+      }
+     ]
     },
     {
      "n": 5,
      "title": "Where Are You?",
      "cn": "你在哪",
-     "grammar": "be + 地点；疑问句语调"
+     "grammar": "be + 地点；疑问句语调",
+     "summary": "Anna 和 Marsha 参观朋友的家，在厨房、客厅、浴室和卧室里各说自己在哪、在做什么。",
+     "meta": "10 句对话 · 7 个关键词",
+     "versions": [
+      {
+       "id": "live",
+       "label": "",
+       "video": "courses/lle1-05/live.mp4",
+       "srt": "courses/lle1-05/live.srt",
+       "poster": "courses/lle1-05/live.jpg",
+       "analysis": "courses/lle1-05/live.analysis.json",
+       "duration": "1:03"
+      }
+     ]
     },
     {
      "n": 6,

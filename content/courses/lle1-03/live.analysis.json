@@ -1,0 +1,235 @@
+{
+ "keywords": [
+  {
+   "word": "roommates",
+   "pos": "n.",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "室友，同住一个房间或公寓的人",
+   "definition_en": "a person who shares a room or apartment with another",
+   "usage_note": "美式英语常用，英式英语多用“housemate”或“flatmate”。注意“roommate”并不一定表示同住一间房，也可指同住一套公寓各住一室。",
+   "common_mistake": "有些学习者误以为“roommate”一定指同住一间卧室的人，实际在美式英语中常指合租一套公寓的人。",
+   "more_examples": [
+    "My roommate and I share the rent.",
+    "I found a new roommate online."
+   ]
+  },
+  {
+   "word": "I want to",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "我想要（做某事）",
+   "definition_en": "to desire or wish to do something",
+   "usage_note": "非常直接地表达意愿。在更礼貌的场景中，可换用“I would like to”。注意本对话中Anna反复使用“I want to”，略显直接不客气。",
+   "common_mistake": "学习者常在正式场合或对长辈、陌生人说话时也用“I want to”，显得生硬。建议更礼貌时用“I would like to”或“Could I...”。",
+   "more_examples": [
+    "I want to go home now.",
+    "She wants to learn English."
+   ]
+  },
+  {
+   "word": "wrong number",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "打错电话",
+   "definition_en": "a telephone call made to an incorrect number",
+   "usage_note": "常用搭配“have the wrong number”或“dial the wrong number”，用于电话对话中告知对方打错了。",
+   "common_mistake": "有学习者说“You are the wrong number”或“It's wrong number”，正确说法是“You have the wrong number”。",
+   "more_examples": [
+    "I'm sorry, you have the wrong number.",
+    "He dialed the wrong number and got a pizza shop."
+   ]
+  },
+  {
+   "word": "Excuse me",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "不好意思；打扰一下；对不起",
+   "definition_en": "a polite phrase used to get attention, apologize, or ask someone to repeat something",
+   "usage_note": "用途广泛：可用于引起注意、道歉、请对方重复、借过等。句中第16行Marsha说“Excuse me? Anna?”表示疑惑和确认。",
+   "common_mistake": "“Excuse me”用于事前打扰（如问路前），而“Sorry”用于事后道歉。学习者有时混用，在问路时说“Sorry”开头的现象较常见。",
+   "more_examples": [
+    "Excuse me, can you tell me where the station is?",
+    "Excuse me? I didn't hear you."
+   ]
+  },
+  {
+   "word": "on my street",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "在我住的那条街上；在我家那条街上",
+   "definition_en": "located on the street where one lives or is referring to",
+   "usage_note": "美式英语中表示所处街道常用“on X Street”，英式英语有时用“in X Street”。注意区分“in the street”（在马路中间）和“on the street”（沿街、在街边或某条街上）。",
+   "common_mistake": "学习者容易混淆“on the street”和“in the street”。“in the street”通常指在道路中央（有危险），而表达位置在街道上或沿街时用“on”。",
+   "more_examples": [
+    "There is a bakery on my street.",
+    "The library is on Main Street."
+   ]
+  },
+  {
+   "word": "until next time",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "下次再见；下回见",
+   "definition_en": "a farewell expression meaning goodbye for now, see you next time",
+   "usage_note": "用于告别，常作节目或会面结束语。与“see you next time”相近，但“until next time”更正式、文雅，常出现在电视节目、播客或老师的课堂结束语中。",
+   "common_mistake": "学习者有时漏掉“time”说成“until next”，这是错误的，必须是“until next time”。",
+   "more_examples": [
+    "Thanks for watching. Until next time!",
+    "Until next time, take care of yourself."
+   ]
+  }
+ ],
+ "knowledge_points": [
+  {
+   "title": "电话场景中的身份确认表达",
+   "type": "expression",
+   "explanation": "在英语电话对话中，询问对方身份和表明自己身份有固定的表达方式，这与中文电话用语差异很大。中国人打电话时常说'我是……'，但英语中不能用'I am...'来介绍自己，而要用'This is...'或'It is...'来表明自己是谁。询问对方'你是……吗'也不能说'Are you...?'，而应使用'Is this...?'。这种表达习惯源于电话早期的技术特点，但作为固定用语保留至今，中国学习者需要特别留意。",
+   "examples": [
+    "Is this Marsha? It is Anna.",
+    "Hello. This is Marsha."
+   ],
+   "extended_examples": [
+    "Hello, is this Mr. Johnson?",
+    "This is David speaking."
+   ]
+  },
+  {
+   "title": "I want to 表意图的语用局限",
+   "type": "pragmatics",
+   "explanation": "字幕中Anna多次使用'I want to...'表达想做某事的意图，这在基础英语中很常见，但中国学习者需要了解其语用限制。'I want to'语气直接、甚至带有孩子气的任性色彩，在成年人之间的礼貌对话中，用'I would like to'或'I'd like to'会显得更加得体和礼貌。Anna作为英语初学者用'I want to'可以理解，但学习者应该意识到在餐厅点餐、对陌生人提出请求等场合，过度使用'want'可能给人粗鲁的印象。",
+   "examples": [
+    "I want to cook dinner.",
+    "I want to find a supermarket."
+   ],
+   "extended_examples": [
+    "I'd like to order a coffee, please.",
+    "I would like to ask you a question."
+   ]
+  },
+  {
+   "title": "There be 句型表存在",
+   "type": "grammar",
+   "explanation": "'There is/are'句型用于表达'某地有某物'的存在概念，这与中文'有'字的用法相似但结构完全不同。中国学习者容易按照中文语序说成'The supermarket is there'来表示'那里有超市'，但正确的英语表达应该是'There is a supermarket'。这个句型的关键在于'There'是引导词而非地点副词，真正的主语是be动词后面的名词，be动词的单复数取决于后面名词的数。字幕中的问句'Is there a supermarket near here?'展示了该句型在疑问句中的倒装形式。",
+   "examples": [
+    "Is there a supermarket near here?",
+    "There is a big supermarket on my street."
+   ],
+   "extended_examples": [
+    "There are many books on the desk.",
+    "Is there a bank nearby?"
+   ]
+  },
+  {
+   "title": "wrong number 与 Excuse me 的语境含义",
+   "type": "expression",
+   "explanation": "'You have the wrong number'是电话场景中告知对方打错电话的固定表达，其中'wrong number'作为一个整体概念使用，不能按字面翻译成'错误的号码'。紧接着Anna说的'Excuse me'在此并非表示'请原谅'或'打扰一下'的常规用法，而是在得知自己犯错后表达轻微歉意和尴尬的口头用语，相当于中文的'不好意思'。中国学习者常把'Excuse me'仅用于引起他人注意的场景，实际上它在美式英语中广泛用于表示道歉、请对方重复、表达异议等多种情境。",
+   "examples": [
+    "You have the wrong number.",
+    "Oh. Excuse me!"
+   ],
+   "extended_examples": [
+    "Excuse me? Could you say that again?",
+    "Excuse me, but I think you're mistaken."
+   ]
+  },
+  {
+   "title": "室友与合住的美国文化",
+   "type": "culture",
+   "explanation": "字幕中Anna说'We're roommates'介绍了自己与Marsha合住的情况，这反映了美国文化中成年人与非家庭成员合租住房的普遍现象。在中国，未婚成年人通常与父母同住，或工作后搬入单位宿舍，'室友'概念多局限于学生时代的校园生活。而在美国，由于住房成本高、年轻人独立意识强以及大学毕业后往往在不同城市工作，与朋友或通过广告结识的陌生人合租公寓是极为正常的居住方式。理解'roommate'在当代美国社会中通常指合住一套公寓但各有独立卧室的人，有助于中国学习者准确把握这个词的文化内涵。",
+   "examples": [
+    "I live with Marsha. We're roommates."
+   ],
+   "extended_examples": [
+    "I found a roommate through a housing website.",
+    "Having a roommate helps split the rent and utilities."
+   ]
+  }
+ ],
+ "liaisons": [
+  {
+   "original": "want to",
+   "spoken": "wanna",
+   "ipa_spoken": "/wɑnə/",
+   "rule": "弱化连读",
+   "explanation": "在非重读位置，to 的元音弱化为 /ə/，并与前面 want 的末尾 /t/ 在快速口语中融合。最终 /t/ 浊化或省略，形成 wanna 的发音。训练时注意听 /wɑnə/ 的整体音节，而不是分开的两个词。",
+   "context_sentence": "I want to cook dinner.",
+   "subtitle_index": 2,
+   "more_examples": [
+    "Yes, Marsha. I want to cook dinner.",
+    "I want to find a supermarket."
+   ]
+  },
+  {
+   "original": "Is there",
+   "spoken": "Izzere",
+   "ipa_spoken": "/ɪzər/",
+   "rule": "辅音+元音连读",
+   "explanation": "Is 的词尾 /z/ 与 there 的词首 /ð/ 相连，/ð/ 在快速语流中弱化或省略，整个表达听起来像 izzere。美式口语中 there 的元音常弱化为 /ər/。训练时注意忽略 there 中的 th 音，直接听 /ɪz/ + /ər/ 的连贯。",
+   "context_sentence": "Hum. Is there a supermarket near here?",
+   "subtitle_index": 3,
+   "more_examples": [
+    "There is a big supermarket on my street."
+   ]
+  },
+  {
+   "original": "work number",
+   "spoken": "werknumber",
+   "ipa_spoken": "/wɜrk nʌmbər/",
+   "rule": "辅音+辅音连读（不完全爆破）",
+   "explanation": "work 的末尾 /k/ 与 number 的开头 /n/ 相邻，/k/ 在辅音前发生不完全爆破，只做口型不释放气流，听起来几乎被吞掉。两个词连起来读时，/k/ 几乎听不见，直接过渡到 /n/。训练时注意两个词的边界处没有停顿，只有轻微的停顿感。",
+   "context_sentence": "Marsha's work number is 555-8986.",
+   "subtitle_index": 5,
+   "more_examples": [
+    "This is 555-8689.",
+    "The supermarket is at 1500 Irving Street."
+   ]
+  },
+  {
+   "original": "this is",
+   "spoken": "thisiz",
+   "ipa_spoken": "/ðɪsɪz/",
+   "rule": "辅音+元音连读",
+   "explanation": "this 的末尾 /s/ 与 is 的开头 /ɪ/ 直接连读，/s/ 成为下一个音节的起首音。两个词的边界模糊，听起来像 thisiz。训练时注意两个词之间没有任何停顿，/s/ 音被拉长并自然过渡到 /ɪ/。",
+   "context_sentence": "No. This is 555-8689.",
+   "subtitle_index": 10,
+   "more_examples": [
+    "Is this 555-8986?",
+    "This is 555-8689."
+   ]
+  },
+  {
+   "original": "there is",
+   "spoken": "therez",
+   "ipa_spoken": "/ðɛrɪz/",
+   "rule": "辅音+元音连读（r 连读）",
+   "explanation": "there 的词尾 r 在美式英语中发音，与 is 的开头 /ɪ/ 连读，形成 /rɪz/ 的自然过渡。这是 r 连读的典型例子，两个词读起来像 theriz。训练时注意 r 音不是独立发音，而是直接滑入下一个元音。",
+   "context_sentence": "There is a big supermarket on my street.",
+   "subtitle_index": 24,
+   "more_examples": [
+    "The supermarket is at 1500 Irving Street.",
+    "You are there."
+   ]
+  },
+  {
+   "original": "I am",
+   "spoken": "I'm",
+   "ipa_spoken": "/aɪm/",
+   "rule": "缩略与元音弱化",
+   "explanation": "代词 I 与系动词 am 在口语中几乎总是缩合为 I'm，am 的元音 /æ/ 完全脱落，只保留 /m/ 音。这是英语中最常见的弱化现象。训练时要把 I'm 当作一个整体词来听，不要期待听到独立的 am。",
+   "context_sentence": "I am in my new apartment! Great!",
+   "subtitle_index": 0,
+   "more_examples": [
+    "I am sorry.",
+    "I am here!",
+    "And Marsha says I am a good cook!"
+   ]
+  }
+ ],
+ "_v": 5
+}

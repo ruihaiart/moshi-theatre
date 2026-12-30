@@ -1,0 +1,186 @@
+{
+ "voice": "Samantha",
+ "rate": 165,
+ "items": {
+  "kw-0": {
+   "text": "Here we are!",
+   "file": "kw-0.m4a",
+   "sha1": "c298122bfae0"
+  },
+  "kw-1": {
+   "text": "let's go upstairs",
+   "file": "kw-1.m4a",
+   "sha1": "96169f1c29ee"
+  },
+  "kw-2": {
+   "text": "living room",
+   "file": "kw-2.m4a",
+   "sha1": "122604decb5a"
+  },
+  "kw-3": {
+   "text": "in the kitchen",
+   "file": "kw-3.m4a",
+   "sha1": "8420b0a55e83"
+  },
+  "kw-4": {
+   "text": "I wash in the bathroom",
+   "file": "kw-4.m4a",
+   "sha1": "5783597b29cd"
+  },
+  "kw-5": {
+   "text": "sleep in the bedroom",
+   "file": "kw-5.m4a",
+   "sha1": "c0dc7a4f118a"
+  },
+  "li-0": {
+   "text": "want to",
+   "file": "li-0.m4a",
+   "sha1": "7f32b4b8ad58"
+  },
+  "lis-0": {
+   "text": "I want to see this house! Here we are!",
+   "file": "lis-0.m4a",
+   "sha1": "d4664e836eb7"
+  },
+  "li-1": {
+   "text": "It is",
+   "file": "li-1.m4a",
+   "sha1": "3dd5d5b49f19"
+  },
+  "lis-1": {
+   "text": "It is a beautiful kitchen!",
+   "file": "lis-1.m4a",
+   "sha1": "cd46354fd7fa"
+  },
+  "li-2": {
+   "text": "we are",
+   "file": "li-2.m4a",
+   "sha1": "afdac126a16a"
+  },
+  "lis-2": {
+   "text": "I want to see this house! Here we are!",
+   "file": "lis-2.m4a",
+   "sha1": "d4664e836eb7"
+  },
+  "li-3": {
+   "text": "in the",
+   "file": "li-3.m4a",
+   "sha1": "2f39bf585644"
+  },
+  "lis-3": {
+   "text": "Marsha, I am in the kitchen!",
+   "file": "lis-3.m4a",
+   "sha1": "52672949742e"
+  },
+  "li-4": {
+   "text": "I am",
+   "file": "li-4.m4a",
+   "sha1": "e3683d0554cb"
+  },
+  "lis-4": {
+   "text": "Marsha, I am in the bathroom!",
+   "file": "lis-4.m4a",
+   "sha1": "bb60d8c1de05"
+  },
+  "li-5": {
+   "text": "Let's go",
+   "file": "li-5.m4a",
+   "sha1": "b9a2ffa6496c"
+  },
+  "lis-5": {
+   "text": "Marsha, let's go upstairs!",
+   "file": "lis-5.m4a",
+   "sha1": "4f655ed7550c"
+  },
+  "sub-0": {
+   "text": "Hello, everyone!",
+   "file": "sub-0.m4a",
+   "sha1": "9a8bfaaace7b"
+  },
+  "sub-1": {
+   "text": "Today my friend Marsha is at her friend's house.",
+   "file": "sub-1.m4a",
+   "sha1": "ddfc01e0efbe"
+  },
+  "sub-2": {
+   "text": "She says it is beautiful.",
+   "file": "sub-2.m4a",
+   "sha1": "b5eeef92f16f"
+  },
+  "sub-3": {
+   "text": "I want to see this house! Here we are!",
+   "file": "sub-3.m4a",
+   "sha1": "d4664e836eb7"
+  },
+  "sub-4": {
+   "text": "Marsha, I am in the kitchen!",
+   "file": "sub-4.m4a",
+   "sha1": "52672949742e"
+  },
+  "sub-5": {
+   "text": "It is a beautiful kitchen!",
+   "file": "sub-5.m4a",
+   "sha1": "cd46354fd7fa"
+  },
+  "sub-6": {
+   "text": "It is beautiful.",
+   "file": "sub-6.m4a",
+   "sha1": "fa044a7ae03d"
+  },
+  "sub-7": {
+   "text": "We cook in the kitchen.",
+   "file": "sub-7.m4a",
+   "sha1": "aa68f3ad306a"
+  },
+  "sub-8": {
+   "text": "I eat in the kitchen.",
+   "file": "sub-8.m4a",
+   "sha1": "933aeefefd59"
+  },
+  "sub-9": {
+   "text": "We relax in the living room.",
+   "file": "sub-9.m4a",
+   "sha1": "cad2033d7a90"
+  },
+  "sub-10": {
+   "text": "I relax in the living room.",
+   "file": "sub-10.m4a",
+   "sha1": "a47de3316003"
+  },
+  "sub-11": {
+   "text": "Marsha, let's go upstairs!",
+   "file": "sub-11.m4a",
+   "sha1": "4f655ed7550c"
+  },
+  "sub-12": {
+   "text": "Anna? Where are you?",
+   "file": "sub-12.m4a",
+   "sha1": "2cb13ebf5f5f"
+  },
+  "sub-13": {
+   "text": "Marsha, I am in the bathroom!",
+   "file": "sub-13.m4a",
+   "sha1": "bb60d8c1de05"
+  },
+  "sub-14": {
+   "text": "I wash in the bathroom.",
+   "file": "sub-14.m4a",
+   "sha1": "00a195977058"
+  },
+  "sub-15": {
+   "text": "I am in the bedroom.",
+   "file": "sub-15.m4a",
+   "sha1": "ddaac215063d"
+  },
+  "sub-16": {
+   "text": "We sleep in the bedroom.",
+   "file": "sub-16.m4a",
+   "sha1": "64bac660dfa1"
+  },
+  "sub-17": {
+   "text": "I sleep in the bedroom!",
+   "file": "sub-17.m4a",
+   "sha1": "3c69242ef60a"
+  }
+ }
+}

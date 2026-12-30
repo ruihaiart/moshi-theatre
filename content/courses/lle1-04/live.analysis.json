@@ -1,0 +1,229 @@
+{
+ "keywords": [
+  {
+   "word": "How are you two?",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "你们俩怎么样？",
+   "definition_en": "A greeting asking how two people are doing",
+   "usage_note": "问候两个人的常用表达，比\"How are you?\"更明确指向两个人。口语中\"two\"可替换为具体人数或称呼。",
+   "more_examples": [
+    "How are you two doing today?",
+    "How are you guys?"
+   ]
+  },
+  {
+   "word": "I am new to D.C.",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "我刚来华盛顿特区",
+   "definition_en": "I have just arrived in or started living in Washington, D.C.",
+   "usage_note": "\"be new to + 地点/事物\"表示\"对……不熟悉/刚接触\"。注意介词用to，不用in或at。",
+   "common_mistake": "误用介词：I am new in D.C. 应为 I am new to D.C.",
+   "more_examples": [
+    "I'm new to this job.",
+    "She is new to the city."
+   ]
+  },
+  {
+   "word": "learn a little more every day",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "每天多了解一点点",
+   "definition_en": "To gradually gain more knowledge or understanding each day",
+   "usage_note": "用于鼓励他人适应新环境或学习新事物，强调渐进的过程。",
+   "more_examples": [
+    "Don't worry, you'll learn a little more every day.",
+    "I try to learn a little more every day."
+   ]
+  },
+  {
+   "word": "Let's get coffee!",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "informal",
+   "definition_cn": "我们去喝杯咖啡吧！",
+   "definition_en": "A casual invitation to go have coffee together",
+   "usage_note": "美国日常社交中非常高频的表达，不一定是真的喝咖啡，也可能是约见面聊天的意思。比\"Would you like to have coffee?\"更随意。",
+   "more_examples": [
+    "Hey, let's get coffee sometime!",
+    "We should get coffee and catch up."
+   ]
+  },
+  {
+   "word": "I know I have a pen, though",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "informal",
+   "definition_cn": "不过我知道我有支笔",
+   "definition_en": "I'm sure I have a pen, however",
+   "usage_note": "\"though\"放句末表示\"不过、然而\"，口语中非常常见，语气比however轻松。用于对自己的话做出转折或补充。",
+   "common_mistake": "学习者常把though放在句首，虽然语法上可以，但句末位置更口语化、更自然。",
+   "more_examples": [
+    "It's hard, though.",
+    "I don't like coffee. I'll have some, though."
+   ]
+  },
+  {
+   "word": "a map of the world",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "世界地图",
+   "definition_en": "A map showing the entire world",
+   "usage_note": "\"a map of + 地点\"是固定搭配，表示\"……的地图\"。如 a map of China, a map of the city。",
+   "more_examples": [
+    "I have a map of the city in my bag.",
+    "Can I see a map of the area?"
+   ]
+  }
+ ],
+ "knowledge_points": [
+  {
+   "title": "How's 作为 How is 的口语缩略",
+   "type": "expression",
+   "explanation": "在英语口语中，How's 是 How is 的缩略形式，常用于询问近况或评价某事物。中国学习者往往习惯了完整的 How is，在听到或阅读缩略形式时反应较慢，甚至在写作中误以为 How's 是错误写法。实际上，这种缩略在英语母语者的日常对话中非常高频，不仅是 be 动词，还有 How're、What's、It's 等都常见缩略。掌握这些缩略形式能大幅提升听力理解速度，也让口语表达更自然。",
+   "examples": [
+    "How's the new apartment?",
+    "How are you two?"
+   ],
+   "extended_examples": [
+    "How's your family doing?",
+    "How's the project going?"
+   ]
+  },
+  {
+   "title": "a little more every day 表渐进变化",
+   "type": "expression",
+   "explanation": "a little more every day 表示“每天多一点点”，用来描述逐渐积累、慢慢进步的过程。中国学习者容易直译为“每天学习更多一点”，而忽略了这种表达在英语中带有鼓励和安慰的语气，常用于回应对方对新环境或新技能的不适应。它强调的是持续、微小的进步，而非一次性掌握。这种结构是 a little + 比较级 + 时间频率状语，能灵活替换 more 为 better、easier 等，是口语中非常地道且温暖的表达方式。",
+   "examples": [
+    "But you learn a little more every day."
+   ],
+   "extended_examples": [
+    "Your English gets a little better every day.",
+    "I understand the city a little more every day."
+   ]
+  },
+  {
+   "title": "though 作句末副词表让步转折",
+   "type": "grammar",
+   "explanation": "though 除了放在句首引导让步状语从句外，在口语中常被放在句尾，表示“不过、但是、然而”的意思，用来对自己刚说的话进行弱化或转折。中国学习者通常只熟悉 though 在句首的用法，对句末 though 感到陌生，甚至觉得句子不完整。实际上，句末 though 是非常高频的口语现象，语气比 but 更轻，常带有一种自我纠正或补充说明的意味。理解并能使用句末 though 能让表达更贴近母语者的自然说话节奏。",
+   "examples": [
+    "I know I have a pen, though…"
+   ],
+   "extended_examples": [
+    "I don't really like coffee. I drink it every morning, though.",
+    "The exam was hard. I passed, though."
+   ]
+  },
+  {
+   "title": "Let's 提建议的祈使句型",
+   "type": "grammar",
+   "explanation": "Let's 是 Let us 的缩略形式，用于提出建议或邀请对方一起做某事，后面接动词原形。中国学习者容易在 Let's 后面误用动词的-ing形式或带to的不定式，因为汉语中“让我们……”没有类似的动词变化概念。此外，Let's 和 Let us 在语用上有细微差别：Let's 通常包括说话者和听话者双方，而 Let us 有时只指说话者一方请求允许。掌握 Let's + 动词原形这一固定结构是英语口语中表达提议最基本、最高频的句型之一。",
+   "examples": [
+    "Let's get coffee!"
+   ],
+   "extended_examples": [
+    "Let's go for a walk after dinner.",
+    "Let's not tell him about the surprise yet."
+   ]
+  },
+  {
+   "title": "I know I have... 表确定性的重复强调",
+   "type": "expression",
+   "explanation": "I know I have a pen 这种句式通过 know 加宾语从句来表达说话者对自己判断的强烈确定性，常出现在寻找物品或回忆信息时的自言自语或向他人强调的语境中。中国学习者容易把 know 理解为“认识某人”或“知道某个事实”，而忽略了 know + that 从句可以表达说话者的主观确信，尤其是在被质疑或找不到东西时用来坚持自己的记忆。这种用法在生活场景中非常实用，能自然表达“我确定我有/我知道有……”的意思，比直接说 I have a pen 多了一层心理活动。",
+   "examples": [
+    "I know I have a pen, though…",
+    "Now I know I have a pen."
+   ],
+   "extended_examples": [
+    "I know I put my keys on the table.",
+    "I know I locked the door before leaving."
+   ]
+  }
+ ],
+ "liaisons": [
+  {
+   "original": "are you",
+   "spoken": "ar-ya",
+   "ipa_spoken": "/ɑr jə/",
+   "rule": "辅音+元音连读",
+   "explanation": "前一个单词以辅音/r/结尾，后一个单词以元音/j/开头，自然产生连读，听起来像一个词。训练时注意听'How are you'中are和you之间的流畅过渡，不要停顿。",
+   "context_sentence": "How are you two?",
+   "subtitle_index": 3,
+   "more_examples": [
+    "I am great",
+    "You know, Pete, I am new to D.C."
+   ]
+  },
+  {
+   "original": "I am",
+   "spoken": "I'm",
+   "ipa_spoken": "/aɪm/",
+   "rule": "弱化连读（缩合）",
+   "explanation": "代词I和be动词am在口语中几乎总是缩合为I'm，元音/aɪ/和/æm/合并成一个音节。这属于典型的弱化现象，训练时注意听元音减少、语速变快的部分。",
+   "context_sentence": "I am great!",
+   "subtitle_index": 4,
+   "more_examples": [
+    "I am new to D.C.",
+    "I know I have a pen"
+   ]
+  },
+  {
+   "original": "do you",
+   "spoken": "d'ya",
+   "ipa_spoken": "/dʒə/",
+   "rule": "弱化连读（同化）",
+   "explanation": "do you在快速口语中常发生同化，/d/和/j/融合成/dʒ/音，you中的元音弱化为/ə/。这是因为说话时舌头从/d/直接滑向/j/位置，两个音自然合并。",
+   "context_sentence": "Anna, do you have a pen?",
+   "subtitle_index": 9,
+   "more_examples": [
+    "Why do you have a map of the world?",
+    "How do you say that?"
+   ]
+  },
+  {
+   "original": "have a",
+   "spoken": "hav-a",
+   "ipa_spoken": "/hæv ə/",
+   "rule": "辅音+元音连读",
+   "explanation": "前一个单词以辅音/v/结尾，后一个单词以元音/ə/开头，产生平滑的连读。训练时注意听have和a之间没有停顿，/v/音直接过渡到/ə/。",
+   "context_sentence": "Yes. I have a pen in my bag. I have a …",
+   "subtitle_index": 10,
+   "more_examples": [
+    "It is not a pen, Anna ... a toy?",
+    "Now I know I have a pen."
+   ]
+  },
+  {
+   "original": "not a",
+   "spoken": "not-a",
+   "ipa_spoken": "/nɑt ə/",
+   "rule": "辅音+元音连读（闪音）",
+   "explanation": "not以/t/结尾，后接元音/ə/时，美式英语中/t/常变成闪音/ɾ/，听起来接近/d/。这使得not a听起来像'noda'，训练时注意这个快速、轻巧的舌尖弹音。",
+   "context_sentence": "It is not a pen. It is a book. It is a big book.",
+   "subtitle_index": 11,
+   "more_examples": [
+    "It is not a pen, Anna ... a toy?",
+    "That is not a book."
+   ]
+  },
+  {
+   "original": "it is",
+   "spoken": "it's",
+   "ipa_spoken": "/ɪts/",
+   "rule": "弱化连读（缩合）",
+   "explanation": "it和is在口语中常缩合为it's，/ɪ/和/ɪz/合并，第二个元音弱化消失。这种缩合使语速加快、音节减少，训练时注意听短促的/ɪts/整体音。",
+   "context_sentence": "It is not a pen. It is a book. It is a big book.",
+   "subtitle_index": 11,
+   "more_examples": [
+    "It is a book.",
+    "It is a big book."
+   ]
+  }
+ ],
+ "_v": 5
+}

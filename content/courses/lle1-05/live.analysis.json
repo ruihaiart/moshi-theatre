@@ -1,0 +1,233 @@
+{
+ "keywords": [
+  {
+   "word": "Here we are!",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "我们到了！",
+   "definition_en": "Used to announce arrival at a place",
+   "usage_note": "到达目的地时的常用表达，比'We arrived'更口语化、更自然。常用于带领他人到达某处时宣告。",
+   "common_mistake": "学习者常误译为'我们在这里'，实际意思是'我们到了'",
+   "more_examples": [
+    "After two hours of driving, here we are at the beach!",
+    "Here we are — this is my new apartment."
+   ]
+  },
+  {
+   "word": "let's go upstairs",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "我们上楼去吧",
+   "definition_en": "A suggestion to move to the upper floor of a building",
+   "usage_note": "'let's'表提议或邀请对方一起做某事。'upstairs'是副词，前面不加介词'to'。",
+   "common_mistake": "中国学习者常误说'go to upstairs'，upstairs前不需要介词",
+   "more_examples": [
+    "Let's go upstairs and see the bedrooms.",
+    "The children are playing upstairs."
+   ]
+  },
+  {
+   "word": "living room",
+   "pos": "n.",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "客厅，起居室",
+   "definition_en": "The room in a house for relaxing and entertaining guests",
+   "usage_note": "美式英语常用'living room'，英式英语也用'sitting room'或'lounge'。与'bedroom'、'bathroom'并列的住宅核心房间名称。",
+   "common_mistake": "学习者有时会与'dining room'（餐厅）混淆，eating在此房间，但正式的dining room是独立概念",
+   "more_examples": [
+    "We watch TV in the living room.",
+    "The guests are waiting in the living room."
+   ]
+  },
+  {
+   "word": "in the kitchen",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "在厨房里",
+   "definition_en": "Inside the room where food is prepared and cooked",
+   "usage_note": "表示地点的介词短语，'in'+ the + 房间名。类似结构：in the bathroom, in the bedroom, in the living room。",
+   "common_mistake": "学习者有时会遗漏定冠词'the'，说成'in kitchen'",
+   "more_examples": [
+    "Mom is cooking in the kitchen.",
+    "I left my keys in the kitchen."
+   ]
+  },
+  {
+   "word": "I wash in the bathroom",
+   "pos": "phrase",
+   "difficulty": "intermediate",
+   "register": "neutral",
+   "definition_cn": "我在浴室里洗漱",
+   "definition_en": "To clean oneself in the bathroom",
+   "usage_note": "'wash'在此为不及物动词，表示洗漱、清洗身体。日常口语更常说'wash up'（美式）或'have a wash'（英式）。",
+   "common_mistake": "学习者常误加宾语，说成'I wash myself in the bathroom'，虽然语法正确但不够自然",
+   "more_examples": [
+    "I wash and get dressed every morning.",
+    "He washes in the bathroom before bed."
+   ]
+  },
+  {
+   "word": "sleep in the bedroom",
+   "pos": "phrase",
+   "difficulty": "basic",
+   "register": "neutral",
+   "definition_cn": "在卧室里睡觉",
+   "definition_en": "To rest with eyes closed in the room designed for sleeping",
+   "usage_note": "描述住宅功能区与日常行为的典型搭配。结构：动词 + in + the + 房间名，用于描述在每个房间做什么。",
+   "common_mistake": "学习者有时分不清'sleep'（动词）和'go to bed'（短语，表示上床睡觉的动作）",
+   "more_examples": [
+    "The baby sleeps in the bedroom upstairs.",
+    "We sleep in the same bedroom."
+   ]
+  }
+ ],
+ "knowledge_points": [
+  {
+   "title": "here we are 表“我们到了”的固定表达",
+   "type": "expression",
+   "explanation": "当到达目的地时，英语母语者常用“Here we are!”，而不是像中文那样直说“我们到了”。“here”和“we are”的倒装语序让这句话带有一种“看，我们终于到了”的宣告感。中国学习者容易把它误解为“我们在这里”，或者不知道该在什么场合使用。它通常带有一种轻松、兴奋的语气，适合在带别人参观或到达期待已久的地方时脱口而出。",
+   "examples": [
+    "Here we are!"
+   ],
+   "extended_examples": [
+    "Here we are, home at last!",
+    "Here we are—this is the hotel."
+   ]
+  },
+  {
+   "title": "let's 表提议或邀请的祈使结构",
+   "type": "grammar",
+   "explanation": "“Let's + 动词原形”用来向对方提出一个建议或邀请，语气比直接说“Go upstairs”要友好得多。中国学习者常见的问题是把它和“let us”的正式完整形式混淆，或者不知道“let's”后面必须接动词原形而不是带to的不定式。在日常对话中，“Let's go upstairs!”传达的是“我们上楼去吧”这种共同行动的邀请，而非命令。",
+   "examples": [
+    "Marsha, let's go upstairs!"
+   ],
+   "extended_examples": [
+    "Let's eat dinner together.",
+    "Let's open the window—it's hot."
+   ]
+  },
+  {
+   "title": "用一般现在时描述房屋空间的功能",
+   "type": "grammar",
+   "explanation": "英语中描述一个房间的常规用途时，用一般现在时而不是进行时，因为这是在陈述一个普遍事实或习惯性功能。中国学习者受中文“我们在厨房做饭”的影响，可能会想用“We are cooking in the kitchen”，但实际上“We cook in the kitchen”表达的是厨房这个空间的功能属性，而不是当下正在进行的动作。这种用法常用于介绍地点、说明规则或讲解生活常识。",
+   "examples": [
+    "We cook in the kitchen.",
+    "We sleep in the bedroom."
+   ],
+   "extended_examples": [
+    "People park their cars in the garage.",
+    "You study in the library."
+   ]
+  },
+  {
+   "title": "in the + 房间名 与 at + 地点 的介词区分",
+   "type": "grammar",
+   "explanation": "表示在某个房间内部时，英语固定使用介词“in”，如“in the kitchen”“in the bathroom”。而表示在某个地点或建筑物时，常根据语境选择“at”或“in”。中国学习者容易在“in the house”和“at her friend's house”之间产生困惑：前者强调身处房屋内部空间，后者侧重于“在她朋友家”这个社交场合或位置。掌握这一区别有助于理解说话者想强调的是空间还是地点属性。",
+   "examples": [
+    "I am in the kitchen!",
+    "She is at her friend's house."
+   ],
+   "extended_examples": [
+    "I left my keys in the living room.",
+    "We are at school now, not at home."
+   ]
+  },
+  {
+   "title": "上楼用 go upstairs 而非 climb",
+   "type": "expression",
+   "explanation": "英语中表达“上楼”这个动作时，习惯用“go upstairs”或“come upstairs”，而不是“climb the stairs”。中国学习者受中文“爬楼梯”的影响，容易直译成“climb upstairs”，这在英语中是不自然的。“go upstairs”强调移动的方向和结果，而“climb the stairs”则更强调费力攀爬的具体动作，通常用在描写体力消耗的场景中。",
+   "examples": [
+    "Marsha, let's go upstairs!"
+   ],
+   "extended_examples": [
+    "She went upstairs to get her book.",
+    "I climbed the stairs because the elevator was broken."
+   ]
+  }
+ ],
+ "liaisons": [
+  {
+   "original": "want to",
+   "spoken": "wanna",
+   "ipa_spoken": "/wɑnə/",
+   "rule": "弱化连读",
+   "explanation": "“want to”中的to弱化为/tə/，与前一词尾的/t/合并，形成“wanna”。这是因为to在句中不重读，元音/uː/被弱化为/ə/。训练时注意听两个词是否连成一个音，而不是分开读。",
+   "context_sentence": "I want to see this house! Here we are!",
+   "subtitle_index": 3,
+   "more_examples": [
+    "going to → gonna",
+    "have to → hafta"
+   ]
+  },
+  {
+   "original": "It is",
+   "spoken": "It's",
+   "ipa_spoken": "/ɪts/",
+   "rule": "弱读与缩读",
+   "explanation": "“it is”在快速口语中常缩读为“it's”，元音/ɪ/被弱化，两个词合为一个音节。这种缩读减少了发音时间和口腔动作。训练时注意不要将“is”中的/iː/完整发出。",
+   "context_sentence": "It is a beautiful kitchen!",
+   "subtitle_index": 5,
+   "more_examples": [
+    "he is → he's",
+    "that is → that's"
+   ]
+  },
+  {
+   "original": "we are",
+   "spoken": "we're",
+   "ipa_spoken": "/wɪr/",
+   "rule": "弱读与缩读",
+   "explanation": "“we are”缩读为“we're”，are的元音被完全省略，只保留词尾的/r/音。这是因为在连续语流中，非重读的词会被压缩。训练时注意“we're”只有一个音节，不要读成两个音节。",
+   "context_sentence": "I want to see this house! Here we are!",
+   "subtitle_index": 3,
+   "more_examples": [
+    "they are → they're",
+    "you are → you're"
+   ]
+  },
+  {
+   "original": "in the",
+   "spoken": "inna",
+   "ipa_spoken": "/ɪnə/",
+   "rule": "辅音+元音连读",
+   "explanation": "“in the”中的/n/与后面the的/ð/发生连读，/ð/在快速口语中常被省略或弱化，听起来像“inna”。这是辅音与元音之间的自然过渡，不需要停顿。训练时注意不要把“the”单独发清楚。",
+   "context_sentence": "Marsha, I am in the kitchen!",
+   "subtitle_index": 4,
+   "more_examples": [
+    "at the → atta",
+    "on the → onna"
+   ]
+  },
+  {
+   "original": "I am",
+   "spoken": "I'm",
+   "ipa_spoken": "/aɪm/",
+   "rule": "弱读与缩读",
+   "explanation": "“I am”缩读为“I'm”，am的元音被省略，只保留/m/直接跟在/aɪ/后面。这是英语中最常见的缩读之一，几乎在所有自然口语中都会出现。训练时注意不要发成两个音节。",
+   "context_sentence": "Marsha, I am in the bathroom!",
+   "subtitle_index": 13,
+   "more_examples": [
+    "she is → she's",
+    "you are → you're"
+   ]
+  },
+  {
+   "original": "Let's go",
+   "spoken": "Letsgo",
+   "ipa_spoken": "/letsɡoʊ/",
+   "rule": "辅音+元音连读",
+   "explanation": "“let's”末尾的/s/与“go”开头的/g/直接相连，虽然/s/与/g/都是辅音，但“let's go”在语流中不中断，形成紧密连接。连读使语速加快，听起来像一个词。训练时注意两个词之间没有停顿。",
+   "context_sentence": "Marsha, let's go upstairs!",
+   "subtitle_index": 11,
+   "more_examples": [
+    "it is → its",
+    "that is → thats"
+   ]
+  }
+ ],
+ "_v": 5
+}

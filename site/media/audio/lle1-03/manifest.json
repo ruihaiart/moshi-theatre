@@ -1,0 +1,231 @@
+{
+ "voice": "Samantha",
+ "rate": 165,
+ "items": {
+  "kw-0": {
+   "text": "roommates",
+   "file": "kw-0.m4a",
+   "sha1": "75c3f1e94b7f"
+  },
+  "kw-1": {
+   "text": "I want to",
+   "file": "kw-1.m4a",
+   "sha1": "577ea62502fd"
+  },
+  "kw-2": {
+   "text": "wrong number",
+   "file": "kw-2.m4a",
+   "sha1": "8ffb9922d3ce"
+  },
+  "kw-3": {
+   "text": "Excuse me",
+   "file": "kw-3.m4a",
+   "sha1": "28bb4d6f2b53"
+  },
+  "kw-4": {
+   "text": "on my street",
+   "file": "kw-4.m4a",
+   "sha1": "ec55a3bb5fa9"
+  },
+  "kw-5": {
+   "text": "until next time",
+   "file": "kw-5.m4a",
+   "sha1": "03a3a7ea8bd5"
+  },
+  "li-0": {
+   "text": "want to",
+   "file": "li-0.m4a",
+   "sha1": "7f32b4b8ad58"
+  },
+  "lis-0": {
+   "text": "I want to cook dinner.",
+   "file": "lis-0.m4a",
+   "sha1": "6b626a13fe08"
+  },
+  "li-1": {
+   "text": "Is there",
+   "file": "li-1.m4a",
+   "sha1": "54c3ae816399"
+  },
+  "lis-1": {
+   "text": "Hum. Is there a supermarket near here?",
+   "file": "lis-1.m4a",
+   "sha1": "6aa2c728b2d7"
+  },
+  "li-2": {
+   "text": "work number",
+   "file": "li-2.m4a",
+   "sha1": "1b36e982f1ba"
+  },
+  "lis-2": {
+   "text": "Marsha's work number is 555-8986.",
+   "file": "lis-2.m4a",
+   "sha1": "0f9dd35cf958"
+  },
+  "li-3": {
+   "text": "this is",
+   "file": "li-3.m4a",
+   "sha1": "87fe39902c74"
+  },
+  "lis-3": {
+   "text": "No. This is 555-8689.",
+   "file": "lis-3.m4a",
+   "sha1": "9cb6ecdbb809"
+  },
+  "li-4": {
+   "text": "there is",
+   "file": "li-4.m4a",
+   "sha1": "aa37b79c26f7"
+  },
+  "lis-4": {
+   "text": "There is a big supermarket on my street.",
+   "file": "lis-4.m4a",
+   "sha1": "ed3ec69b2e9b"
+  },
+  "li-5": {
+   "text": "I am",
+   "file": "li-5.m4a",
+   "sha1": "e3683d0554cb"
+  },
+  "lis-5": {
+   "text": "I am in my new apartment! Great!",
+   "file": "lis-5.m4a",
+   "sha1": "6a2c14d72d2e"
+  },
+  "sub-0": {
+   "text": "I am in my new apartment! Great!",
+   "file": "sub-0.m4a",
+   "sha1": "6a2c14d72d2e"
+  },
+  "sub-1": {
+   "text": "I live with Marsha. We're roommates.",
+   "file": "sub-1.m4a",
+   "sha1": "a1de5e56707d"
+  },
+  "sub-2": {
+   "text": "I want to cook dinner.",
+   "file": "sub-2.m4a",
+   "sha1": "6b626a13fe08"
+  },
+  "sub-3": {
+   "text": "Hum. Is there a supermarket near here?",
+   "file": "sub-3.m4a",
+   "sha1": "6aa2c728b2d7"
+  },
+  "sub-4": {
+   "text": "Marsha knows.",
+   "file": "sub-4.m4a",
+   "sha1": "837853f6e183"
+  },
+  "sub-5": {
+   "text": "Marsha's work number is 555-8986.",
+   "file": "sub-5.m4a",
+   "sha1": "0f9dd35cf958"
+  },
+  "sub-6": {
+   "text": "Hello.",
+   "file": "sub-6.m4a",
+   "sha1": "9b56d519ccd9"
+  },
+  "sub-7": {
+   "text": "Hello. Is this Marsha? It is Anna.",
+   "file": "sub-7.m4a",
+   "sha1": "1183b43c0def"
+  },
+  "sub-8": {
+   "text": "I am sorry. You have the wrong number.",
+   "file": "sub-8.m4a",
+   "sha1": "f9ce1d809ef0"
+  },
+  "sub-9": {
+   "text": "Oh. Is this 555-8986?",
+   "file": "sub-9.m4a",
+   "sha1": "0230eb254952"
+  },
+  "sub-10": {
+   "text": "No. This is 555-8689.",
+   "file": "sub-10.m4a",
+   "sha1": "9cb6ecdbb809"
+  },
+  "sub-11": {
+   "text": "Oh. Excuse me!",
+   "file": "sub-11.m4a",
+   "sha1": "feceaadd1aec"
+  },
+  "sub-12": {
+   "text": "Okay. 'Bye.",
+   "file": "sub-12.m4a",
+   "sha1": "64ffc6f781d1"
+  },
+  "sub-13": {
+   "text": "One more time. 555-8986. Please be Marsha.",
+   "file": "sub-13.m4a",
+   "sha1": "05c01dbb0dde"
+  },
+  "sub-14": {
+   "text": "Hello. This is Marsha.",
+   "file": "sub-14.m4a",
+   "sha1": "febbb8f6bc4f"
+  },
+  "sub-15": {
+   "text": "Yes, Marsha. I want to cook dinner.",
+   "file": "sub-15.m4a",
+   "sha1": "9bf8b8e2e866"
+  },
+  "sub-16": {
+   "text": "Excuse me? Anna? Is that you?",
+   "file": "sub-16.m4a",
+   "sha1": "26ae63b11080"
+  },
+  "sub-17": {
+   "text": "Oh, yes. I am here!",
+   "file": "sub-17.m4a",
+   "sha1": "69df47f96086"
+  },
+  "sub-18": {
+   "text": "Good. You are there.",
+   "file": "sub-18.m4a",
+   "sha1": "d9b5da002fe0"
+  },
+  "sub-19": {
+   "text": "I want to find a supermarket.",
+   "file": "sub-19.m4a",
+   "sha1": "4f69e5e72c56"
+  },
+  "sub-20": {
+   "text": "Oh, okay. The supermarket is at 1500 Irving Street.",
+   "file": "sub-20.m4a",
+   "sha1": "8ebf97ed2722"
+  },
+  "sub-21": {
+   "text": "It is near the apartment.",
+   "file": "sub-21.m4a",
+   "sha1": "ed594a9464cd"
+  },
+  "sub-22": {
+   "text": "Great! Goodbye!",
+   "file": "sub-22.m4a",
+   "sha1": "7a00b08b0c5b"
+  },
+  "sub-23": {
+   "text": "Goodbye, Anna.",
+   "file": "sub-23.m4a",
+   "sha1": "fcedebef44a3"
+  },
+  "sub-24": {
+   "text": "There is a big supermarket on my street.",
+   "file": "sub-24.m4a",
+   "sha1": "ed3ec69b2e9b"
+  },
+  "sub-25": {
+   "text": "And Marsha says I am a good cook!",
+   "file": "sub-25.m4a",
+   "sha1": "e49fd65a7926"
+  },
+  "sub-26": {
+   "text": "Until next time … !",
+   "file": "sub-26.m4a",
+   "sha1": "c17a23fcbdb5"
+  }
+ }
+}
