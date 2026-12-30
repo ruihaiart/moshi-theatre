@@ -1,0 +1,49 @@
+{
+  "_about": "默识·剧场 人物表：一个人 = 一张参考图 + 一条声音，全系列不变。规则见同目录 README.md。status: locked 已定角可用 / to_cast 首次出场前先定角 / voice_conflict 声音与别人撞了待换。",
+  "voice_engine": "ElevenLabs v4 TTS（gsk elevenlabs/v4-tts，speaker 名即下面的 voice）",
+  "people": [
+    {"id": "anna", "name": "Anna", "series": ["lle1", "lle2"], "role": "主角，刚搬到华盛顿",
+     "look": "30 岁上下的白人女性，深棕色及肩直发、中分，身材匀称，笑容多",
+     "outfit_default": "芥末黄大衣、白 T 恤、深色牛仔裤、白色球鞋（到达日带一只深灰行李箱）",
+     "ref": "people/anna.png", "voice": "Alexandra", "first_seen": "lle1-01", "appears": ["lle1-01", "lle1-02"], "status": "locked"},
+    {"id": "pete", "name": "Pete", "series": ["lle1", "lle2"], "role": "Anna 在华盛顿认识的第一个朋友",
+     "look": "30 出头的白人男性，沙金到浅棕色短发，玳瑁色圆框眼镜，短胡茬",
+     "outfit_default": "深蓝针织开衫、灰色 T 恤、卡其裤、棕色皮鞋",
+     "ref": "people/pete.png", "voice": "Mark", "first_seen": "lle1-01", "appears": ["lle1-01", "lle1-02"], "status": "locked",
+     "notes": "第 2 集门厅暖光下发色偏深，后续镜头提示里写明「沙金浅棕发色，不随灯光变深」"},
+    {"id": "jonathan", "name": "Jonathan", "series": ["lle1", "lle2"], "role": "同楼邻居，后来是同事",
+     "look": "30 岁上下的黑人男性，黑色短发，面部干净无须",
+     "outfit_default": "橄榄绿飞行夹克、白 T 恤、深色牛仔裤、白色球鞋",
+     "ref": "people/jonathan.png", "voice": "Sam", "first_seen": "lle1-02", "appears": ["lle1-02"], "status": "locked"},
+    {"id": "narrator", "name": "片尾关键词朗读", "series": ["lle1", "lle2", "ec"], "role": "每集片尾 Key words 段的朗读声，不出镜",
+     "ref": null, "voice": "Adeline", "first_seen": "lle1-01", "appears": ["lle1-01", "lle1-02", "ec-01"], "status": "locked"},
+
+    {"id": "marsha", "name": "Marsha", "series": ["lle1", "lle2"], "role": "Anna 的室友", "ref": null, "voice": null, "first_seen": "lle1-03", "appears": [], "status": "to_cast"},
+    {"id": "caty", "name": "Caty（Ms. Weaver）", "series": ["lle1", "lle2"], "role": "Anna 的上司", "ref": null, "voice": null, "first_seen": "lle1-07", "appears": [], "status": "to_cast"},
+    {"id": "amelia", "name": "Amelia", "series": ["lle1", "lle2"], "role": "同事", "ref": null, "voice": null, "first_seen": "lle1-07", "appears": [], "status": "to_cast"},
+    {"id": "anne", "name": "Anne", "series": ["lle1"], "role": "同事", "ref": null, "voice": null, "first_seen": "lle1-07", "appears": [], "status": "to_cast"},
+    {"id": "ashley", "name": "Ashley", "series": ["lle1", "lle2"], "role": "Anna 的朋友", "ref": null, "voice": null, "first_seen": "lle1-10", "appears": [], "status": "to_cast"},
+
+    {"id": "james", "name": "James", "series": ["ec"], "role": "大学生", "look": "20 岁上下的东亚男性，黑色短发",
+     "outfit_default": "棕色灯芯绒夹克、深蓝连帽衫、深色牛仔裤、双肩包",
+     "ref": "people/james.png", "voice": "Mark", "first_seen": "ec-01", "appears": ["ec-01"], "status": "voice_conflict",
+     "notes": "借用了 Pete 的声音，需换成自己的新声音"},
+    {"id": "emma", "name": "Emma", "series": ["ec"], "role": "James 的朋友，想申请这所大学", "look": "20 岁上下的白人女性，红棕色长发扎低马尾",
+     "outfit_default": "牛仔夹克、白色上衣、橄榄绿长裙、棕色短靴、帆布袋",
+     "ref": "people/emma.png", "voice": "Alexandra", "first_seen": "ec-01", "appears": ["ec-01"], "status": "voice_conflict",
+     "notes": "借用了 Anna 的声音，需换成自己的新声音"},
+    {"id": "austin", "name": "Professor Austin", "series": ["ec"], "role": "教授", "look": "55 岁上下的白人男性，灰白头发与络腮胡，金属框眼镜",
+     "outfit_default": "棕色粗花呢西装外套、深绿领带、灰色西裤、棕色皮挎包",
+     "ref": "people/austin.png", "voice": "Sam", "first_seen": "ec-01", "appears": ["ec-01"], "status": "voice_conflict",
+     "notes": "借用了 Jonathan 的声音，需换成自己的新声音"}
+  ],
+  "walk_on_voices": {
+    "_about": "一次性路人（电话里的人、店员等）只用这个池里的声音，不占上面任何人的声音；用过就登记在这里。",
+    "pool": []
+  },
+  "places": [
+    {"id": "irving-street-rowhouse", "name": "1400 Irving Street 门口（红砖联排、绿门、石阶）", "ref": "places/irving-street-rowhouse.png", "appears": ["lle1-01"]},
+    {"id": "irving-street-hallway", "name": "1400 Irving Street 门厅（木楼梯、黑白格地砖、黄铜信箱）", "ref": "places/irving-street-hallway.png", "appears": ["lle1-02"]},
+    {"id": "autumn-campus", "name": "秋天的大学校园（红砖楼、白柱、石阶）", "ref": "places/autumn-campus.png", "appears": ["ec-01"]}
+  ]
+}
